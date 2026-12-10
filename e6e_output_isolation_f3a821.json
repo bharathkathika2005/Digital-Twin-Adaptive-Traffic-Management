@@ -1,0 +1,1485 @@
+{
+  "verdict": "FAIL",
+  "sumo_version": "SUMO 1.27.1",
+  "traci_module": "C:\\Program Files (x86)\\Eclipse\\Sumo\\tools\\traci\\__init__.py",
+  "traci_version_attribute": "0.0.0",
+  "temp_directory": "C:\\Users\\bhara\\AppData\\Local\\Temp\\dtgm_e6e_f3a821_owjcunfo",
+  "input_file_count": 30,
+  "source_sha256_before": {
+    "dqn_prepared_evaluation_support.py": "f8ad86013f058d7fa93bd42d99cf7d960f39c3faeb04d41365cf6961078622fa",
+    "DT_GM_workday_dynamic_flow.sumocfg": "38f161d8cf0b819f770bc624e66389ab94b668880b141350f57c97a50b5e9206",
+    "geneva_ramp_flow_provider.py": "62ead1cc8e0837df2dbf7465ddc5322f412fe6fa3d126f6f9bb3df9ab3a28810",
+    "geneva_traffic_calculation_provider.py": "9aad89f3b47d5cbc2666956fe785e33680507d4b8602f3a5defd3de36766b325",
+    "in/add/cali/cali_E_NS_edge.add.xml": "e734556a2c530e0694b91d23e4c0b22d716bc4083b7d87636e959968ff1cda8b",
+    "in/add/cali/cali_ES_N_onRamp1.add.xml": "40c8564e8df839284cad107ab53be0cb070c08a7c037232253283fcaf2093ba8",
+    "in/add/cali/cali_N_ES_edge.add.xml": "6fd0e5bf976b0360477849b2c7ea1b035384bf3ac1886ae442bb574e7d64b31e",
+    "in/add/cali/cali_N_ES_onRamp1.add.xml": "fb597b55b49e5ed21d5a2202652a4af98e624e07d2388eeb02ccbc6cbeab3b3a",
+    "in/add/cali/cali_S_NE_edge.add.xml": "af16714294b90b0f2a0b1181643311c2bb4a339df5f8472c79b78dcb068d2156",
+    "in/add/cali/cali_x15_E_onRamp.add.xml": "2589e2161d81efde586a895f6d56f30ca9bb9578a50bae0e3946fd4b72f1c135",
+    "in/add/cali/cali_x16_N_onRamp.add.xml": "8592e67fe708706d5a1a12d2196e8f3169ccf4888785f8fe869036de7f0ce6da",
+    "in/add/detector/det_car_E_out0.xml": "9a4e5b87f4044b03cb4f4502c34b52186f13ad0582758241f4dcea5c583160c6",
+    "in/add/detector/det_car_E_out1.xml": "6b826d75e810daaa7f67516cacecf88f512853bbdf37315954fa0c4c4066f752",
+    "in/add/detector/det_truck_E_out0.xml": "77678aa1975274c658b70e3d8f366ea7009f61333d715863463db05df8583070",
+    "in/add/detector/det_truck_E_out1.xml": "7ff46a967eb865e6f0dca4cf8124c7fc94b99b0f4db5fe4a8cc47b4f275d4f1a",
+    "in/add/detector/detectors.add.xml": "83080b831dd6df1e5a1a87f0829b4a8bdd7e169e554bac9f9d91b449ab3a790c",
+    "in/add/motorway_restrictions.add.xml": "ce9d97298a14994973c82f9cdfdc0f07e59b67f92578ce5a9dc7b4f6924b166c",
+    "in/add/vtype/vtype_distribution.add.xml": "9051273021b7c203ba54d4258f40496f64d597f237e28275254bcb4441f2ed62",
+    "in/flow/flows.flows.xml": "ca842a9920e5b62f56c39c588e938d818efe405be3ba22cba4596904b1354a54",
+    "in/gui/view_relative_speed.view.xml": "c20bc26b087ff7a2af4dbf67161dfaf627b72b508f7d2934a043d94b1e9e0044",
+    "in/motorway_GE_edges_300m_x16.net.xml": "024524aa47a77e818446c9eb6ce485738629f509b44413a7d5020facc1a19c6c",
+    "in/route/routesDistributions.rou.xml": "a6b70aacf2ef69f60615baace70ab36306400c75d30718f92b253dc16ebc4863",
+    "network_config.json": "fb6e5317c5d07e6724f55daab258adcf614361398a332e95e874e79ab5736c88",
+    "shared_sumo_evaluation_engine.py": "ed520427de971162257fffd9ce2eefcbeb89b8890aa69fd41b51f5b6790980a5",
+    "simulation_config.json": "38948a59796fcbdcd7273637789b4e58c68fd1bfcaa676170892ed52ccfba529",
+    "simulation_dataset_input.py": "40af1b7b0a4351715771ad9e7fe9791f11f833f4d42d7ada6e3fd689ae1f45ea",
+    "sumo_dynamic_routing_adapter.py": "5946e73dd444d8a7a5420fbae96e98716595838f01b41c8fce3f80bd51344fc0",
+    "sumo_session_backend.py": "2925c52f388945fb39bb2b90650a908b75579453772c244b9e3f97f687be4009",
+    "traffic_group_calculator.py": "d40c19e64f7eedf10ef7c15fcf4db2f1dda9e85ccd10db933871c9544b3b6061",
+    "traffic_group_config.json": "e58224e764cd24313df93093c343dd0b5dc0f6011e38aa85fb1aa5685df90bbf"
+  },
+  "source_sha256_after": {
+    "dqn_prepared_evaluation_support.py": "f8ad86013f058d7fa93bd42d99cf7d960f39c3faeb04d41365cf6961078622fa",
+    "DT_GM_workday_dynamic_flow.sumocfg": "38f161d8cf0b819f770bc624e66389ab94b668880b141350f57c97a50b5e9206",
+    "geneva_ramp_flow_provider.py": "62ead1cc8e0837df2dbf7465ddc5322f412fe6fa3d126f6f9bb3df9ab3a28810",
+    "geneva_traffic_calculation_provider.py": "9aad89f3b47d5cbc2666956fe785e33680507d4b8602f3a5defd3de36766b325",
+    "in/add/cali/cali_E_NS_edge.add.xml": "e734556a2c530e0694b91d23e4c0b22d716bc4083b7d87636e959968ff1cda8b",
+    "in/add/cali/cali_ES_N_onRamp1.add.xml": "40c8564e8df839284cad107ab53be0cb070c08a7c037232253283fcaf2093ba8",
+    "in/add/cali/cali_N_ES_edge.add.xml": "6fd0e5bf976b0360477849b2c7ea1b035384bf3ac1886ae442bb574e7d64b31e",
+    "in/add/cali/cali_N_ES_onRamp1.add.xml": "fb597b55b49e5ed21d5a2202652a4af98e624e07d2388eeb02ccbc6cbeab3b3a",
+    "in/add/cali/cali_S_NE_edge.add.xml": "af16714294b90b0f2a0b1181643311c2bb4a339df5f8472c79b78dcb068d2156",
+    "in/add/cali/cali_x15_E_onRamp.add.xml": "2589e2161d81efde586a895f6d56f30ca9bb9578a50bae0e3946fd4b72f1c135",
+    "in/add/cali/cali_x16_N_onRamp.add.xml": "8592e67fe708706d5a1a12d2196e8f3169ccf4888785f8fe869036de7f0ce6da",
+    "in/add/detector/det_car_E_out0.xml": "9a4e5b87f4044b03cb4f4502c34b52186f13ad0582758241f4dcea5c583160c6",
+    "in/add/detector/det_car_E_out1.xml": "6b826d75e810daaa7f67516cacecf88f512853bbdf37315954fa0c4c4066f752",
+    "in/add/detector/det_truck_E_out0.xml": "77678aa1975274c658b70e3d8f366ea7009f61333d715863463db05df8583070",
+    "in/add/detector/det_truck_E_out1.xml": "7ff46a967eb865e6f0dca4cf8124c7fc94b99b0f4db5fe4a8cc47b4f275d4f1a",
+    "in/add/detector/detectors.add.xml": "83080b831dd6df1e5a1a87f0829b4a8bdd7e169e554bac9f9d91b449ab3a790c",
+    "in/add/motorway_restrictions.add.xml": "ce9d97298a14994973c82f9cdfdc0f07e59b67f92578ce5a9dc7b4f6924b166c",
+    "in/add/vtype/vtype_distribution.add.xml": "9051273021b7c203ba54d4258f40496f64d597f237e28275254bcb4441f2ed62",
+    "in/flow/flows.flows.xml": "ca842a9920e5b62f56c39c588e938d818efe405be3ba22cba4596904b1354a54",
+    "in/gui/view_relative_speed.view.xml": "c20bc26b087ff7a2af4dbf67161dfaf627b72b508f7d2934a043d94b1e9e0044",
+    "in/motorway_GE_edges_300m_x16.net.xml": "024524aa47a77e818446c9eb6ce485738629f509b44413a7d5020facc1a19c6c",
+    "in/route/routesDistributions.rou.xml": "a6b70aacf2ef69f60615baace70ab36306400c75d30718f92b253dc16ebc4863",
+    "network_config.json": "fb6e5317c5d07e6724f55daab258adcf614361398a332e95e874e79ab5736c88",
+    "shared_sumo_evaluation_engine.py": "ed520427de971162257fffd9ce2eefcbeb89b8890aa69fd41b51f5b6790980a5",
+    "simulation_config.json": "38948a59796fcbdcd7273637789b4e58c68fd1bfcaa676170892ed52ccfba529",
+    "simulation_dataset_input.py": "40af1b7b0a4351715771ad9e7fe9791f11f833f4d42d7ada6e3fd689ae1f45ea",
+    "sumo_dynamic_routing_adapter.py": "5946e73dd444d8a7a5420fbae96e98716595838f01b41c8fce3f80bd51344fc0",
+    "sumo_session_backend.py": "2925c52f388945fb39bb2b90650a908b75579453772c244b9e3f97f687be4009",
+    "traffic_group_calculator.py": "d40c19e64f7eedf10ef7c15fcf4db2f1dda9e85ccd10db933871c9544b3b6061",
+    "traffic_group_config.json": "e58224e764cd24313df93093c343dd0b5dc0f6011e38aa85fb1aa5685df90bbf"
+  },
+  "source_hashes_unchanged": true,
+  "stages": {
+    "inspection_and_staging": "PASS",
+    "first_session_real_routing": "NOT_RUN",
+    "permanent_cohort_retention": "NOT_RUN",
+    "second_session_metadata_lifecycle": "NOT_RUN",
+    "output_isolation": "NOT_RUN",
+    "cleanup": "PASS"
+  },
+  "route_definitions": {
+    "routedist_E_NS_100_0": [
+      {
+        "route_id": null,
+        "edges": []
+      },
+      {
+        "route_id": null,
+        "edges": []
+      }
+    ],
+    "routedist_E_NS_90_10": [
+      {
+        "route_id": null,
+        "edges": []
+      },
+      {
+        "route_id": null,
+        "edges": []
+      }
+    ],
+    "routedist_E_NS_80_20": [
+      {
+        "route_id": null,
+        "edges": []
+      },
+      {
+        "route_id": null,
+        "edges": []
+      }
+    ],
+    "routedist_E_NS_70_30": [
+      {
+        "route_id": null,
+        "edges": []
+      },
+      {
+        "route_id": null,
+        "edges": []
+      }
+    ],
+    "routedist_E_NS_60_40": [
+      {
+        "route_id": null,
+        "edges": []
+      },
+      {
+        "route_id": null,
+        "edges": []
+      }
+    ],
+    "routedist_E_NS_50_50": [
+      {
+        "route_id": null,
+        "edges": []
+      },
+      {
+        "route_id": null,
+        "edges": []
+      }
+    ],
+    "routedist_E_NS_40_60": [
+      {
+        "route_id": null,
+        "edges": []
+      },
+      {
+        "route_id": null,
+        "edges": []
+      }
+    ],
+    "routedist_E_NS_30_70": [
+      {
+        "route_id": null,
+        "edges": []
+      },
+      {
+        "route_id": null,
+        "edges": []
+      }
+    ],
+    "routedist_E_NS_20_80": [
+      {
+        "route_id": null,
+        "edges": []
+      },
+      {
+        "route_id": null,
+        "edges": []
+      }
+    ],
+    "routedist_E_NS_10_90": [
+      {
+        "route_id": null,
+        "edges": []
+      },
+      {
+        "route_id": null,
+        "edges": []
+      }
+    ],
+    "routedist_E_NS_0_100": [
+      {
+        "route_id": null,
+        "edges": []
+      },
+      {
+        "route_id": null,
+        "edges": []
+      }
+    ],
+    "routedist_ES_N_Router123toRouter3_100_0": [
+      {
+        "route_id": null,
+        "edges": []
+      },
+      {
+        "route_id": null,
+        "edges": []
+      }
+    ],
+    "routedist_ES_N_Router123toRouter3_90_10": [
+      {
+        "route_id": null,
+        "edges": []
+      },
+      {
+        "route_id": null,
+        "edges": []
+      }
+    ],
+    "routedist_ES_N_Router123toRouter3_80_20": [
+      {
+        "route_id": null,
+        "edges": []
+      },
+      {
+        "route_id": null,
+        "edges": []
+      }
+    ],
+    "routedist_ES_N_Router123toRouter3_70_30": [
+      {
+        "route_id": null,
+        "edges": []
+      },
+      {
+        "route_id": null,
+        "edges": []
+      }
+    ],
+    "routedist_ES_N_Router123toRouter3_60_40": [
+      {
+        "route_id": null,
+        "edges": []
+      },
+      {
+        "route_id": null,
+        "edges": []
+      }
+    ],
+    "routedist_ES_N_Router123toRouter3_50_50": [
+      {
+        "route_id": null,
+        "edges": []
+      },
+      {
+        "route_id": null,
+        "edges": []
+      }
+    ],
+    "routedist_ES_N_Router123toRouter3_40_60": [
+      {
+        "route_id": null,
+        "edges": []
+      },
+      {
+        "route_id": null,
+        "edges": []
+      }
+    ],
+    "routedist_ES_N_Router123toRouter3_30_70": [
+      {
+        "route_id": null,
+        "edges": []
+      },
+      {
+        "route_id": null,
+        "edges": []
+      }
+    ],
+    "routedist_ES_N_Router123toRouter3_20_80": [
+      {
+        "route_id": null,
+        "edges": []
+      },
+      {
+        "route_id": null,
+        "edges": []
+      }
+    ],
+    "routedist_ES_N_Router123toRouter3_10_90": [
+      {
+        "route_id": null,
+        "edges": []
+      },
+      {
+        "route_id": null,
+        "edges": []
+      }
+    ],
+    "routedist_ES_N_Router123toRouter3_0_100": [
+      {
+        "route_id": null,
+        "edges": []
+      },
+      {
+        "route_id": null,
+        "edges": []
+      }
+    ],
+    "routedist_S_NE_100_0": [
+      {
+        "route_id": null,
+        "edges": []
+      },
+      {
+        "route_id": null,
+        "edges": []
+      }
+    ],
+    "routedist_S_NE_90_10": [
+      {
+        "route_id": null,
+        "edges": []
+      },
+      {
+        "route_id": null,
+        "edges": []
+      }
+    ],
+    "routedist_S_NE_80_20": [
+      {
+        "route_id": null,
+        "edges": []
+      },
+      {
+        "route_id": null,
+        "edges": []
+      }
+    ],
+    "routedist_S_NE_70_30": [
+      {
+        "route_id": null,
+        "edges": []
+      },
+      {
+        "route_id": null,
+        "edges": []
+      }
+    ],
+    "routedist_S_NE_60_40": [
+      {
+        "route_id": null,
+        "edges": []
+      },
+      {
+        "route_id": null,
+        "edges": []
+      }
+    ],
+    "routedist_S_NE_50_50": [
+      {
+        "route_id": null,
+        "edges": []
+      },
+      {
+        "route_id": null,
+        "edges": []
+      }
+    ],
+    "routedist_S_NE_40_60": [
+      {
+        "route_id": null,
+        "edges": []
+      },
+      {
+        "route_id": null,
+        "edges": []
+      }
+    ],
+    "routedist_S_NE_30_70": [
+      {
+        "route_id": null,
+        "edges": []
+      },
+      {
+        "route_id": null,
+        "edges": []
+      }
+    ],
+    "routedist_S_NE_20_80": [
+      {
+        "route_id": null,
+        "edges": []
+      },
+      {
+        "route_id": null,
+        "edges": []
+      }
+    ],
+    "routedist_S_NE_10_90": [
+      {
+        "route_id": null,
+        "edges": []
+      },
+      {
+        "route_id": null,
+        "edges": []
+      }
+    ],
+    "routedist_S_NE_0_100": [
+      {
+        "route_id": null,
+        "edges": []
+      },
+      {
+        "route_id": null,
+        "edges": []
+      }
+    ],
+    "routedist_N_S_Router3toRouter123_100_0": [
+      {
+        "route_id": null,
+        "edges": []
+      },
+      {
+        "route_id": null,
+        "edges": []
+      }
+    ],
+    "routedist_N_S_Router3toRouter123_90_10": [
+      {
+        "route_id": null,
+        "edges": []
+      },
+      {
+        "route_id": null,
+        "edges": []
+      }
+    ],
+    "routedist_N_S_Router3toRouter123_80_20": [
+      {
+        "route_id": null,
+        "edges": []
+      },
+      {
+        "route_id": null,
+        "edges": []
+      }
+    ],
+    "routedist_N_S_Router3toRouter123_70_30": [
+      {
+        "route_id": null,
+        "edges": []
+      },
+      {
+        "route_id": null,
+        "edges": []
+      }
+    ],
+    "routedist_N_S_Router3toRouter123_60_40": [
+      {
+        "route_id": null,
+        "edges": []
+      },
+      {
+        "route_id": null,
+        "edges": []
+      }
+    ],
+    "routedist_N_S_Router3toRouter123_50_50": [
+      {
+        "route_id": null,
+        "edges": []
+      },
+      {
+        "route_id": null,
+        "edges": []
+      }
+    ],
+    "routedist_N_S_Router3toRouter123_40_60": [
+      {
+        "route_id": null,
+        "edges": []
+      },
+      {
+        "route_id": null,
+        "edges": []
+      }
+    ],
+    "routedist_N_S_Router3toRouter123_30_70": [
+      {
+        "route_id": null,
+        "edges": []
+      },
+      {
+        "route_id": null,
+        "edges": []
+      }
+    ],
+    "routedist_N_S_Router3toRouter123_20_80": [
+      {
+        "route_id": null,
+        "edges": []
+      },
+      {
+        "route_id": null,
+        "edges": []
+      }
+    ],
+    "routedist_N_S_Router3toRouter123_10_90": [
+      {
+        "route_id": null,
+        "edges": []
+      },
+      {
+        "route_id": null,
+        "edges": []
+      }
+    ],
+    "routedist_N_S_Router3toRouter123_0_100": [
+      {
+        "route_id": null,
+        "edges": []
+      },
+      {
+        "route_id": null,
+        "edges": []
+      }
+    ],
+    "routedist_N_SE_100_0": [
+      {
+        "route_id": null,
+        "edges": []
+      },
+      {
+        "route_id": null,
+        "edges": []
+      }
+    ],
+    "routedist_N_SE_90_10": [
+      {
+        "route_id": null,
+        "edges": []
+      },
+      {
+        "route_id": null,
+        "edges": []
+      }
+    ],
+    "routedist_N_SE_80_20": [
+      {
+        "route_id": null,
+        "edges": []
+      },
+      {
+        "route_id": null,
+        "edges": []
+      }
+    ],
+    "routedist_N_SE_70_30": [
+      {
+        "route_id": null,
+        "edges": []
+      },
+      {
+        "route_id": null,
+        "edges": []
+      }
+    ],
+    "routedist_N_SE_60_40": [
+      {
+        "route_id": null,
+        "edges": []
+      },
+      {
+        "route_id": null,
+        "edges": []
+      }
+    ],
+    "routedist_N_SE_50_50": [
+      {
+        "route_id": null,
+        "edges": []
+      },
+      {
+        "route_id": null,
+        "edges": []
+      }
+    ],
+    "routedist_N_SE_40_60": [
+      {
+        "route_id": null,
+        "edges": []
+      },
+      {
+        "route_id": null,
+        "edges": []
+      }
+    ],
+    "routedist_N_SE_30_70": [
+      {
+        "route_id": null,
+        "edges": []
+      },
+      {
+        "route_id": null,
+        "edges": []
+      }
+    ],
+    "routedist_N_SE_20_80": [
+      {
+        "route_id": null,
+        "edges": []
+      },
+      {
+        "route_id": null,
+        "edges": []
+      }
+    ],
+    "routedist_N_SE_10_90": [
+      {
+        "route_id": null,
+        "edges": []
+      },
+      {
+        "route_id": null,
+        "edges": []
+      }
+    ],
+    "routedist_N_SE_0_100": [
+      {
+        "route_id": null,
+        "edges": []
+      },
+      {
+        "route_id": null,
+        "edges": []
+      }
+    ],
+    "routedist_equal_EN_S_border": [
+      {
+        "route_id": null,
+        "edges": []
+      },
+      {
+        "route_id": null,
+        "edges": []
+      }
+    ]
+  },
+  "route_plans": [
+    {
+      "hour_index": 0,
+      "minute_index": 0,
+      "demand_row_index": 0,
+      "global_time_seconds": 0,
+      "route_ids": {
+        "eastbound": "routedist_E_NS_80_20",
+        "southbound": "routedist_ES_N_Router123toRouter3_30_70",
+        "northbound": "routedist_N_S_Router3toRouter123_80_20",
+        "northbound_south_east": "routedist_N_SE_0_100",
+        "border": "routedist_equal_EN_S_border",
+        "southbound_route": "routedist_S_NE_40_60"
+      },
+      "vehicle_ids": {
+        "eastbound": [],
+        "southbound": [],
+        "northbound": [],
+        "northbound_south_east": [],
+        "border": [],
+        "southbound_route": []
+      },
+      "discovered_cohorts": {
+        "eastbound": [],
+        "southbound": [],
+        "northbound": [],
+        "northbound_south_east": [],
+        "border": [],
+        "southbound_route": []
+      }
+    },
+    {
+      "hour_index": 0,
+      "minute_index": 1,
+      "demand_row_index": 1,
+      "global_time_seconds": 60,
+      "route_ids": {
+        "eastbound": "routedist_E_NS_90_10",
+        "southbound": "routedist_ES_N_Router123toRouter3_10_90",
+        "northbound": "routedist_N_S_Router3toRouter123_50_50",
+        "northbound_south_east": "routedist_N_SE_30_70",
+        "border": "routedist_equal_EN_S_border",
+        "southbound_route": "routedist_S_NE_50_50"
+      },
+      "vehicle_ids": {
+        "eastbound": [],
+        "southbound": [],
+        "northbound": [],
+        "northbound_south_east": [],
+        "border": [],
+        "southbound_route": []
+      },
+      "discovered_cohorts": {
+        "eastbound": [
+          {
+            "route_id": "routedist_E_NS_80_20",
+            "vehicle_ids": [
+              "flow_truck1_onramp_x15_E.1",
+              "flow_truck1_onramp_x15_E.0",
+              "flow_car1_onramp_x15_E.0",
+              "flow_car1_temporary_N_S.0",
+              "flow_car1_temporary_N_S.1",
+              "flow_car1_onramp_x15_E.1",
+              "flow_truck1_onramp1_ES_N.0",
+              "flow_car1_onramp1_N_ES.0",
+              "flow_truck1_onramp_x15_E.2",
+              "flow_car1_onramp1_ES_N.0",
+              "flow_car1_onramp_x15_E.2",
+              "flow_truck1_E_NS.0",
+              "flow_car1_onramp1_ES_N.1",
+              "flow_truck1_onramp1_ES_N.1",
+              "flow_car1_E_NS.0",
+              "flow_truck1_onramp1_ES_N.2",
+              "flow_car1_onramp1_N_ES.1",
+              "flow_truck1_temporary_N_S.0",
+              "flow_car1_onramp1_N_ES.2",
+              "flow_car1_temporary_N_S.2",
+              "flow_car1_E_NS.1",
+              "caliTruck1_x16_N_onRamp.0.0",
+              "caliCar1_S_NE11_0.0.0",
+              "flow_truck1_onramp1_N_ES.0",
+              "flow_truck1_E_NS.1",
+              "caliCar1_x16_N_onRamp.0.0",
+              "caliCar1_x16_N_onRamp.0.1",
+              "flow_truck1_temporary_N_S.1",
+              "caliCar1_S_NE11_0.0.1",
+              "caliTruck1_x16_N_onRamp.0.1",
+              "flow_car1_E_NS.2",
+              "caliTruck1_S_NE11_0.0.0",
+              "flow_truck1_onramp1_N_ES.1",
+              "flow_car1_onramp1_ES_N.2",
+              "caliTruck1_S_NE11_0.0.2",
+              "caliTruck1_S_NE11_0.0.1",
+              "flow_truck1_temporary_N_S.2",
+              "flow_truck1_onramp1_N_ES.2",
+              "caliCar1_x16_N_onRamp.0.2",
+              "caliTruck1_x16_N_onRamp.0.2",
+              "caliCar1_S_NE11_0.0.2"
+            ],
+            "discovered_at_global_time_seconds": 0
+          }
+        ],
+        "southbound": [
+          {
+            "route_id": "routedist_ES_N_Router123toRouter3_30_70",
+            "vehicle_ids": [
+              "flow_truck1_onramp_x15_E.1",
+              "flow_truck1_onramp_x15_E.0",
+              "flow_car1_onramp_x15_E.0",
+              "flow_car1_temporary_N_S.0",
+              "flow_car1_temporary_N_S.1",
+              "flow_car1_onramp_x15_E.1",
+              "flow_truck1_onramp1_ES_N.0",
+              "flow_car1_onramp1_N_ES.0",
+              "flow_truck1_onramp_x15_E.2",
+              "flow_car1_onramp1_ES_N.0",
+              "flow_car1_onramp_x15_E.2",
+              "flow_truck1_E_NS.0",
+              "flow_car1_onramp1_ES_N.1",
+              "flow_truck1_onramp1_ES_N.1",
+              "flow_car1_E_NS.0",
+              "flow_truck1_onramp1_ES_N.2",
+              "flow_car1_onramp1_N_ES.1",
+              "flow_truck1_temporary_N_S.0",
+              "flow_car1_onramp1_N_ES.2",
+              "flow_car1_temporary_N_S.2",
+              "flow_car1_E_NS.1",
+              "caliTruck1_x16_N_onRamp.0.0",
+              "caliCar1_S_NE11_0.0.0",
+              "flow_truck1_onramp1_N_ES.0",
+              "flow_truck1_E_NS.1",
+              "caliCar1_x16_N_onRamp.0.0",
+              "caliCar1_x16_N_onRamp.0.1",
+              "flow_truck1_temporary_N_S.1",
+              "caliCar1_S_NE11_0.0.1",
+              "caliTruck1_x16_N_onRamp.0.1",
+              "flow_car1_E_NS.2",
+              "caliTruck1_S_NE11_0.0.0",
+              "flow_truck1_onramp1_N_ES.1",
+              "flow_car1_onramp1_ES_N.2",
+              "caliTruck1_S_NE11_0.0.2",
+              "caliTruck1_S_NE11_0.0.1",
+              "flow_truck1_temporary_N_S.2",
+              "flow_truck1_onramp1_N_ES.2",
+              "caliCar1_x16_N_onRamp.0.2",
+              "caliTruck1_x16_N_onRamp.0.2",
+              "caliCar1_S_NE11_0.0.2"
+            ],
+            "discovered_at_global_time_seconds": 0
+          }
+        ],
+        "northbound": [
+          {
+            "route_id": "routedist_N_S_Router3toRouter123_80_20",
+            "vehicle_ids": [
+              "flow_truck1_onramp_x15_E.1",
+              "flow_truck1_onramp_x15_E.0",
+              "flow_car1_onramp_x15_E.0",
+              "flow_car1_temporary_N_S.0",
+              "flow_car1_temporary_N_S.1",
+              "flow_car1_onramp_x15_E.1",
+              "flow_truck1_onramp1_ES_N.0",
+              "flow_car1_onramp1_N_ES.0",
+              "flow_truck1_onramp_x15_E.2",
+              "flow_car1_onramp1_ES_N.0",
+              "flow_car1_onramp_x15_E.2",
+              "flow_truck1_E_NS.0",
+              "flow_car1_onramp1_ES_N.1",
+              "flow_truck1_onramp1_ES_N.1",
+              "flow_car1_E_NS.0",
+              "flow_truck1_onramp1_ES_N.2",
+              "flow_car1_onramp1_N_ES.1",
+              "flow_truck1_temporary_N_S.0",
+              "flow_car1_onramp1_N_ES.2",
+              "flow_car1_temporary_N_S.2",
+              "flow_car1_E_NS.1",
+              "caliTruck1_x16_N_onRamp.0.0",
+              "caliCar1_S_NE11_0.0.0",
+              "flow_truck1_onramp1_N_ES.0",
+              "flow_truck1_E_NS.1",
+              "caliCar1_x16_N_onRamp.0.0",
+              "caliCar1_x16_N_onRamp.0.1",
+              "flow_truck1_temporary_N_S.1",
+              "caliCar1_S_NE11_0.0.1",
+              "caliTruck1_x16_N_onRamp.0.1",
+              "flow_car1_E_NS.2",
+              "caliTruck1_S_NE11_0.0.0",
+              "flow_truck1_onramp1_N_ES.1",
+              "flow_car1_onramp1_ES_N.2",
+              "caliTruck1_S_NE11_0.0.2",
+              "caliTruck1_S_NE11_0.0.1",
+              "flow_truck1_temporary_N_S.2",
+              "flow_truck1_onramp1_N_ES.2",
+              "caliCar1_x16_N_onRamp.0.2",
+              "caliTruck1_x16_N_onRamp.0.2",
+              "caliCar1_S_NE11_0.0.2"
+            ],
+            "discovered_at_global_time_seconds": 0
+          }
+        ],
+        "northbound_south_east": [
+          {
+            "route_id": "routedist_N_SE_0_100",
+            "vehicle_ids": [
+              "flow_truck1_onramp_x15_E.1",
+              "flow_truck1_onramp_x15_E.0",
+              "flow_car1_onramp_x15_E.0",
+              "flow_car1_temporary_N_S.0",
+              "flow_car1_temporary_N_S.1",
+              "flow_car1_onramp_x15_E.1",
+              "flow_truck1_onramp1_ES_N.0",
+              "flow_car1_onramp1_N_ES.0",
+              "flow_truck1_onramp_x15_E.2",
+              "flow_car1_onramp1_ES_N.0",
+              "flow_car1_onramp_x15_E.2",
+              "flow_truck1_E_NS.0",
+              "flow_car1_onramp1_ES_N.1",
+              "flow_truck1_onramp1_ES_N.1",
+              "flow_car1_E_NS.0",
+              "flow_truck1_onramp1_ES_N.2",
+              "flow_car1_onramp1_N_ES.1",
+              "flow_truck1_temporary_N_S.0",
+              "flow_car1_onramp1_N_ES.2",
+              "flow_car1_temporary_N_S.2",
+              "flow_car1_E_NS.1",
+              "caliTruck1_x16_N_onRamp.0.0",
+              "caliCar1_S_NE11_0.0.0",
+              "flow_truck1_onramp1_N_ES.0",
+              "flow_truck1_E_NS.1",
+              "caliCar1_x16_N_onRamp.0.0",
+              "caliCar1_x16_N_onRamp.0.1",
+              "flow_truck1_temporary_N_S.1",
+              "caliCar1_S_NE11_0.0.1",
+              "caliTruck1_x16_N_onRamp.0.1",
+              "flow_car1_E_NS.2",
+              "caliTruck1_S_NE11_0.0.0",
+              "flow_truck1_onramp1_N_ES.1",
+              "flow_car1_onramp1_ES_N.2",
+              "caliTruck1_S_NE11_0.0.2",
+              "caliTruck1_S_NE11_0.0.1",
+              "flow_truck1_temporary_N_S.2",
+              "flow_truck1_onramp1_N_ES.2",
+              "caliCar1_x16_N_onRamp.0.2",
+              "caliTruck1_x16_N_onRamp.0.2",
+              "caliCar1_S_NE11_0.0.2"
+            ],
+            "discovered_at_global_time_seconds": 0
+          }
+        ],
+        "border": [
+          {
+            "route_id": "routedist_equal_EN_S_border",
+            "vehicle_ids": [
+              "flow_truck1_onramp_x15_E.1",
+              "flow_truck1_onramp_x15_E.0",
+              "flow_car1_onramp_x15_E.0",
+              "flow_car1_temporary_N_S.0",
+              "flow_car1_temporary_N_S.1",
+              "flow_car1_onramp_x15_E.1",
+              "flow_truck1_onramp1_ES_N.0",
+              "flow_car1_onramp1_N_ES.0",
+              "flow_truck1_onramp_x15_E.2",
+              "flow_car1_onramp1_ES_N.0",
+              "flow_car1_onramp_x15_E.2",
+              "flow_truck1_E_NS.0",
+              "flow_car1_onramp1_ES_N.1",
+              "flow_truck1_onramp1_ES_N.1",
+              "flow_car1_E_NS.0",
+              "flow_truck1_onramp1_ES_N.2",
+              "flow_car1_onramp1_N_ES.1",
+              "flow_truck1_temporary_N_S.0",
+              "flow_car1_onramp1_N_ES.2",
+              "flow_car1_temporary_N_S.2",
+              "flow_car1_E_NS.1",
+              "caliTruck1_x16_N_onRamp.0.0",
+              "caliCar1_S_NE11_0.0.0",
+              "flow_truck1_onramp1_N_ES.0",
+              "flow_truck1_E_NS.1",
+              "caliCar1_x16_N_onRamp.0.0",
+              "caliCar1_x16_N_onRamp.0.1",
+              "flow_truck1_temporary_N_S.1",
+              "caliCar1_S_NE11_0.0.1",
+              "caliTruck1_x16_N_onRamp.0.1",
+              "flow_car1_E_NS.2",
+              "caliTruck1_S_NE11_0.0.0",
+              "flow_truck1_onramp1_N_ES.1",
+              "flow_car1_onramp1_ES_N.2",
+              "caliTruck1_S_NE11_0.0.2",
+              "caliTruck1_S_NE11_0.0.1",
+              "flow_truck1_temporary_N_S.2",
+              "flow_truck1_onramp1_N_ES.2",
+              "caliCar1_x16_N_onRamp.0.2",
+              "caliTruck1_x16_N_onRamp.0.2",
+              "caliCar1_S_NE11_0.0.2"
+            ],
+            "discovered_at_global_time_seconds": 0
+          }
+        ],
+        "southbound_route": [
+          {
+            "route_id": "routedist_S_NE_40_60",
+            "vehicle_ids": [
+              "flow_truck1_onramp_x15_E.1",
+              "flow_truck1_onramp_x15_E.0",
+              "flow_car1_onramp_x15_E.0",
+              "flow_car1_temporary_N_S.0",
+              "flow_car1_temporary_N_S.1",
+              "flow_car1_onramp_x15_E.1",
+              "flow_truck1_onramp1_ES_N.0",
+              "flow_car1_onramp1_N_ES.0",
+              "flow_truck1_onramp_x15_E.2",
+              "flow_car1_onramp1_ES_N.0",
+              "flow_car1_onramp_x15_E.2",
+              "flow_truck1_E_NS.0",
+              "flow_car1_onramp1_ES_N.1",
+              "flow_truck1_onramp1_ES_N.1",
+              "flow_car1_E_NS.0",
+              "flow_truck1_onramp1_ES_N.2",
+              "flow_car1_onramp1_N_ES.1",
+              "flow_truck1_temporary_N_S.0",
+              "flow_car1_onramp1_N_ES.2",
+              "flow_car1_temporary_N_S.2",
+              "flow_car1_E_NS.1",
+              "caliTruck1_x16_N_onRamp.0.0",
+              "caliCar1_S_NE11_0.0.0",
+              "flow_truck1_onramp1_N_ES.0",
+              "flow_truck1_E_NS.1",
+              "caliCar1_x16_N_onRamp.0.0",
+              "caliCar1_x16_N_onRamp.0.1",
+              "flow_truck1_temporary_N_S.1",
+              "caliCar1_S_NE11_0.0.1",
+              "caliTruck1_x16_N_onRamp.0.1",
+              "flow_car1_E_NS.2",
+              "caliTruck1_S_NE11_0.0.0",
+              "flow_truck1_onramp1_N_ES.1",
+              "flow_car1_onramp1_ES_N.2",
+              "caliTruck1_S_NE11_0.0.2",
+              "caliTruck1_S_NE11_0.0.1",
+              "flow_truck1_temporary_N_S.2",
+              "flow_truck1_onramp1_N_ES.2",
+              "caliCar1_x16_N_onRamp.0.2",
+              "caliTruck1_x16_N_onRamp.0.2",
+              "caliCar1_S_NE11_0.0.2"
+            ],
+            "discovered_at_global_time_seconds": 0
+          }
+        ]
+      }
+    }
+  ],
+  "vehicle_discovery": [
+    {
+      "hour_index": 0,
+      "minute_index": 0,
+      "demand_row_index": 0,
+      "global_time_start": 0,
+      "global_time_end": 60,
+      "simulation_steps": 240,
+      "one_second_discovery_samples": 60,
+      "discovered_ids_by_route_pair": {
+        "eastbound": [
+          "flow_truck1_onramp_x15_E.1",
+          "flow_truck1_onramp_x15_E.0",
+          "flow_car1_onramp_x15_E.0",
+          "flow_car1_temporary_N_S.0",
+          "flow_car1_temporary_N_S.1",
+          "flow_car1_onramp_x15_E.1",
+          "flow_truck1_onramp1_ES_N.0",
+          "flow_car1_onramp1_N_ES.0",
+          "flow_truck1_onramp_x15_E.2",
+          "flow_car1_onramp1_ES_N.0",
+          "flow_car1_onramp_x15_E.2",
+          "flow_truck1_E_NS.0",
+          "flow_car1_onramp1_ES_N.1",
+          "flow_truck1_onramp1_ES_N.1",
+          "flow_car1_E_NS.0",
+          "flow_truck1_onramp1_ES_N.2",
+          "flow_car1_onramp1_N_ES.1",
+          "flow_truck1_temporary_N_S.0",
+          "flow_car1_onramp1_N_ES.2",
+          "flow_car1_temporary_N_S.2",
+          "flow_car1_E_NS.1",
+          "caliTruck1_x16_N_onRamp.0.0",
+          "caliCar1_S_NE11_0.0.0",
+          "flow_truck1_onramp1_N_ES.0",
+          "flow_truck1_E_NS.1",
+          "caliCar1_x16_N_onRamp.0.0",
+          "caliCar1_x16_N_onRamp.0.1",
+          "flow_truck1_temporary_N_S.1",
+          "caliCar1_S_NE11_0.0.1",
+          "caliTruck1_x16_N_onRamp.0.1",
+          "flow_car1_E_NS.2",
+          "caliTruck1_S_NE11_0.0.0",
+          "flow_truck1_onramp1_N_ES.1",
+          "flow_car1_onramp1_ES_N.2",
+          "caliTruck1_S_NE11_0.0.2",
+          "caliTruck1_S_NE11_0.0.1",
+          "flow_truck1_temporary_N_S.2",
+          "flow_truck1_onramp1_N_ES.2",
+          "caliCar1_x16_N_onRamp.0.2",
+          "caliTruck1_x16_N_onRamp.0.2",
+          "caliCar1_S_NE11_0.0.2"
+        ],
+        "southbound": [
+          "flow_truck1_onramp_x15_E.1",
+          "flow_truck1_onramp_x15_E.0",
+          "flow_car1_onramp_x15_E.0",
+          "flow_car1_temporary_N_S.0",
+          "flow_car1_temporary_N_S.1",
+          "flow_car1_onramp_x15_E.1",
+          "flow_truck1_onramp1_ES_N.0",
+          "flow_car1_onramp1_N_ES.0",
+          "flow_truck1_onramp_x15_E.2",
+          "flow_car1_onramp1_ES_N.0",
+          "flow_car1_onramp_x15_E.2",
+          "flow_truck1_E_NS.0",
+          "flow_car1_onramp1_ES_N.1",
+          "flow_truck1_onramp1_ES_N.1",
+          "flow_car1_E_NS.0",
+          "flow_truck1_onramp1_ES_N.2",
+          "flow_car1_onramp1_N_ES.1",
+          "flow_truck1_temporary_N_S.0",
+          "flow_car1_onramp1_N_ES.2",
+          "flow_car1_temporary_N_S.2",
+          "flow_car1_E_NS.1",
+          "caliTruck1_x16_N_onRamp.0.0",
+          "caliCar1_S_NE11_0.0.0",
+          "flow_truck1_onramp1_N_ES.0",
+          "flow_truck1_E_NS.1",
+          "caliCar1_x16_N_onRamp.0.0",
+          "caliCar1_x16_N_onRamp.0.1",
+          "flow_truck1_temporary_N_S.1",
+          "caliCar1_S_NE11_0.0.1",
+          "caliTruck1_x16_N_onRamp.0.1",
+          "flow_car1_E_NS.2",
+          "caliTruck1_S_NE11_0.0.0",
+          "flow_truck1_onramp1_N_ES.1",
+          "flow_car1_onramp1_ES_N.2",
+          "caliTruck1_S_NE11_0.0.2",
+          "caliTruck1_S_NE11_0.0.1",
+          "flow_truck1_temporary_N_S.2",
+          "flow_truck1_onramp1_N_ES.2",
+          "caliCar1_x16_N_onRamp.0.2",
+          "caliTruck1_x16_N_onRamp.0.2",
+          "caliCar1_S_NE11_0.0.2"
+        ],
+        "northbound": [
+          "flow_truck1_onramp_x15_E.1",
+          "flow_truck1_onramp_x15_E.0",
+          "flow_car1_onramp_x15_E.0",
+          "flow_car1_temporary_N_S.0",
+          "flow_car1_temporary_N_S.1",
+          "flow_car1_onramp_x15_E.1",
+          "flow_truck1_onramp1_ES_N.0",
+          "flow_car1_onramp1_N_ES.0",
+          "flow_truck1_onramp_x15_E.2",
+          "flow_car1_onramp1_ES_N.0",
+          "flow_car1_onramp_x15_E.2",
+          "flow_truck1_E_NS.0",
+          "flow_car1_onramp1_ES_N.1",
+          "flow_truck1_onramp1_ES_N.1",
+          "flow_car1_E_NS.0",
+          "flow_truck1_onramp1_ES_N.2",
+          "flow_car1_onramp1_N_ES.1",
+          "flow_truck1_temporary_N_S.0",
+          "flow_car1_onramp1_N_ES.2",
+          "flow_car1_temporary_N_S.2",
+          "flow_car1_E_NS.1",
+          "caliTruck1_x16_N_onRamp.0.0",
+          "caliCar1_S_NE11_0.0.0",
+          "flow_truck1_onramp1_N_ES.0",
+          "flow_truck1_E_NS.1",
+          "caliCar1_x16_N_onRamp.0.0",
+          "caliCar1_x16_N_onRamp.0.1",
+          "flow_truck1_temporary_N_S.1",
+          "caliCar1_S_NE11_0.0.1",
+          "caliTruck1_x16_N_onRamp.0.1",
+          "flow_car1_E_NS.2",
+          "caliTruck1_S_NE11_0.0.0",
+          "flow_truck1_onramp1_N_ES.1",
+          "flow_car1_onramp1_ES_N.2",
+          "caliTruck1_S_NE11_0.0.2",
+          "caliTruck1_S_NE11_0.0.1",
+          "flow_truck1_temporary_N_S.2",
+          "flow_truck1_onramp1_N_ES.2",
+          "caliCar1_x16_N_onRamp.0.2",
+          "caliTruck1_x16_N_onRamp.0.2",
+          "caliCar1_S_NE11_0.0.2"
+        ],
+        "northbound_south_east": [
+          "flow_truck1_onramp_x15_E.1",
+          "flow_truck1_onramp_x15_E.0",
+          "flow_car1_onramp_x15_E.0",
+          "flow_car1_temporary_N_S.0",
+          "flow_car1_temporary_N_S.1",
+          "flow_car1_onramp_x15_E.1",
+          "flow_truck1_onramp1_ES_N.0",
+          "flow_car1_onramp1_N_ES.0",
+          "flow_truck1_onramp_x15_E.2",
+          "flow_car1_onramp1_ES_N.0",
+          "flow_car1_onramp_x15_E.2",
+          "flow_truck1_E_NS.0",
+          "flow_car1_onramp1_ES_N.1",
+          "flow_truck1_onramp1_ES_N.1",
+          "flow_car1_E_NS.0",
+          "flow_truck1_onramp1_ES_N.2",
+          "flow_car1_onramp1_N_ES.1",
+          "flow_truck1_temporary_N_S.0",
+          "flow_car1_onramp1_N_ES.2",
+          "flow_car1_temporary_N_S.2",
+          "flow_car1_E_NS.1",
+          "caliTruck1_x16_N_onRamp.0.0",
+          "caliCar1_S_NE11_0.0.0",
+          "flow_truck1_onramp1_N_ES.0",
+          "flow_truck1_E_NS.1",
+          "caliCar1_x16_N_onRamp.0.0",
+          "caliCar1_x16_N_onRamp.0.1",
+          "flow_truck1_temporary_N_S.1",
+          "caliCar1_S_NE11_0.0.1",
+          "caliTruck1_x16_N_onRamp.0.1",
+          "flow_car1_E_NS.2",
+          "caliTruck1_S_NE11_0.0.0",
+          "flow_truck1_onramp1_N_ES.1",
+          "flow_car1_onramp1_ES_N.2",
+          "caliTruck1_S_NE11_0.0.2",
+          "caliTruck1_S_NE11_0.0.1",
+          "flow_truck1_temporary_N_S.2",
+          "flow_truck1_onramp1_N_ES.2",
+          "caliCar1_x16_N_onRamp.0.2",
+          "caliTruck1_x16_N_onRamp.0.2",
+          "caliCar1_S_NE11_0.0.2"
+        ],
+        "border": [
+          "flow_truck1_onramp_x15_E.1",
+          "flow_truck1_onramp_x15_E.0",
+          "flow_car1_onramp_x15_E.0",
+          "flow_car1_temporary_N_S.0",
+          "flow_car1_temporary_N_S.1",
+          "flow_car1_onramp_x15_E.1",
+          "flow_truck1_onramp1_ES_N.0",
+          "flow_car1_onramp1_N_ES.0",
+          "flow_truck1_onramp_x15_E.2",
+          "flow_car1_onramp1_ES_N.0",
+          "flow_car1_onramp_x15_E.2",
+          "flow_truck1_E_NS.0",
+          "flow_car1_onramp1_ES_N.1",
+          "flow_truck1_onramp1_ES_N.1",
+          "flow_car1_E_NS.0",
+          "flow_truck1_onramp1_ES_N.2",
+          "flow_car1_onramp1_N_ES.1",
+          "flow_truck1_temporary_N_S.0",
+          "flow_car1_onramp1_N_ES.2",
+          "flow_car1_temporary_N_S.2",
+          "flow_car1_E_NS.1",
+          "caliTruck1_x16_N_onRamp.0.0",
+          "caliCar1_S_NE11_0.0.0",
+          "flow_truck1_onramp1_N_ES.0",
+          "flow_truck1_E_NS.1",
+          "caliCar1_x16_N_onRamp.0.0",
+          "caliCar1_x16_N_onRamp.0.1",
+          "flow_truck1_temporary_N_S.1",
+          "caliCar1_S_NE11_0.0.1",
+          "caliTruck1_x16_N_onRamp.0.1",
+          "flow_car1_E_NS.2",
+          "caliTruck1_S_NE11_0.0.0",
+          "flow_truck1_onramp1_N_ES.1",
+          "flow_car1_onramp1_ES_N.2",
+          "caliTruck1_S_NE11_0.0.2",
+          "caliTruck1_S_NE11_0.0.1",
+          "flow_truck1_temporary_N_S.2",
+          "flow_truck1_onramp1_N_ES.2",
+          "caliCar1_x16_N_onRamp.0.2",
+          "caliTruck1_x16_N_onRamp.0.2",
+          "caliCar1_S_NE11_0.0.2"
+        ],
+        "southbound_route": [
+          "flow_truck1_onramp_x15_E.1",
+          "flow_truck1_onramp_x15_E.0",
+          "flow_car1_onramp_x15_E.0",
+          "flow_car1_temporary_N_S.0",
+          "flow_car1_temporary_N_S.1",
+          "flow_car1_onramp_x15_E.1",
+          "flow_truck1_onramp1_ES_N.0",
+          "flow_car1_onramp1_N_ES.0",
+          "flow_truck1_onramp_x15_E.2",
+          "flow_car1_onramp1_ES_N.0",
+          "flow_car1_onramp_x15_E.2",
+          "flow_truck1_E_NS.0",
+          "flow_car1_onramp1_ES_N.1",
+          "flow_truck1_onramp1_ES_N.1",
+          "flow_car1_E_NS.0",
+          "flow_truck1_onramp1_ES_N.2",
+          "flow_car1_onramp1_N_ES.1",
+          "flow_truck1_temporary_N_S.0",
+          "flow_car1_onramp1_N_ES.2",
+          "flow_car1_temporary_N_S.2",
+          "flow_car1_E_NS.1",
+          "caliTruck1_x16_N_onRamp.0.0",
+          "caliCar1_S_NE11_0.0.0",
+          "flow_truck1_onramp1_N_ES.0",
+          "flow_truck1_E_NS.1",
+          "caliCar1_x16_N_onRamp.0.0",
+          "caliCar1_x16_N_onRamp.0.1",
+          "flow_truck1_temporary_N_S.1",
+          "caliCar1_S_NE11_0.0.1",
+          "caliTruck1_x16_N_onRamp.0.1",
+          "flow_car1_E_NS.2",
+          "caliTruck1_S_NE11_0.0.0",
+          "flow_truck1_onramp1_N_ES.1",
+          "flow_car1_onramp1_ES_N.2",
+          "caliTruck1_S_NE11_0.0.2",
+          "caliTruck1_S_NE11_0.0.1",
+          "flow_truck1_temporary_N_S.2",
+          "flow_truck1_onramp1_N_ES.2",
+          "caliCar1_x16_N_onRamp.0.2",
+          "caliTruck1_x16_N_onRamp.0.2",
+          "caliCar1_S_NE11_0.0.2"
+        ]
+      }
+    }
+  ],
+  "route_operations": [
+    {
+      "hour_index": 0,
+      "minute_index": 1,
+      "global_time_seconds": 60,
+      "vehicle_id": "flow_truck1_temporary_N_S.0",
+      "old_route_id": "!flow_truck1_temporary_N_S.0!var#1",
+      "old_route_edges": [
+        "N_ES146",
+        "N_ES147",
+        "N_ES148",
+        "N_ES149"
+      ],
+      "requested_route_id": "routedist_N_S_Router3toRouter123_80_20",
+      "returned_route_id": "route_N_S_fromRouter3toOffRamp1",
+      "returned_route_edges": [
+        "N_ES148",
+        "N_ES149",
+        "N_ES150",
+        "N_ES151_offramp1",
+        "N_ES151_offramp1.431"
+      ],
+      "returned": true,
+      "route_readback_matches_distribution": false,
+      "collateral_vehicle_route_changes": [],
+      "authorized_route_ids": [
+        "routedist_ES_N_Router123toRouter3_30_70",
+        "routedist_E_NS_80_20",
+        "routedist_N_SE_0_100",
+        "routedist_N_S_Router3toRouter123_80_20",
+        "routedist_S_NE_40_60",
+        "routedist_equal_EN_S_border"
+      ]
+    }
+  ],
+  "sessions": [
+    {
+      "hour_index": 0,
+      "label": "dtgm_E6E-real-routing-isolati_h00_4f887ea902474402b2839cc3318b6f4c",
+      "connection_version": [
+        22,
+        "SUMO 1.27.1"
+      ],
+      "output_directory": "C:\\Users\\bhara\\AppData\\Local\\Temp\\dtgm_e6e_f3a821_owjcunfo\\sumo_outputs\\E6E-real-routing-isolation_91cea257c8\\e6e_f3a821_0f3f344177914443aee58846f3445d98\\hour_00",
+      "run_local_sumocfg": "C:\\Users\\bhara\\AppData\\Local\\Temp\\dtgm_e6e_f3a821_owjcunfo\\sumo_outputs\\E6E-real-routing-isolation_91cea257c8\\e6e_f3a821_0f3f344177914443aee58846f3445d98\\hour_00\\evaluation.sumocfg",
+      "log_path": "C:\\Users\\bhara\\AppData\\Local\\Temp\\dtgm_e6e_f3a821_owjcunfo\\sumo_outputs\\E6E-real-routing-isolation_91cea257c8\\e6e_f3a821_0f3f344177914443aee58846f3445d98\\hour_00\\sumo.log",
+      "detector_output_paths": [
+        "C:\\Users\\bhara\\AppData\\Local\\Temp\\dtgm_e6e_f3a821_owjcunfo\\sumo_outputs\\E6E-real-routing-isolation_91cea257c8\\e6e_f3a821_0f3f344177914443aee58846f3445d98\\hour_00\\det_car_E_out0.xml",
+        "C:\\Users\\bhara\\AppData\\Local\\Temp\\dtgm_e6e_f3a821_owjcunfo\\sumo_outputs\\E6E-real-routing-isolation_91cea257c8\\e6e_f3a821_0f3f344177914443aee58846f3445d98\\hour_00\\det_car_E_out1.xml",
+        "C:\\Users\\bhara\\AppData\\Local\\Temp\\dtgm_e6e_f3a821_owjcunfo\\sumo_outputs\\E6E-real-routing-isolation_91cea257c8\\e6e_f3a821_0f3f344177914443aee58846f3445d98\\hour_00\\det_truck_E_out1.xml",
+        "C:\\Users\\bhara\\AppData\\Local\\Temp\\dtgm_e6e_f3a821_owjcunfo\\sumo_outputs\\E6E-real-routing-isolation_91cea257c8\\e6e_f3a821_0f3f344177914443aee58846f3445d98\\hour_00\\det_truck_E_out0.xml"
+      ],
+      "loaded_route_id_count": 99,
+      "simulation_start_time": 0.0
+    }
+  ],
+  "permanent_state_checks": {},
+  "dataset_id": "034b0d1c09ccb81c4a6a99abaed5a27ed0e43ba67ad5e81428b8202850756115",
+  "synthetic_q_inputs": {
+    "0": {
+      "q1": 40.0,
+      "q2": 120.0,
+      "q3": 40.0,
+      "q4": 20.0,
+      "q5": 40.0,
+      "q6": 60.0
+    },
+    "1": {
+      "q1": 80.0,
+      "q2": 160.0,
+      "q3": 20.0,
+      "q4": 30.0,
+      "q5": 30.0,
+      "q6": 120.0
+    },
+    "2": {
+      "q1": 20.0,
+      "q2": 100.0,
+      "q3": 60.0,
+      "q4": 40.0,
+      "q5": 20.0,
+      "q6": 80.0
+    },
+    "60": {
+      "q1": 40.0,
+      "q2": 120.0,
+      "q3": 40.0,
+      "q4": 20.0,
+      "q5": 40.0,
+      "q6": 60.0
+    }
+  },
+  "synthetic_record_contract": [
+    "car flow vehicles/hour",
+    "car speed km/h",
+    "truck flow vehicles/hour",
+    "truck speed km/h"
+  ],
+  "configured_route_ids_count": 76,
+  "configured_routing_pairs": {
+    "eastbound": {
+      "start_edge": "E_NS5",
+      "next_edge": "E_NS6",
+      "route_start_id": "E_NS"
+    },
+    "southbound": {
+      "start_edge": "ES_N6",
+      "next_edge": "ES_N7",
+      "route_start_id": "ES_N_Router"
+    },
+    "northbound": {
+      "start_edge": "N_ES148",
+      "next_edge": "N_ES149",
+      "route_start_id": "N_S_Router"
+    },
+    "northbound_south_east": {
+      "start_edge": "N_ES158",
+      "next_edge": "N_ES159",
+      "route_start_id": "N_SE"
+    },
+    "border": {
+      "start_edge": "EN_S1",
+      "next_edge": "EN_S1.136",
+      "route_start_id": "EN_S"
+    },
+    "southbound_route": {
+      "start_edge": "S_NE12",
+      "next_edge": "S_NE13",
+      "route_start_id": "S_NE"
+    }
+  },
+  "initial_routing_state": {
+    "temporary": {
+      "eastbound": [
+        {
+          "vehicle_ids": [],
+          "route_ids": [
+            "routedist_E_NS_80_20"
+          ],
+          "discovered_at_global_time_seconds": [
+            0
+          ]
+        }
+      ],
+      "southbound": [
+        {
+          "vehicle_ids": [],
+          "route_ids": [
+            "routedist_ES_N_Router123toRouter3_30_70"
+          ],
+          "discovered_at_global_time_seconds": [
+            0
+          ]
+        }
+      ],
+      "northbound": [
+        {
+          "vehicle_ids": [],
+          "route_ids": [
+            "routedist_N_S_Router3toRouter123_80_20"
+          ],
+          "discovered_at_global_time_seconds": [
+            0
+          ]
+        }
+      ],
+      "northbound_south_east": [
+        {
+          "vehicle_ids": [],
+          "route_ids": [
+            "routedist_N_SE_0_100"
+          ],
+          "discovered_at_global_time_seconds": [
+            0
+          ]
+        }
+      ],
+      "border": [
+        {
+          "vehicle_ids": [],
+          "route_ids": [
+            "routedist_equal_EN_S_border"
+          ],
+          "discovered_at_global_time_seconds": [
+            0
+          ]
+        }
+      ],
+      "southbound_route": [
+        {
+          "vehicle_ids": [],
+          "route_ids": [
+            "routedist_S_NE_40_60"
+          ],
+          "discovered_at_global_time_seconds": [
+            0
+          ]
+        }
+      ]
+    },
+    "permanent": {}
+  },
+  "final_cleanup": [
+    {
+      "label": "dtgm_E6E-real-routing-isolati_h00_4f887ea902474402b2839cc3318b6f4c",
+      "label_unregistered": true,
+      "process_exit_code": 1,
+      "process_alive": false,
+      "termination_methods": [
+        "terminate"
+      ],
+      "close_succeeded": true
+    }
+  ],
+  "source_hash_mismatches": [],
+  "error": {
+    "type": "RuntimeError",
+    "message": "SUMO route readback for 'flow_truck1_temporary_N_S.0' is not a member of requested route distribution 'routedist_N_S_Router3toRouter123_80_20'.",
+    "traceback": "Traceback (most recent call last):\n  File \"C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II\\e6e_dynamic_routing_verify_f3a821.py\", line 517, in main\n    state, before_minute1, after_minute1, ops1 = route_update(session0, 0, 1, state)\n  File \"C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II\\e6e_dynamic_routing_verify_f3a821.py\", line 482, in route_update\n    updated = routing.routing_update(\n  File \"C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II\\sumo_dynamic_routing_adapter.py\", line 312, in routing_update\n    set_route_id(vehicle_id, cohort_route_id)\n  File \"C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II\\e6e_dynamic_routing_verify_f3a821.py\", line 458, in traced_set_route\n    raise RuntimeError(\nRuntimeError: SUMO route readback for 'flow_truck1_temporary_N_S.0' is not a member of requested route distribution 'routedist_N_S_Router3toRouter123_80_20'.\n"
+  },
+  "temporary_directory_removed": true
+}

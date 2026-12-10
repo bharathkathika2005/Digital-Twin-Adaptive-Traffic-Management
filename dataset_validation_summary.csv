@@ -1,0 +1,3 @@
+Dataset,Detectors,Missing detectors,Rows correct,Columns correct,Blank cells,Invalid values,Negative values,Timestamps,Status
+workday_traffic.xlsx,14,[],True,True,0,0,0,24,PASS
+workday_traffic_new.xlsx,14,[],True,True,0,0,0,24,PASS

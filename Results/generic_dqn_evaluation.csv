@@ -1,0 +1,2 @@
+Log,Records,Sessions,Average speed,Average vehicles,Average occupancy,Average halting,Average reward,Average common reward,Action column,Action distribution,Duplicate rows
+dqn_evaluation_adaptive_congestion_seed123_log.csv,1392,24,90.57731587643678,8.275183548850574,0.049992169540229885,0.011135057471264368,0.7913132902298851,0.4586576594827586,vsl,"{100: 1319, 80: 73}",1

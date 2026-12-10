@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<additional>
+	
+		
+
+    <inductionLoop id="detCar_E_out0" vTypes="vtype_car1 " lane="SN_E5_0" pos="0" freq="60" file="C:\Users\bhara\DTGM_Project\DTGM_Agent\SCENARIO-II\prepared_dataset_runs\600499955f7e6f892f3d47d8665c783ff14a79bab3af274645ff3e9a61536b93_e82883acd4c24a0191d233241311e0f0\simulation_outputs\det_car_E_out0.xml" />
+    <inductionLoop id="detCar_E_out1" vTypes="vtype_car1" lane="SN_E5_1" pos="0" freq="60" file="C:\Users\bhara\DTGM_Project\DTGM_Agent\SCENARIO-II\prepared_dataset_runs\600499955f7e6f892f3d47d8665c783ff14a79bab3af274645ff3e9a61536b93_e82883acd4c24a0191d233241311e0f0\simulation_outputs\det_car_E_out1.xml" />
+	<inductionLoop id="detTruck_E_out1" vTypes="vtype_truck1" lane="SN_E5_1" pos="0" freq="60" file="C:\Users\bhara\DTGM_Project\DTGM_Agent\SCENARIO-II\prepared_dataset_runs\600499955f7e6f892f3d47d8665c783ff14a79bab3af274645ff3e9a61536b93_e82883acd4c24a0191d233241311e0f0\simulation_outputs\det_truck_E_out1.xml" />
+	<inductionLoop id="detTruck_E_out0" vTypes="vtype_truck1" lane="SN_E5_0" pos="0" freq="60" file="C:\Users\bhara\DTGM_Project\DTGM_Agent\SCENARIO-II\prepared_dataset_runs\600499955f7e6f892f3d47d8665c783ff14a79bab3af274645ff3e9a61536b93_e82883acd4c24a0191d233241311e0f0\simulation_outputs\det_truck_E_out0.xml" />
+
+
+	
+	
+</additional>

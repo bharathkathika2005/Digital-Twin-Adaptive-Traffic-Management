@@ -1,0 +1,33 @@
+================================================================================
+PROJECT FILE GROWTH ANALYSIS: SCENARIO-II
+================================================================================
+Root Path   : C:\Users\bhara\DTGM_Project\DTGM_Agent\SCENARIO-II
+Total Files : 4798
+Total Size  : 220.80 MB (231524242 bytes)
+
+BREAKDOWN BY TOP-LEVEL FOLDER:
+  DTGM_ORGANIZED_ARCHIVE              :  2302 files |    81.92 MB
+  dataset_outputs                     :  1600 files |    33.28 MB
+  <ROOT_FILES>                        :   485 files |    37.02 MB
+  ARCHIVE_UNIQUE_FILES_BACKUP         :   191 files |    18.62 MB
+  Results                             :    59 files |     2.60 MB
+  prepared_dataset_runs               :    43 files |     0.95 MB
+  _TEMP_INVENTORY_REPORTS             :    24 files |    20.13 MB
+  PROJECT_RESULTS_ARCHIVE             :    21 files |    10.98 MB
+  in                                  :    18 files |     3.53 MB
+  final_deliverables                  :    10 files |     4.28 MB
+  final_deliverables_backup_linear_reward :    10 files |     4.20 MB
+  results_graphs                      :     8 files |     2.83 MB
+  DEMO_60SEC                          :     7 files |     0.15 MB
+  .github                             :     5 files |     0.02 MB
+  .pytest_cache                       :     5 files |     0.04 MB
+  fixed_vsl_previous_logs_20261108_122414 :     4 files |     0.23 MB
+  experimental_routes_f14_sne1        :     3 files |     0.02 MB
+  experimental_routes                 :     2 files |     0.01 MB
+  experimental_routes_e6l_6fa634f031314b3199634902b271692d :     1 files |     0.00 MB
+
+EXPLANATION OF GROWTH (~2,491 -> 4,785+ files):
+  1. DTGM_ORGANIZED_ARCHIVE alone accounts for 2302 files (81.92 MB),
+     which duplicates the original working project into an organized archive tree.
+  2. PROJECT_RESULTS_ARCHIVE & _TEMP_INVENTORY_REPORTS add 45 audit/inventory files.
+  3. The remaining ~2,490+ files are the original working project, dataset_outputs, and SUMO files.

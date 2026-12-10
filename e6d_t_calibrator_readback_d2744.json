@@ -1,0 +1,598 @@
+{
+  "verdict": "PASS",
+  "temp_directory": "C:\\Users\\bhara\\AppData\\Local\\Temp\\dtgm_e6dt_d2744_soxe_36x",
+  "sumo_version": "SUMO 1.27.1",
+  "traci_module": "C:\\Program Files (x86)\\Eclipse\\Sumo\\tools\\traci\\__init__.py",
+  "traci_version_attribute": "0.0.0",
+  "source_sha256_before": {
+    "DT_GM_workday_dynamic_flow.sumocfg": "38f161d8cf0b819f770bc624e66389ab94b668880b141350f57c97a50b5e9206",
+    "in/add/cali/cali_E_NS_edge.add.xml": "e734556a2c530e0694b91d23e4c0b22d716bc4083b7d87636e959968ff1cda8b",
+    "in/add/cali/cali_ES_N_onRamp1.add.xml": "40c8564e8df839284cad107ab53be0cb070c08a7c037232253283fcaf2093ba8",
+    "in/add/cali/cali_N_ES_edge.add.xml": "6fd0e5bf976b0360477849b2c7ea1b035384bf3ac1886ae442bb574e7d64b31e",
+    "in/add/cali/cali_N_ES_onRamp1.add.xml": "fb597b55b49e5ed21d5a2202652a4af98e624e07d2388eeb02ccbc6cbeab3b3a",
+    "in/add/cali/cali_S_NE_edge.add.xml": "af16714294b90b0f2a0b1181643311c2bb4a339df5f8472c79b78dcb068d2156",
+    "in/add/cali/cali_x15_E_onRamp.add.xml": "2589e2161d81efde586a895f6d56f30ca9bb9578a50bae0e3946fd4b72f1c135",
+    "in/add/cali/cali_x16_N_onRamp.add.xml": "8592e67fe708706d5a1a12d2196e8f3169ccf4888785f8fe869036de7f0ce6da",
+    "in/add/detector/det_car_E_out0.xml": "9a4e5b87f4044b03cb4f4502c34b52186f13ad0582758241f4dcea5c583160c6",
+    "in/add/detector/det_car_E_out1.xml": "6b826d75e810daaa7f67516cacecf88f512853bbdf37315954fa0c4c4066f752",
+    "in/add/detector/det_truck_E_out0.xml": "77678aa1975274c658b70e3d8f366ea7009f61333d715863463db05df8583070",
+    "in/add/detector/det_truck_E_out1.xml": "7ff46a967eb865e6f0dca4cf8124c7fc94b99b0f4db5fe4a8cc47b4f275d4f1a",
+    "in/add/detector/detectors.add.xml": "83080b831dd6df1e5a1a87f0829b4a8bdd7e169e554bac9f9d91b449ab3a790c",
+    "in/add/motorway_restrictions.add.xml": "ce9d97298a14994973c82f9cdfdc0f07e59b67f92578ce5a9dc7b4f6924b166c",
+    "in/add/vtype/vtype_distribution.add.xml": "9051273021b7c203ba54d4258f40496f64d597f237e28275254bcb4441f2ed62",
+    "in/flow/flows.flows.xml": "ca842a9920e5b62f56c39c588e938d818efe405be3ba22cba4596904b1354a54",
+    "in/gui/view_relative_speed.view.xml": "c20bc26b087ff7a2af4dbf67161dfaf627b72b508f7d2934a043d94b1e9e0044",
+    "in/motorway_GE_edges_300m_x16.net.xml": "024524aa47a77e818446c9eb6ce485738629f509b44413a7d5020facc1a19c6c",
+    "in/route/routesDistributions.rou.xml": "a6b70aacf2ef69f60615baace70ab36306400c75d30718f92b253dc16ebc4863",
+    "network_config.json": "fb6e5317c5d07e6724f55daab258adcf614361398a332e95e874e79ab5736c88",
+    "simulation_config.json": "38948a59796fcbdcd7273637789b4e58c68fd1bfcaa676170892ed52ccfba529",
+    "traffic_group_config.json": "e58224e764cd24313df93093c343dd0b5dc0f6011e38aa85fb1aa5685df90bbf"
+  },
+  "source_sha256_after": {
+    "DT_GM_workday_dynamic_flow.sumocfg": "38f161d8cf0b819f770bc624e66389ab94b668880b141350f57c97a50b5e9206",
+    "in/add/cali/cali_E_NS_edge.add.xml": "e734556a2c530e0694b91d23e4c0b22d716bc4083b7d87636e959968ff1cda8b",
+    "in/add/cali/cali_ES_N_onRamp1.add.xml": "40c8564e8df839284cad107ab53be0cb070c08a7c037232253283fcaf2093ba8",
+    "in/add/cali/cali_N_ES_edge.add.xml": "6fd0e5bf976b0360477849b2c7ea1b035384bf3ac1886ae442bb574e7d64b31e",
+    "in/add/cali/cali_N_ES_onRamp1.add.xml": "fb597b55b49e5ed21d5a2202652a4af98e624e07d2388eeb02ccbc6cbeab3b3a",
+    "in/add/cali/cali_S_NE_edge.add.xml": "af16714294b90b0f2a0b1181643311c2bb4a339df5f8472c79b78dcb068d2156",
+    "in/add/cali/cali_x15_E_onRamp.add.xml": "2589e2161d81efde586a895f6d56f30ca9bb9578a50bae0e3946fd4b72f1c135",
+    "in/add/cali/cali_x16_N_onRamp.add.xml": "8592e67fe708706d5a1a12d2196e8f3169ccf4888785f8fe869036de7f0ce6da",
+    "in/add/detector/det_car_E_out0.xml": "9a4e5b87f4044b03cb4f4502c34b52186f13ad0582758241f4dcea5c583160c6",
+    "in/add/detector/det_car_E_out1.xml": "6b826d75e810daaa7f67516cacecf88f512853bbdf37315954fa0c4c4066f752",
+    "in/add/detector/det_truck_E_out0.xml": "77678aa1975274c658b70e3d8f366ea7009f61333d715863463db05df8583070",
+    "in/add/detector/det_truck_E_out1.xml": "7ff46a967eb865e6f0dca4cf8124c7fc94b99b0f4db5fe4a8cc47b4f275d4f1a",
+    "in/add/detector/detectors.add.xml": "83080b831dd6df1e5a1a87f0829b4a8bdd7e169e554bac9f9d91b449ab3a790c",
+    "in/add/motorway_restrictions.add.xml": "ce9d97298a14994973c82f9cdfdc0f07e59b67f92578ce5a9dc7b4f6924b166c",
+    "in/add/vtype/vtype_distribution.add.xml": "9051273021b7c203ba54d4258f40496f64d597f237e28275254bcb4441f2ed62",
+    "in/flow/flows.flows.xml": "ca842a9920e5b62f56c39c588e938d818efe405be3ba22cba4596904b1354a54",
+    "in/gui/view_relative_speed.view.xml": "c20bc26b087ff7a2af4dbf67161dfaf627b72b508f7d2934a043d94b1e9e0044",
+    "in/motorway_GE_edges_300m_x16.net.xml": "024524aa47a77e818446c9eb6ce485738629f509b44413a7d5020facc1a19c6c",
+    "in/route/routesDistributions.rou.xml": "a6b70aacf2ef69f60615baace70ab36306400c75d30718f92b253dc16ebc4863",
+    "network_config.json": "fb6e5317c5d07e6724f55daab258adcf614361398a332e95e874e79ab5736c88",
+    "simulation_config.json": "38948a59796fcbdcd7273637789b4e58c68fd1bfcaa676170892ed52ccfba529",
+    "traffic_group_config.json": "e58224e764cd24313df93093c343dd0b5dc0f6011e38aa85fb1aa5685df90bbf"
+  },
+  "source_hashes_unchanged": true,
+  "loaded_calibrators": [
+    "caliCar1_ES_N_onRamp1",
+    "caliCar1_E_NS5_0",
+    "caliCar1_N_ES147_0",
+    "caliCar1_N_ES_onRamp1",
+    "caliCar1_S_NE11_0",
+    "caliCar1_x15_E_onRamp",
+    "caliCar1_x16_N_onRamp",
+    "caliTruck1_ES_N_onRamp1",
+    "caliTruck1_E_NS5_0",
+    "caliTruck1_N_ES147_0",
+    "caliTruck1_N_ES_onRamp1",
+    "caliTruck1_S_NE11_0",
+    "caliTruck1_x15_E_onRamp",
+    "caliTruck1_x16_N_onRamp"
+  ],
+  "xml_intervals": {
+    "caliCar1_E_NS5_0": {
+      "first": [
+        "0",
+        "60"
+      ],
+      "second": [
+        "60",
+        "120"
+      ],
+      "count": 1440
+    },
+    "caliTruck1_E_NS5_0": {
+      "first": [
+        "0",
+        "60"
+      ],
+      "second": [
+        "60",
+        "120"
+      ],
+      "count": 1440
+    },
+    "caliCar1_S_NE11_0": {
+      "first": [
+        "0",
+        "60"
+      ],
+      "second": [
+        "60",
+        "120"
+      ],
+      "count": 1440
+    },
+    "caliTruck1_S_NE11_0": {
+      "first": [
+        "0",
+        "60"
+      ],
+      "second": [
+        "60",
+        "120"
+      ],
+      "count": 1440
+    },
+    "caliCar1_N_ES147_0": {
+      "first": [
+        "0",
+        "60"
+      ],
+      "second": [
+        "60",
+        "120"
+      ],
+      "count": 1440
+    },
+    "caliTruck1_N_ES147_0": {
+      "first": [
+        "0",
+        "60"
+      ],
+      "second": [
+        "60",
+        "120"
+      ],
+      "count": 1440
+    },
+    "caliCar1_N_ES_onRamp1": {
+      "first": [
+        "0",
+        "60"
+      ],
+      "second": [
+        "60",
+        "120"
+      ],
+      "count": 1440
+    },
+    "caliTruck1_N_ES_onRamp1": {
+      "first": [
+        "0",
+        "60"
+      ],
+      "second": [
+        "60",
+        "120"
+      ],
+      "count": 1440
+    },
+    "caliCar1_ES_N_onRamp1": {
+      "first": [
+        "0",
+        "60"
+      ],
+      "second": [
+        "60",
+        "120"
+      ],
+      "count": 1440
+    },
+    "caliTruck1_ES_N_onRamp1": {
+      "first": [
+        "0",
+        "60"
+      ],
+      "second": [
+        "60",
+        "120"
+      ],
+      "count": 1440
+    },
+    "caliCar1_x15_E_onRamp": {
+      "first": [
+        "0",
+        "60"
+      ],
+      "second": [
+        "60",
+        "120"
+      ],
+      "count": 1440
+    },
+    "caliTruck1_x15_E_onRamp": {
+      "first": [
+        "0",
+        "60"
+      ],
+      "second": [
+        "60",
+        "120"
+      ],
+      "count": 1440
+    },
+    "caliCar1_x16_N_onRamp": {
+      "first": [
+        "0",
+        "60"
+      ],
+      "second": [
+        "60",
+        "120"
+      ],
+      "count": 1440
+    },
+    "caliTruck1_x16_N_onRamp": {
+      "first": [
+        "0",
+        "60"
+      ],
+      "second": [
+        "60",
+        "120"
+      ],
+      "count": 1440
+    }
+  },
+  "adapter_batches": [
+    {
+      "phase": "hour0_row0_update",
+      "adapter_returned": true,
+      "return_count": 14,
+      "individual_calls": 14,
+      "all_returned": true
+    },
+    {
+      "phase": "hour0_row1_update",
+      "adapter_returned": true,
+      "return_count": 14,
+      "individual_calls": 14,
+      "all_returned": true
+    }
+  ],
+  "observations": {
+    "hour0_time0_control": {
+      "time": 0.0,
+      "calibrator_count": 14,
+      "all_match": true,
+      "mismatches": []
+    },
+    "hour0_time60_immediate": {
+      "time": 60.0,
+      "calibrator_count": 14,
+      "all_match": false,
+      "mismatches": [
+        {
+          "calibrator_id": "caliCar1_E_NS5_0",
+          "actual_begin": 0.0,
+          "actual_end": 60.0,
+          "actual_flow_per_hour": 96.0,
+          "actual_speed_mps": 22.66227997112555,
+          "actual_vehicle_type": "vtype_car1",
+          "actual_route_id": "route_cali_E_NS5",
+          "expected_begin": 60.0,
+          "expected_end": 120.0,
+          "expected_flow_per_hour": 96.096,
+          "expected_speed_mps": 22.66227997112555,
+          "expected_vehicle_type": "vtype_car1",
+          "expected_route_id": "route_cali_E_NS5",
+          "match_interval": false,
+          "match_flow": false,
+          "match_speed": true,
+          "match_type": true,
+          "match_route": true,
+          "getter_errors": "{}"
+        },
+        {
+          "calibrator_id": "caliTruck1_E_NS5_0",
+          "actual_begin": 0.0,
+          "actual_end": 60.0,
+          "actual_flow_per_hour": 24.0,
+          "actual_speed_mps": 18.40746293519907,
+          "actual_vehicle_type": "vtype_truck1",
+          "actual_route_id": "route_cali_E_NS5",
+          "expected_begin": 60.0,
+          "expected_end": 120.0,
+          "expected_flow_per_hour": 24.024,
+          "expected_speed_mps": 18.40746293519907,
+          "expected_vehicle_type": "vtype_truck1",
+          "expected_route_id": "route_cali_E_NS5",
+          "match_interval": false,
+          "match_flow": false,
+          "match_speed": true,
+          "match_type": true,
+          "match_route": true,
+          "getter_errors": "{}"
+        },
+        {
+          "calibrator_id": "caliCar1_S_NE11_0",
+          "actual_begin": 0.0,
+          "actual_end": 60.0,
+          "actual_flow_per_hour": 48.0,
+          "actual_speed_mps": 22.284238587137622,
+          "actual_vehicle_type": "vtype_car1",
+          "actual_route_id": "route_cali_S_NE11",
+          "expected_begin": 60.0,
+          "expected_end": 120.0,
+          "expected_flow_per_hour": 48.047999999999995,
+          "expected_speed_mps": 22.284238587137622,
+          "expected_vehicle_type": "vtype_car1",
+          "expected_route_id": "route_cali_S_NE11",
+          "match_interval": false,
+          "match_flow": false,
+          "match_speed": true,
+          "match_type": true,
+          "match_route": true,
+          "getter_errors": "{}"
+        },
+        {
+          "calibrator_id": "caliTruck1_S_NE11_0",
+          "actual_begin": 0.0,
+          "actual_end": 60.0,
+          "actual_flow_per_hour": 12.0,
+          "actual_speed_mps": 18.105076085749193,
+          "actual_vehicle_type": "vtype_truck1",
+          "actual_route_id": "route_cali_S_NE11",
+          "expected_begin": 60.0,
+          "expected_end": 120.0,
+          "expected_flow_per_hour": 12.011999999999999,
+          "expected_speed_mps": 18.105076085749193,
+          "expected_vehicle_type": "vtype_truck1",
+          "expected_route_id": "route_cali_S_NE11",
+          "match_interval": false,
+          "match_flow": false,
+          "match_speed": true,
+          "match_type": true,
+          "match_route": true,
+          "getter_errors": "{}"
+        },
+        {
+          "calibrator_id": "caliCar1_N_ES147_0",
+          "actual_begin": 0.0,
+          "actual_end": 60.0,
+          "actual_flow_per_hour": 16.0,
+          "actual_speed_mps": 23.078738408573493,
+          "actual_vehicle_type": "vtype_car1",
+          "actual_route_id": "route_cali_N_ES147",
+          "expected_begin": 60.0,
+          "expected_end": 120.0,
+          "expected_flow_per_hour": 16.016,
+          "expected_speed_mps": 23.078738408573493,
+          "expected_vehicle_type": "vtype_car1",
+          "expected_route_id": "route_cali_N_ES147",
+          "match_interval": false,
+          "match_flow": false,
+          "match_speed": true,
+          "match_type": true,
+          "match_route": true,
+          "getter_errors": "{}"
+        },
+        {
+          "calibrator_id": "caliTruck1_N_ES147_0",
+          "actual_begin": 0.0,
+          "actual_end": 60.0,
+          "actual_flow_per_hour": 4.0,
+          "actual_speed_mps": 18.740629685157423,
+          "actual_vehicle_type": "vtype_truck1",
+          "actual_route_id": "route_cali_N_ES147",
+          "expected_begin": 60.0,
+          "expected_end": 120.0,
+          "expected_flow_per_hour": 4.004,
+          "expected_speed_mps": 18.740629685157423,
+          "expected_vehicle_type": "vtype_truck1",
+          "expected_route_id": "route_cali_N_ES147",
+          "match_interval": false,
+          "match_flow": false,
+          "match_speed": true,
+          "match_type": true,
+          "match_route": true,
+          "getter_errors": "{}"
+        },
+        {
+          "calibrator_id": "caliCar1_N_ES_onRamp1",
+          "actual_begin": 0.0,
+          "actual_end": 60.0,
+          "actual_flow_per_hour": 8.0,
+          "actual_speed_mps": 22.22,
+          "actual_vehicle_type": "vtype_car1",
+          "actual_route_id": "route_cali_N_ES152_onRamp1",
+          "expected_begin": 60.0,
+          "expected_end": 120.0,
+          "expected_flow_per_hour": 13.0,
+          "expected_speed_mps": 22.22,
+          "expected_vehicle_type": "vtype_car1",
+          "expected_route_id": "route_cali_N_ES152_onRamp1",
+          "match_interval": false,
+          "match_flow": false,
+          "match_speed": true,
+          "match_type": true,
+          "match_route": true,
+          "getter_errors": "{}"
+        },
+        {
+          "calibrator_id": "caliTruck1_N_ES_onRamp1",
+          "actual_begin": 0.0,
+          "actual_end": 60.0,
+          "actual_flow_per_hour": 0.0,
+          "actual_speed_mps": 22.22,
+          "actual_vehicle_type": "vtype_truck1",
+          "actual_route_id": "route_cali_N_ES152_onRamp1",
+          "expected_begin": 60.0,
+          "expected_end": 120.0,
+          "expected_flow_per_hour": 0.0,
+          "expected_speed_mps": 22.22,
+          "expected_vehicle_type": "vtype_truck1",
+          "expected_route_id": "route_cali_N_ES152_onRamp1",
+          "match_interval": false,
+          "match_flow": true,
+          "match_speed": true,
+          "match_type": true,
+          "match_route": true,
+          "getter_errors": "{}"
+        },
+        {
+          "calibrator_id": "caliCar1_ES_N_onRamp1",
+          "actual_begin": 0.0,
+          "actual_end": 60.0,
+          "actual_flow_per_hour": 8.0,
+          "actual_speed_mps": 22.22,
+          "actual_vehicle_type": "vtype_car1",
+          "actual_route_id": "route_cali_ES_N56_onRamp1",
+          "expected_begin": 60.0,
+          "expected_end": 120.0,
+          "expected_flow_per_hour": 4.0,
+          "expected_speed_mps": 22.22,
+          "expected_vehicle_type": "vtype_car1",
+          "expected_route_id": "route_cali_ES_N56_onRamp1",
+          "match_interval": false,
+          "match_flow": false,
+          "match_speed": true,
+          "match_type": true,
+          "match_route": true,
+          "getter_errors": "{}"
+        },
+        {
+          "calibrator_id": "caliTruck1_ES_N_onRamp1",
+          "actual_begin": 0.0,
+          "actual_end": 60.0,
+          "actual_flow_per_hour": 0.0,
+          "actual_speed_mps": 22.22,
+          "actual_vehicle_type": "vtype_truck1",
+          "actual_route_id": "route_cali_ES_N56_onRamp1",
+          "expected_begin": 60.0,
+          "expected_end": 120.0,
+          "expected_flow_per_hour": 0.0,
+          "expected_speed_mps": 22.22,
+          "expected_vehicle_type": "vtype_truck1",
+          "expected_route_id": "route_cali_ES_N56_onRamp1",
+          "match_interval": false,
+          "match_flow": true,
+          "match_speed": true,
+          "match_type": true,
+          "match_route": true,
+          "getter_errors": "{}"
+        },
+        {
+          "calibrator_id": "caliCar1_x15_E_onRamp",
+          "actual_begin": 0.0,
+          "actual_end": 60.0,
+          "actual_flow_per_hour": 0.0,
+          "actual_speed_mps": 22.22,
+          "actual_vehicle_type": "vtype_car1",
+          "actual_route_id": "route_cali_x15_E_onRamp",
+          "expected_begin": 60.0,
+          "expected_end": 120.0,
+          "expected_flow_per_hour": 8.0,
+          "expected_speed_mps": 22.22,
+          "expected_vehicle_type": "vtype_car1",
+          "expected_route_id": "route_cali_x15_E_onRamp",
+          "match_interval": false,
+          "match_flow": false,
+          "match_speed": true,
+          "match_type": true,
+          "match_route": true,
+          "getter_errors": "{}"
+        },
+        {
+          "calibrator_id": "caliTruck1_x15_E_onRamp",
+          "actual_begin": 0.0,
+          "actual_end": 60.0,
+          "actual_flow_per_hour": 0.0,
+          "actual_speed_mps": 22.22,
+          "actual_vehicle_type": "vtype_truck1",
+          "actual_route_id": "route_cali_x15_E_onRamp",
+          "expected_begin": 60.0,
+          "expected_end": 120.0,
+          "expected_flow_per_hour": 0.0,
+          "expected_speed_mps": 22.22,
+          "expected_vehicle_type": "vtype_truck1",
+          "expected_route_id": "route_cali_x15_E_onRamp",
+          "match_interval": false,
+          "match_flow": true,
+          "match_speed": true,
+          "match_type": true,
+          "match_route": true,
+          "getter_errors": "{}"
+        },
+        {
+          "calibrator_id": "caliCar1_x16_N_onRamp",
+          "actual_begin": 0.0,
+          "actual_end": 60.0,
+          "actual_flow_per_hour": 0.0,
+          "actual_speed_mps": 22.22,
+          "actual_vehicle_type": "vtype_car1",
+          "actual_route_id": "route_cali_x16_N_onRamp",
+          "expected_begin": 60.0,
+          "expected_end": 120.0,
+          "expected_flow_per_hour": 0.0,
+          "expected_speed_mps": 22.22,
+          "expected_vehicle_type": "vtype_car1",
+          "expected_route_id": "route_cali_x16_N_onRamp",
+          "match_interval": false,
+          "match_flow": true,
+          "match_speed": true,
+          "match_type": true,
+          "match_route": true,
+          "getter_errors": "{}"
+        },
+        {
+          "calibrator_id": "caliTruck1_x16_N_onRamp",
+          "actual_begin": 0.0,
+          "actual_end": 60.0,
+          "actual_flow_per_hour": 0.0,
+          "actual_speed_mps": 22.22,
+          "actual_vehicle_type": "vtype_truck1",
+          "actual_route_id": "route_cali_x16_N_onRamp",
+          "expected_begin": 60.0,
+          "expected_end": 120.0,
+          "expected_flow_per_hour": 0.0,
+          "expected_speed_mps": 22.22,
+          "expected_vehicle_type": "vtype_truck1",
+          "expected_route_id": "route_cali_x16_N_onRamp",
+          "match_interval": false,
+          "match_flow": true,
+          "match_speed": true,
+          "match_type": true,
+          "match_route": true,
+          "getter_errors": "{}"
+        }
+      ]
+    },
+    "hour0_time60_25": {
+      "time": 60.25,
+      "calibrator_count": 14,
+      "all_match": true,
+      "mismatches": []
+    }
+  },
+  "cleanup": {
+    "close_succeeded": true,
+    "label_unregistered": true,
+    "process_exit_code": 1,
+    "process_alive": false,
+    "termination_methods": [
+      "terminate"
+    ]
+  },
+  "temporary_directory_removed": true,
+  "traci_connection_version": [
+    22,
+    "SUMO 1.27.1"
+  ],
+  "synthetic_group_totals_row0_vehicles_per_hour": {
+    "q1": 40.0,
+    "q2": 120.0,
+    "q3": 40.0,
+    "q4": 20.0,
+    "q5": 40.0,
+    "q6": 60.0
+  },
+  "synthetic_input_units": "flow vehicles/hour; record speeds km/h; calibrator speeds m/s",
+  "stages": {
+    "preflight": "PASS",
+    "time_zero_control": "PASS",
+    "time_60_update": "PASS",
+    "time_60_readback": "PASS",
+    "time_60_25_readback": "PASS",
+    "cleanup": "PASS"
+  },
+  "interpretation": {
+    "time_60_interval_state": "old interval for all",
+    "time_60_25_interval_state": "new interval for all",
+    "getter_timing_issue_supported": true,
+    "post_boundary_value_mismatch": false
+  },
+  "source_hash_mismatches": [],
+  "error": null
+}

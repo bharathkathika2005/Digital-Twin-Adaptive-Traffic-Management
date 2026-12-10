@@ -1,0 +1,6 @@
+Files copied: 2299
+Files SHA-256 verified: 2299
+Excluded (academic): 39
+Hash mismatches: 0
+Inaccessible/errors: 0
+Category counts: {'03_Common_Project_Files': 481, '01_Dataset_1': 171, '02_Dataset_2': 1637, '06_Project_Demonstration': 10}

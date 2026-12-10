@@ -1,0 +1,22 @@
+original_relative_path,reason,archived_copy_verified,notes
+dqn_agent_backup.py,Backup Python script,True,Backup script with no active imports; review before deleting
+dqn_agent_batch_backup.py,Backup Python script,True,Backup script with no active imports; review before deleting
+DT_GM_DQN_batch_training_seed42_backup.py,Backup Python script,True,Backup script with no active imports; review before deleting
+DT_GM_DQN_evaluation_backup.py,Backup Python script,True,Backup script with no active imports; review before deleting
+DT_GM_DQN_evaluation_dataset2_backup.py,Backup Python script,True,Backup script with no active imports; review before deleting
+DT_GM_DQN_evaluation_fresh_seed42_backup.py,Backup Python script,True,Backup script with no active imports; review before deleting
+DT_GM_DQN_stable_evaluation_seed42_backup.py,Backup Python script,True,Backup script with no active imports; review before deleting
+DT_GM_DQN_stable_training_seed42_backup.py,Backup Python script,True,Backup script with no active imports; review before deleting
+DT_GM_fixed_vsl_100_dataset2_backup_before_corrections_20261107_122123.py,Backup Python script,True,Backup script with no active imports; review before deleting
+DT_GM_fixed_vsl_120_dataset2_backup_before_corrections_20261107_135534.py,Backup Python script,True,Backup script with no active imports; review before deleting
+DT_GM_fixed_vsl_60_dataset2_backup_before_loop_fix.py,Backup Python script,True,Backup script with no active imports; review before deleting
+DT_GM_fixed_VSL_60_evaluation_seed42_backup.py,Backup Python script,True,Backup script with no active imports; review before deleting
+DT_GM_fixed_vsl_80_dataset2_backup.py,Backup Python script,True,Backup script with no active imports; review before deleting
+DT_GM_fixed_vsl_80_dataset2_backup_before_diagnostics.py,Backup Python script,True,Backup script with no active imports; review before deleting
+DT_GM_fixed_vsl_80_dataset2_backup_before_timeID_fix.py,Backup Python script,True,Backup script with no active imports; review before deleting
+DT_GM_fixed_vsl_80_dataset2_backup_before_timing.py,Backup Python script,True,Backup script with no active imports; review before deleting
+DT_GM_workday_dynamic_flow_backup.py,Backup Python script,True,Backup script with no active imports; review before deleting
+DT_GM_workday_dynamic_flow_before_formal_training_backup.py,Backup Python script,True,Backup script with no active imports; review before deleting
+FINAL_PROJECT_SUBMISSION_BACKUP_PRE_CORRECTION\Presentation\build_presentation.py,Backup Python script,True,Backup script with no active imports; review before deleting
+FINAL_PROJECT_SUBMISSION_BACKUP_PRE_CORRECTION\Project_Report\build_btech_report.py,Backup Python script,True,Backup script with no active imports; review before deleting
+FINAL_PROJECT_SUBMISSION_BACKUP_PRE_CORRECTION\Simulation_Demonstration\run_sumo_gui_demo.py,Backup Python script,True,Backup script with no active imports; review before deleting

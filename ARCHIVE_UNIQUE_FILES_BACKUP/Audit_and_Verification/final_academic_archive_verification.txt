@@ -1,0 +1,22 @@
+FINAL ACADEMIC ARCHIVE VERIFICATION
+===================================
+
+Destination: Final_Academic_Deliverables\Project_Reports\Digital_Twin_Traffic_Management_Final_Report.pdf (sha256=7d9bd1bccb82b06a)
+  [IDENTICAL] final_deliverables\Digital_Twin_Traffic_Management_Final_Report.pdf (sha256=7d9bd1bccb82b06a)
+  [DIFFERENT -> PRESERVED AS Digital_Twin_Traffic_Management_Final_Report_alt_a90316bb.pdf] final_deliverables_backup_linear_reward\Digital_Twin_Traffic_Management_Final_Report.pdf (sha256=a90316bb18a9e2a0)
+Destination: Final_Academic_Deliverables\Presentations\Digital_Twin_Traffic_Management_Presentation.pptx (sha256=c8b38ccb93ba6934)
+  [IDENTICAL] FINAL_PROJECT_SUBMISSION\Presentation\Digital_Twin_Traffic_Management_Presentation.pptx (sha256=c8b38ccb93ba6934)
+  [DIFFERENT -> PRESERVED AS Digital_Twin_Traffic_Management_Presentation_alt_5f41b268.pptx] FINAL_PROJECT_SUBMISSION_BACKUP_PRE_CORRECTION\Presentation\Digital_Twin_Traffic_Management_Presentation.pptx (sha256=5f41b268ff8e24b8)
+Destination: Final_Academic_Deliverables\Project_Reports\BTech_Final_Project_Report_Digital_Twin_Traffic_Management.pdf (sha256=af3fd1bc8d6c96f7)
+  [IDENTICAL] FINAL_PROJECT_SUBMISSION\Project_Report\BTech_Final_Project_Report_Digital_Twin_Traffic_Management.pdf (sha256=af3fd1bc8d6c96f7)
+  [DIFFERENT -> PRESERVED AS BTech_Final_Project_Report_Digital_Twin_Traffic_Management_alt_7a70a2b4.pdf] FINAL_PROJECT_SUBMISSION_BACKUP_PRE_CORRECTION\Project_Report\BTech_Final_Project_Report_Digital_Twin_Traffic_Management.pdf (sha256=7a70a2b4801f914e)
+Destination: Final_Academic_Deliverables\Project_Reports\Official_Evaluation_Final_Report_Backup.pdf (sha256=7d9bd1bccb82b06a)
+  [IDENTICAL] FINAL_PROJECT_SUBMISSION\Project_Report\Official_Evaluation_Final_Report_Backup.pdf (sha256=7d9bd1bccb82b06a)
+  [IDENTICAL] FINAL_PROJECT_SUBMISSION_BACKUP_PRE_CORRECTION\Project_Report\Official_Evaluation_Final_Report_Backup.pdf (sha256=7d9bd1bccb82b06a)
+Destination: Final_Academic_Deliverables\Viva_QA\viva_preparation.md (sha256=f6a4862931b64c57)
+  [IDENTICAL] FINAL_PROJECT_SUBMISSION\Viva_Preparation\viva_preparation.md (sha256=f6a4862931b64c57)
+  [DIFFERENT -> PRESERVED AS viva_preparation_alt_f2498d20.md] FINAL_PROJECT_SUBMISSION_BACKUP_PRE_CORRECTION\Viva_Preparation\viva_preparation.md (sha256=f2498d20aa3c7a2d)
+
+Duplicate entries checked: 10
+Byte-for-byte identical: 6
+Distinct files preserved under alt names: 4

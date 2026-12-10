@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<additional>
+	
+		
+
+    <inductionLoop id="detCar_E_out0" vTypes="vtype_car1 " lane="SN_E5_0" pos="0" freq="60" file="C:\Users\bhara\AppData\Local\Temp\dtgm_suite_35125207f489_1796887144\sessions\fixed_vsl_80_a245f1a0d4\fixed_vsl_80_run\hour_10\det_car_E_out0.xml" />
+    <inductionLoop id="detCar_E_out1" vTypes="vtype_car1" lane="SN_E5_1" pos="0" freq="60" file="C:\Users\bhara\AppData\Local\Temp\dtgm_suite_35125207f489_1796887144\sessions\fixed_vsl_80_a245f1a0d4\fixed_vsl_80_run\hour_10\det_car_E_out1.xml" />
+	<inductionLoop id="detTruck_E_out1" vTypes="vtype_truck1" lane="SN_E5_1" pos="0" freq="60" file="C:\Users\bhara\AppData\Local\Temp\dtgm_suite_35125207f489_1796887144\sessions\fixed_vsl_80_a245f1a0d4\fixed_vsl_80_run\hour_10\det_truck_E_out1.xml" />
+	<inductionLoop id="detTruck_E_out0" vTypes="vtype_truck1" lane="SN_E5_0" pos="0" freq="60" file="C:\Users\bhara\AppData\Local\Temp\dtgm_suite_35125207f489_1796887144\sessions\fixed_vsl_80_a245f1a0d4\fixed_vsl_80_run\hour_10\det_truck_E_out0.xml" />
+
+
+	
+	
+</additional>

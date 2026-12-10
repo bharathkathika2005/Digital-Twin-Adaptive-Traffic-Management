@@ -1,0 +1,28 @@
+================================================================================
+READ-ONLY DUPLICATE FILE AUDIT REPORT: SCENARIO-II
+================================================================================
+Project Location : C:\Users\bhara\DTGM_Project\DTGM_Agent\SCENARIO-II
+Report Output    : C:\Users\bhara\DTGM_Project\DTGM_Agent\SCENARIO-II\PROJECT_RESULTS_ARCHIVE\Duplicate_Audit_Reports
+
+SUMMARY METRICS
+---------------
+Total files scanned                 : 4785
+Total duplicate hash groups         : 2009
+Total files in duplicate groups     : 4541
+Total extra identical copies        : 2532
+Required by active project (groups) : 149
+Safe candidates for removal (groups): 3
+Needs manual review (groups)        : 1857
+
+GENERATED REPORTS
+-----------------
+1. complete_duplicate_inventory.csv
+2. duplicate_groups_summary.csv
+3. duplicate_python_files.csv
+4. duplicate_sumo_files.csv
+5. duplicate_dataset_files.csv
+6. duplicate_model_files.csv
+7. duplicate_results_files.csv
+8. duplicate_academic_files.csv
+9. duplicate_dependency_analysis.csv
+10. DUPLICATE_AUDIT_FINAL_REPORT.txt

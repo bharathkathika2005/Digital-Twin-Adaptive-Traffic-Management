@@ -1,0 +1,89 @@
+
+========== SAFE DIGITAL TWIN DATA PIPELINE ==========
+
+STEP 2: LOAD AND VALIDATE INPUT DATA
+
+STEP 3: CHECK GENEVA MOTORWAY ADAPTER COMPATIBILITY
+SUMO data adapter completed.
+Compatible detectors: 14
+Records per detector: {'X_0200_01': 1441, 'X_0200_02': 1441, 'X_0200_03': 1441, 'X_0200_04': 1441, 'X_0200_05': 1441, 'X_0200_06': 1441, 'X_0272_04': 1441, 'X_0272_03': 1441, 'X_0272_02': 1441, 'X_0272_01': 1441, 'X_0224_01': 1441, 'X_0224_02': 1441, 'X_0224_03': 1441, 'X_0224_04': 1441}
+Prepared detector groups: 14
+
+========== DATASET COMPATIBILITY REPORT ==========
+Overall status: ACCEPTED
+Dataset status: PASSED
+Network status: PASSED
+Model status: PASSED
+WARNING: The DQN state has two values: vehicle count and average speed. The script obtains both from live SUMO observations at the configured VSL edge; they are not supplied by workbook columns.
+WARNING: Static compatibility checks do not run SUMO, verify live TraCI samples, or evaluate DQN performance.
+Dataset ID: 600499955f7e6f892f3d47d8665c783ff14a79bab3af274645ff3e9a61536b93
+Dataset file: C:\Users\bhara\DTGM_Project\DTGM_Agent\SCENARIO-II\workday_traffic.xlsx
+File SHA-256: b3357ae439bcd83b7185bca00f1e063c583f9652170fe11ac4916a2b396a7bde
+Configuration SHA-256: 42408278af300998f29c7f1f37b5be4e3d76ae4ad88e572a8dcaa2114bf6e520
+Prepared dataset payload exported: C:\Users\bhara\DTGM_Project\DTGM_Agent\SCENARIO-II\prepared_dataset_runs\600499955f7e6f892f3d47d8665c783ff14a79bab3af274645ff3e9a61536b93_e82883acd4c24a0191d233241311e0f0\prepared_dataset_1120f6ba765b4279b8eb4d264c1fa82d.json
+Registry saved: C:\Users\bhara\DTGM_Project\DTGM_Agent\SCENARIO-II\dataset_registry.json
+New dataset registered.
+
+Dataset fingerprint: 600499955f7e6f892f3d47d8665c783ff14a79bab3af274645ff3e9a61536b93
+
+Starting simulation script: DT_GM_generic_dataset_test.py
+***Starting server on port 6841 ***
+Loading net-file from 'C:\Users\bhara\DTGM_Project\DTGM_Agent\SCENARIO-II\in/motorway_GE_edges_300m_x16.net.xml' ... done (31ms).
+Loading additional-files from 'C:\Users\bhara\DTGM_Project\DTGM_Agent\SCENARIO-II\in\add\vtype\vtype_distribution.add.xml' ... done (42ms).
+Loading additional-files from 'C:\Users\bhara\DTGM_Project\DTGM_Agent\SCENARIO-II\in\route\routesDistributions.rou.xml' ... done (8ms).
+Loading additional-files from 'C:\Users\bhara\DTGM_Project\DTGM_Agent\SCENARIO-II\in\flow\flows.flows.xml' ... done (7ms).
+Loading additional-files from 'C:\Users\bhara\DTGM_Project\DTGM_Agent\SCENARIO-II\prepared_dataset_runs\600499955f7e6f892f3d47d8665c783ff14a79bab3af274645ff3e9a61536b93_e82883acd4c24a0191d233241311e0f0\simulation_outputs\sumo_detectors_1.add.xml' ... done (25ms).
+Loading additional-files from 'C:\Users\bhara\DTGM_Project\DTGM_Agent\SCENARIO-II\in\add\cali\cali_E_NS_edge.add.xml' ... done (70ms).
+Loading additional-files from 'C:\Users\bhara\DTGM_Project\DTGM_Agent\SCENARIO-II\in\add\cali\cali_S_NE_edge.add.xml' ... done (74ms).
+Loading additional-files from 'C:\Users\bhara\DTGM_Project\DTGM_Agent\SCENARIO-II\in\add\cali\cali_N_ES_edge.add.xml' ... done (69ms).
+Loading additional-files from 'C:\Users\bhara\DTGM_Project\DTGM_Agent\SCENARIO-II\in\add\cali\cali_N_ES_onRamp1.add.xml' ... done (73ms).
+Loading additional-files from 'C:\Users\bhara\DTGM_Project\DTGM_Agent\SCENARIO-II\in\add\cali\cali_ES_N_onRamp1.add.xml' ... done (75ms).
+Loading additional-files from 'C:\Users\bhara\DTGM_Project\DTGM_Agent\SCENARIO-II\in\add\cali\cali_x15_E_onRamp.add.xml' ... done (79ms).
+Loading additional-files from 'C:\Users\bhara\DTGM_Project\DTGM_Agent\SCENARIO-II\in\add\cali\cali_x16_N_onRamp.add.xml' ... done (74ms).
+Loading additional-files from 'C:\Users\bhara\DTGM_Project\DTGM_Agent\SCENARIO-II\in\add\motorway_restrictions.add.xml' ... done (3ms).
+Loading done.
+Simulation version 1.27.1 started with time: 0.00.
+python : Error: Cannot set flow for calibrator 'caliCar1_E_NS5_0' with overlapping interval.
+At line:2 char:194
++ ... nsoleLogPath" }; python -u run_pipeline.py *> $consoleLogPath; $runEx ...
++                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Error: Cannot s...pping interval.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Quitting (on error).
+Step #0.00 (15ms ~= 16.67*RT, ~66.67UPS, TraCI: 2ms, vehicles TOT 1 ACT 1 BUF 0)          
+DijkstraRouter answered 14 queries and explored 5.43 edges on average.
+DijkstraRouter spent 0.00s answering queries (0.07ms on average).
+DEBUG after imports: dict_keys([])
+Starting fresh DQN training
+DEBUG after agent creation: dict_keys([])
+DQN VSL Agent initialized
+Control edge: N_ES149
+Available VSL actions: [60, 80, 100, 120]
+DEBUG before Excel loading: dict_keys([])
+Generic dataset input and SUMO data validation completed.
+DEBUG after dataset input: dict_keys([])
+
+====================================
+TRAINING HOUR: 1 / 24
+====================================
+DEBUG before traci.start: False dict_keys([])
+First-stage feasible solutions: 157
+Second-stage feasible solutions: 20
+TIME CHECK | step: 0 | step_time: 0.0 | SUMO time: 0.25
+First-stage feasible solutions: 153
+Second-stage feasible solutions: 25
+TIME CHECK | step: 4 | step_time: 1.0 | SUMO time: 1.25
+Traceback (most recent call last):
+  File "C:\Users\bhara\DTGM_Project\DTGM_Agent\SCENARIO-II\DT_GM_generic_dataset_test.py", line 769, in <module>
+    traci.calibrator.setFlow(
+  File "C:\Program Files (x86)\Eclipse\Sumo\tools\traci\_calibrator.py", line 114, in setFlow
+    self._setCmd(tc.CMD_SET_FLOW, calibratorID, "tddddssss", 8, begin, end,
+  File "C:\Program Files (x86)\Eclipse\Sumo\tools\traci\domain.py", line 169, in _setCmd
+    self._connection._sendCmd(self._cmdSetID, varID, objectID, format, *values)
+  File "C:\Program Files (x86)\Eclipse\Sumo\tools\traci\connection.py", line 232, in _sendCmd
+    return self._sendExact()
+  File "C:\Program Files (x86)\Eclipse\Sumo\tools\traci\connection.py", line 137, in _sendExact
+    raise FatalTraCIError("Connection closed by SUMO.")
+traci.exceptions.FatalTraCIError: Connection closed by SUMO.
+ERROR: Simulation was not launched/completed: Simulation script failed with exit code 1

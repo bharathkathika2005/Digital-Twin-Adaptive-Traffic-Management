@@ -1,0 +1,25 @@
+﻿{
+    "run_mode":  "ENGINEERING_ONLY_NOT_RESEARCH_APPROVED",
+    "purpose":  "Declarative plan only. The shared evaluation engine generates the actual run-local evaluation.sumocfg.",
+    "project_root":  "C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II",
+    "base_sumocfg":  "C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II\\DT_GM_workday_dynamic_flow.sumocfg",
+    "flow_file_override":  "C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II\\experimental_routes_f14_sne1\\flows.flows.f14_sne1.xml",
+    "flow_file_sha256":  "76e4a4923b6f353e34ea4c3a9cf5657442a2bcce87890a3a1ce7dfd7feb173e5",
+    "run_local_net_file":  "C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II\\in\\motorway_GE_edges_300m_x16.net.xml",
+    "run_local_additional_files_in_order":  [
+                                                "C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II\\in\\add\\vtype\\vtype_distribution.add.xml",
+                                                "C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II\\in\\route\\routesDistributions.rou.xml",
+                                                "C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II\\experimental_routes_f14_sne1\\flows.flows.f14_sne1.xml",
+                                                "C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II\\in\\add\\detector\\detectors.add.xml",
+                                                "C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II\\in\\add\\cali\\cali_E_NS_edge.add.xml",
+                                                "C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II\\in\\add\\cali\\cali_S_NE_edge.add.xml",
+                                                "C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II\\in\\add\\cali\\cali_N_ES_edge.add.xml",
+                                                "C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II\\in\\add\\cali\\cali_N_ES_onRamp1.add.xml",
+                                                "C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II\\in\\add\\cali\\cali_ES_N_onRamp1.add.xml",
+                                                "C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II\\in\\add\\cali\\cali_x15_E_onRamp.add.xml",
+                                                "C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II\\in\\add\\cali\\cali_x16_N_onRamp.add.xml",
+                                                "C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II\\in\\add\\motorway_restrictions.add.xml"
+                                            ],
+    "replacement_count":  1,
+    "execution":  "No SUMO configuration was generated or executed in this preparation task."
+}

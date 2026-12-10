@@ -1,0 +1,11 @@
+{
+    "file_path": "workday_traffic_new.xlsx",
+    "timestamp_column": "timestamp",
+    "column_mapping": {
+        "carFlows": "carFlows",
+        "carSpeeds": "carSpeeds",
+        "truckFlows": "truckFlows",
+        "truckSpeeds": "truckSpeeds"
+    },
+    "detector_mapping": {}
+}

@@ -1,0 +1,9 @@
+strategy_id,display_name,type,completed_hours,completed_intervals,completed_steps,mean_speed_kmh,std_speed_kmh,mean_vehicles,std_vehicles,mean_occupancy,mean_halting,max_halting,mean_common_reward,total_common_reward,vsl_action_switches,vsl_action_distribution,rank_by_reward,rank_by_speed,rank_by_density,overall_rank
+original,Original DQN (Reward v2),DQN Variant,24,1440,345600,92.58,16.15,7.8,5.94,0.0469,0.0,0.0,0.4734,681.76,0,{'100': 1440},1,4,3,1
+improved,Improved Double-DQN,DQN Variant,24,1440,345600,96.13,19.85,6.98,4.92,0.0419,0.0,0.0,0.4043,582.21,454,"{'120': 607, '100': 502, '80': 331}",5,2,2,5
+stability_aware,Stability-Aware DQN,DQN Variant,24,1440,345600,92.91,16.77,7.8,5.94,0.0468,0.0,0.0,0.4685,674.64,56,"{'100': 1402, '120': 38}",4,3,3,4
+adaptive_congestion,Adaptive-Congestion DQN,DQN Variant,24,1440,345600,92.58,16.15,7.8,5.94,0.0469,0.0,0.0,0.4734,681.76,0,{'100': 1440},1,4,3,1
+fixed_vsl_60,Fixed VSL 60 km/h,Fixed Baseline,24,1440,345600,55.91,8.36,12.98,9.9,0.078,0.0,0.0,0.1217,175.26,0,{'60': 1440},8,8,8,8
+fixed_vsl_80,Fixed VSL 80 km/h,Fixed Baseline,24,1440,345600,73.92,12.45,9.79,7.46,0.0588,0.0,0.0,0.352,506.91,0,{'80': 1440},6,7,7,6
+fixed_vsl_100,Fixed VSL 100 km/h,Fixed Baseline,24,1440,345600,92.58,16.15,7.8,5.94,0.0469,0.0,0.0,0.4734,681.76,0,{'100': 1440},1,4,3,1
+fixed_vsl_120,Fixed VSL 120 km/h (No Control),Fixed Baseline,24,1440,345600,110.83,20.18,6.5,4.92,0.039,0.0,0.0,0.3087,444.58,0,{'120': 1440},7,1,1,7

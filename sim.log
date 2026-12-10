@@ -1,0 +1,35 @@
+***Starting server on port 2822 ***
+Loading net-file from 'C:\Users\bhara\DTGM_Project\DTGM_Agent\SCENARIO-II\in/motorway_GE_edges_300m_x16.net.xml' ... done (24ms).
+Loading additional-files from 'C:\Users\bhara\DTGM_Project\DTGM_Agent\SCENARIO-II\in/add/vtype/vtype_distribution.add.xml' ... done (44ms).
+Loading additional-files from 'C:\Users\bhara\DTGM_Project\DTGM_Agent\SCENARIO-II\in/route/routesDistributions.rou.xml' ... done (9ms).
+Loading additional-files from 'C:\Users\bhara\DTGM_Project\DTGM_Agent\SCENARIO-II\in/flow/flows.flows.xml' ... done (7ms).
+Loading additional-files from 'C:\Users\bhara\DTGM_Project\DTGM_Agent\SCENARIO-II\in/add/detector/detectors.add.xml' ... done (4ms).
+Loading additional-files from 'C:\Users\bhara\DTGM_Project\DTGM_Agent\SCENARIO-II\in/add/cali/cali_E_NS_edge.add.xml' ... done (76ms).
+Loading additional-files from 'C:\Users\bhara\DTGM_Project\DTGM_Agent\SCENARIO-II\in/add/cali/cali_S_NE_edge.add.xml' ... done (78ms).
+Loading additional-files from 'C:\Users\bhara\DTGM_Project\DTGM_Agent\SCENARIO-II\in/add/cali/cali_N_ES_edge.add.xml' ... done (77ms).
+Loading additional-files from 'C:\Users\bhara\DTGM_Project\DTGM_Agent\SCENARIO-II\in/add/cali/cali_N_ES_onRamp1.add.xml' ... done (77ms).
+Loading additional-files from 'C:\Users\bhara\DTGM_Project\DTGM_Agent\SCENARIO-II\in/add/cali/cali_ES_N_onRamp1.add.xml' ... done (83ms).
+Loading additional-files from 'C:\Users\bhara\DTGM_Project\DTGM_Agent\SCENARIO-II\in/add/cali/cali_x15_E_onRamp.add.xml' ... done (78ms).
+Loading additional-files from 'C:\Users\bhara\DTGM_Project\DTGM_Agent\SCENARIO-II\in/add/cali/cali_x16_N_onRamp.add.xml' ... done (99ms).
+Loading done.
+Simulation started with time: 0.00.
+Simulation ended at time: 300.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 19.84s
+ TraCI-Duration: 2.50s
+ Real time factor: 15.124
+ UPS: 4250.907441
+Vehicles:
+ Inserted: 528
+ Running: 72
+ Waiting: 0
+Statistics (avg of 456):
+ RouteLength: 954.94
+ Speed: 24.65
+ Duration: 38.39
+ WaitingTime: 0.00
+ TimeLoss: 2.72
+ DepartDelay: 0.01
+DijkstraRouter answered 685 queries and explored 7.21 edges on average.
+DijkstraRouter spent 0.00s answering queries (0.00ms on average).

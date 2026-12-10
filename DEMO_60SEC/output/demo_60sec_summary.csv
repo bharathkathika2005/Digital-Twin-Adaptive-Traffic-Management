@@ -1,0 +1,2 @@
+duration_sim_s,controlled_edge,controller,applied_vsl_kmh,avg_speed_kmh,avg_vehicles,avg_occupancy,avg_halting,mean_common_reward
+60.0,N_ES149,"Stability-Aware DQN (seed42, inference-only)",100,99.64,1.53,0.0109,0.0,0.7848

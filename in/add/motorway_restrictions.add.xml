@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<additional>
+    <type id="highway.motorway">
+        <restriction vClass="truck" speed="27.78"/>
+    </type>
+</additional>

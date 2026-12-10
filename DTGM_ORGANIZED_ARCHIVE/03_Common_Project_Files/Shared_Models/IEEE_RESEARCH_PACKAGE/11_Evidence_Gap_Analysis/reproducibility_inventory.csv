@@ -1,0 +1,11 @@
+artifact_path,role,status
+DT_GM_workday_dynamic_flow.sumocfg,SUMO config,present
+in/motorway_GE_edges_300m_x16.net.xml,SUMO network,present
+workday_traffic.xlsx,Dataset-1 input,present
+workday_traffic_new.xlsx,Dataset-2 input,present
+dqn_vsl_reward_v2_model.pth,Original DQN weights,present
+dqn_vsl_improved_model_seed42.pth,Improved Double-DQN weights,present
+dqn_vsl_stability_aware_model_seed42.pth,Stability-Aware DQN weights,present
+dqn_vsl_adaptive_congestion_model_seed42.pth,Adaptive-Congestion DQN weights,present
+generate_comparative_results.py,Benchmark CSV/graph generator,present
+final_deliverables/comparative_evaluation_results.csv,Authoritative benchmark CSV,present

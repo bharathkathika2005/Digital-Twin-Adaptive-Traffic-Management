@@ -1,0 +1,8 @@
+Total source files discovered: 2491
+Total files copied: 2491
+Total files SHA-256 verified: 2491
+Hash mismatches: 0
+Inaccessible/error files: 0
+Dataset-1 files: 174
+Dataset-2 files: 1646
+Common_Project_Files: 671

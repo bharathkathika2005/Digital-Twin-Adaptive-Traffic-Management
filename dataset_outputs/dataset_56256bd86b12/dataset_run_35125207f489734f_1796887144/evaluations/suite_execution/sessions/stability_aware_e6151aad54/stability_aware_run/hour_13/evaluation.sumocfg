@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='utf-8'?>
+<configuration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/sumoConfiguration.xsd">
+
+    <input>
+
+        <net-file value="C:\Users\bhara\DTGM_Project\DTGM_Agent\SCENARIO-II\in\motorway_GE_edges_300m_x16.net.xml" />
+		
+        <additional-files value="C:\Users\bhara\DTGM_Project\DTGM_Agent\SCENARIO-II\in\add\vtype\vtype_distribution.add.xml,C:\Users\bhara\DTGM_Project\DTGM_Agent\SCENARIO-II\in\route\routesDistributions.rou.xml,C:\Users\bhara\DTGM_Project\DTGM_Agent\SCENARIO-II\in\flow\flows.flows.xml,C:\Users\bhara\AppData\Local\Temp\dtgm_suite_35125207f489_1796887144\sessions\stability_aware_e6151aad54\stability_aware_run\hour_13\sumo_detectors_1.add.xml,C:\Users\bhara\DTGM_Project\DTGM_Agent\SCENARIO-II\in\add\cali\cali_E_NS_edge.add.xml,C:\Users\bhara\DTGM_Project\DTGM_Agent\SCENARIO-II\in\add\cali\cali_S_NE_edge.add.xml,C:\Users\bhara\DTGM_Project\DTGM_Agent\SCENARIO-II\in\add\cali\cali_N_ES_edge.add.xml,C:\Users\bhara\DTGM_Project\DTGM_Agent\SCENARIO-II\in\add\cali\cali_N_ES_onRamp1.add.xml,C:\Users\bhara\DTGM_Project\DTGM_Agent\SCENARIO-II\in\add\cali\cali_ES_N_onRamp1.add.xml,C:\Users\bhara\DTGM_Project\DTGM_Agent\SCENARIO-II\in\add\cali\cali_x15_E_onRamp.add.xml,C:\Users\bhara\DTGM_Project\DTGM_Agent\SCENARIO-II\in\add\cali\cali_x16_N_onRamp.add.xml" />
+		
+		
+	</input>
+	
+
+
+    <time>
+
+        <step-length value="0.25" />
+    </time>
+	
+
+	
+	<processing>
+		
+		<step-method.ballistic value="true" />
+		
+		
+		<collision.mingap-factor value="0" />
+	</processing>
+	
+	
+    <gui_only>
+        <gui-settings-file value="C:\Users\bhara\DTGM_Project\DTGM_Agent\SCENARIO-II\in\gui\view_relative_speed.view.xml" />
+		<delay value="200" />
+        
+    </gui_only>
+	
+	<report>
+        
+        <verbose value="true" />
+        <duration-log.statistics value="true" />
+        <log value="C:\Users\bhara\AppData\Local\Temp\dtgm_suite_35125207f489_1796887144\sessions\stability_aware_e6151aad54\stability_aware_run\hour_13\sumo.log" />
+    </report>
+
+</configuration>

@@ -1,0 +1,12 @@
+DATASET-1 CONTROLLER COMPARISON
+=============================================
+Total experiments: 21
+
+Best individual experiment:
+Stability-Aware | Training Seed: 123 | Common Reward: 0.462930
+
+Best repeated-seed controller:
+Stability-Aware | Experiments: 3 | Mean Common Reward: 0.460301
+
+Note: Single-seed and repeated-seed results should not be treated as equally strong evidence.
+SUMO 28816 results are kept separate from default SUMO results.

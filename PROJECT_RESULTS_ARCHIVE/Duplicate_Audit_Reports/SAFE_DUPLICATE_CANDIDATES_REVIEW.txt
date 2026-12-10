@@ -1,0 +1,34 @@
+================================================================================
+SECOND-STAGE READ-ONLY REVIEW: SAFE DUPLICATE CANDIDATES
+================================================================================
+Total SAFE_CANDIDATE_ARCHIVE groups: 3
+
+--- DUP_0040 (SHA-256: 8cefc57a65bd3efb0ce087339fa9363416c7105989f57fdad4b48a96c4803612) ---
+Reference count in code/config: 0
+Classification reason: All copies reside in archive/temp folders.
+Files:
+  - Full Path: C:\Users\bhara\DTGM_Project\DTGM_Agent\SCENARIO-II\_TEMP_INVENTORY_REPORTS\current_complete_inventory.csv
+    Filename : current_complete_inventory.csv | Size: 3813641 bytes | Modified: 2026-12-10 19:45:53
+  - Full Path: C:\Users\bhara\DTGM_Project\DTGM_Agent\SCENARIO-II\_TEMP_INVENTORY_REPORTS\proposed_file_movement_plan.csv
+    Filename : proposed_file_movement_plan.csv | Size: 3813641 bytes | Modified: 2026-12-10 19:45:54
+Recommendation: POSSIBLY SAFE TO REMOVE (keep at least 1 copy; all copies are in archive/temp folders)
+
+--- DUP_0385 (SHA-256: d8484c7ea8f6c9adf3eb02022033b523aa5c4938eeba2c11a67e07d83b04fd7b) ---
+Reference count in code/config: 0
+Classification reason: All copies reside in archive/temp folders.
+Files:
+  - Full Path: C:\Users\bhara\DTGM_Project\DTGM_Agent\SCENARIO-II\DTGM_ORGANIZED_ARCHIVE\03_Common_Project_Files\Documentation\FINAL_PROJECT_SUBMISSION\Implementation_Evidence\final_consistency_audit.md
+    Filename : final_consistency_audit.md | Size: 12759 bytes | Modified: 2026-11-25 15:20:13
+  - Full Path: C:\Users\bhara\DTGM_Project\DTGM_Agent\SCENARIO-II\DTGM_ORGANIZED_ARCHIVE\03_Common_Project_Files\Documentation\FINAL_PROJECT_SUBMISSION_BACKUP_PRE_CORRECTION\Implementation_Evidence\final_consistency_audit.md
+    Filename : final_consistency_audit.md | Size: 12759 bytes | Modified: 2026-11-25 15:20:13
+Recommendation: POSSIBLY SAFE TO REMOVE (keep at least 1 copy; all copies are in archive/temp folders)
+
+--- DUP_1518 (SHA-256: bf8843babb13effc2365f61b0d7cde007ac007848d04327dd9d4a51ac4de5f6f) ---
+Reference count in code/config: 0
+Classification reason: All copies reside in archive/temp folders.
+Files:
+  - Full Path: C:\Users\bhara\DTGM_Project\DTGM_Agent\SCENARIO-II\DTGM_ORGANIZED_ARCHIVE\03_Common_Project_Files\Documentation\FINAL_PROJECT_SUBMISSION\Simulation_Demonstration\demonstration_guide_and_evidence.md
+    Filename : demonstration_guide_and_evidence.md | Size: 2719 bytes | Modified: 2026-11-25 15:07:24
+  - Full Path: C:\Users\bhara\DTGM_Project\DTGM_Agent\SCENARIO-II\DTGM_ORGANIZED_ARCHIVE\03_Common_Project_Files\Documentation\FINAL_PROJECT_SUBMISSION_BACKUP_PRE_CORRECTION\Simulation_Demonstration\demonstration_guide_and_evidence.md
+    Filename : demonstration_guide_and_evidence.md | Size: 2719 bytes | Modified: 2026-11-25 15:07:24
+Recommendation: POSSIBLY SAFE TO REMOVE (keep at least 1 copy; all copies are in archive/temp folders)

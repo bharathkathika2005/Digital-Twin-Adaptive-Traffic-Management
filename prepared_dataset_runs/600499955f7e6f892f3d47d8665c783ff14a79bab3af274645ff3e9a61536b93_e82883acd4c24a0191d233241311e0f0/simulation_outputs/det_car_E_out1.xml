@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-11-19T20:43:16.200720+05:30 by Eclipse SUMO sumo 1.27.1
+<sumoConfiguration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/sumoConfiguration.xsd">
+
+    <input>
+        <net-file value="C:\Users\bhara\DTGM_Project\DTGM_Agent\SCENARIO-II\in/motorway_GE_edges_300m_x16.net.xml"/>
+        <additional-files value="C:\Users\bhara\DTGM_Project\DTGM_Agent\SCENARIO-II\in\add\vtype\vtype_distribution.add.xml,C:\Users\bhara\DTGM_Project\DTGM_Agent\SCENARIO-II\in\route\routesDistributions.rou.xml,C:\Users\bhara\DTGM_Project\DTGM_Agent\SCENARIO-II\in\flow\flows.flows.xml,C:\Users\bhara\DTGM_Project\DTGM_Agent\SCENARIO-II\prepared_dataset_runs\600499955f7e6f892f3d47d8665c783ff14a79bab3af274645ff3e9a61536b93_e82883acd4c24a0191d233241311e0f0\simulation_outputs\sumo_detectors_1.add.xml,C:\Users\bhara\DTGM_Project\DTGM_Agent\SCENARIO-II\in\add\cali\cali_E_NS_edge.add.xml,C:\Users\bhara\DTGM_Project\DTGM_Agent\SCENARIO-II\in\add\cali\cali_S_NE_edge.add.xml,C:\Users\bhara\DTGM_Project\DTGM_Agent\SCENARIO-II\in\add\cali\cali_N_ES_edge.add.xml,C:\Users\bhara\DTGM_Project\DTGM_Agent\SCENARIO-II\in\add\cali\cali_N_ES_onRamp1.add.xml,C:\Users\bhara\DTGM_Project\DTGM_Agent\SCENARIO-II\in\add\cali\cali_ES_N_onRamp1.add.xml,C:\Users\bhara\DTGM_Project\DTGM_Agent\SCENARIO-II\in\add\cali\cali_x15_E_onRamp.add.xml,C:\Users\bhara\DTGM_Project\DTGM_Agent\SCENARIO-II\in\add\cali\cali_x16_N_onRamp.add.xml,C:\Users\bhara\DTGM_Project\DTGM_Agent\SCENARIO-II\in\add\motorway_restrictions.add.xml"/>
+    </input>
+
+    <time>
+        <step-length value="0.25"/>
+    </time>
+
+    <processing>
+        <step-method.ballistic value="true"/>
+        <collision.mingap-factor value="0"/>
+    </processing>
+
+    <report>
+        <verbose value="true"/>
+        <log value="C:\Users\bhara\DTGM_Project\DTGM_Agent\SCENARIO-II\prepared_dataset_runs\600499955f7e6f892f3d47d8665c783ff14a79bab3af274645ff3e9a61536b93_e82883acd4c24a0191d233241311e0f0\simulation_outputs\sumo.log"/>
+        <duration-log.statistics value="true"/>
+    </report>
+
+    <traci_server>
+        <remote-port value="6841"/>
+    </traci_server>
+
+    <random_number>
+        <seed value="28815"/>
+    </random_number>
+
+    <gui_only>
+        <gui-settings-file value="C:\Users\bhara\DTGM_Project\DTGM_Agent\SCENARIO-II\in/gui/view_relative_speed.view.xml"/>
+        <quit-on-end value="true"/>
+        <start value="true"/>
+        <delay value="0"/>
+    </gui_only>
+
+</sumoConfiguration>
+-->
+
+<detector xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/det_e1_file.xsd">
+</detector>

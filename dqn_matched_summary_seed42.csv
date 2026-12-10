@@ -1,0 +1,5 @@
+"Controller","Records","AverageSpeed","AverageVehicles","AverageOccupancy","AverageHalting","CommonReward"
+"Original DQN","1392","90.6009","8.1625","N/A","N/A","0.462"
+"Improved DQN","1392","91.5769","8.1569","0.0493","0.0002","0.4573"
+"Stability-Aware DQN","1392","91.5769","8.1569","0.0493","0.0002","0.4573"
+"Adaptive Congestion DQN","1392","91.2251","8.158","0.0493","0.0002","0.461"

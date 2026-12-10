@@ -1,0 +1,246 @@
+{
+    "schema_version": 1,
+    "document_type": "operational_manifest_candidate",
+    "operational_manifest": false,
+    "status": "blocked_pending_preflight_and_execution_authorization",
+    "notice": "Preparation candidate only; not an approved operational manifest and not executable. Original Scenario-II demand (flows.flows.xml) and S_NE1 route definitions are owner-approved with unresolved S_NE1 route-resolution limitation explicitly documented. Checkpoint assignments, reproducibility policy, and the restored original Git-tracked inline motorway restriction (DT_GM_workday_dynamic_flow.sumocfg, SHA-256 68666da95560cdcd819ed6153737ab7d83a719015ca441fa8ffb49e953d90322) are synchronized. Preflight execution and runtime evaluation remain unauthorized; do not pass this candidate to execution.",
+    "suite_id": "f51_final_candidate_pending_approvals",
+    "project_root": "C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II",
+    "suite_root": "C:\\Users\\bhara\\AppData\\Local\\Temp\\f51_final_candidate_pending_approvals",
+    "session_output_base": "C:\\Users\\bhara\\AppData\\Local\\Temp\\f51_final_candidate_pending_approvals\\session_outputs",
+    "dataset_payload": {
+        "path": "C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II\\prepared_dataset_runs\\600499955f7e6f892f3d47d8665c783ff14a79bab3af274645ff3e9a61536b93_e82883acd4c24a0191d233241311e0f0\\prepared_dataset_1120f6ba765b4279b8eb4d264c1fa82d.json",
+        "sha256": "cef15daa6f3dc09ceae3b5946eff33c0a84634078d9edfd8d92ee658f8caae7a",
+        "dataset_id": "600499955f7e6f892f3d47d8665c783ff14a79bab3af274645ff3e9a61536b93",
+        "dataset_config_sha256": "55e6b3c305675387e6d558b0d91f0fb9e3628a959b58d600e39a3d2a70723a05",
+        "simulation_config_sha256": "77242c1c1df395c2216a89b1a6b366a6732c27e4cfcece1583d1c360da169135"
+    },
+    "sumocfg_path": "C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II\\DT_GM_workday_dynamic_flow.sumocfg",
+    "demand_flow_selection": {
+        "mode": "original",
+        "path": "in/flow/flows.flows.xml",
+        "sha256": "ca842a9920e5b62f56c39c588e938d818efe405be3ba22cba4596904b1354a54"
+    },
+    "demand_flow_selection_status": "OWNER_APPROVED_ORIGINAL_DEMAND_WITH_UNRESOLVED_S_NE1_LIMITATION",
+    "approved_demand_configuration_sha256": "ca842a9920e5b62f56c39c588e938d818efe405be3ba22cba4596904b1354a54",
+    "flow_file_override": null,
+    "flow_override_status": "ORIGINAL_FLOWS_RETAINED_NO_OVERRIDE",
+    "sumo_seed": 28815,
+    "ramp_flow_solver_seed": 42,
+    "seed_policy": {
+        "sumo_seed_reset_each_hour": true,
+        "ramp_flow_rng_independence_policy": "independent_generator_per_strategy_same_seed",
+        "replication_policy": {
+            "mode": "single_paired_seed",
+            "replication_count": 1,
+            "interpretation": "Initial comparison only; one replication does not establish statistical superiority."
+        }
+    },
+    "approval_metadata": {
+        "demand": {
+            "decision_status": "approved",
+            "approver": "Project owner (explicit approval supplied in the user-provided instruction)",
+            "approval_date": "2026-11-24",
+            "reference": "Owner-approved baseline decisions: original Scenario-II demand, flows, routes, detectors, calibrators preserved unchanged; original S_NE1 route retained with unresolved route-resolution limitation acknowledged.",
+            "approved_configuration_sha256": "ca842a9920e5b62f56c39c588e938d818efe405be3ba22cba4596904b1354a54"
+        },
+        "checkpoints": {
+            "decision_status": "approved",
+            "approver": "Project owner (explicit approval supplied in the user-provided instruction)",
+            "approval_date": "2026-11-24",
+            "reference": "Owner-approved assignments in the current user instruction; exact paths and hashes reconciled to evaluation_controller_registry.json.",
+            "approved_assignments": {
+                "original": {
+                    "checkpoint_path": "prepared_dataset_runs\\600499955f7e6f892f3d47d8665c783ff14a79bab3af274645ff3e9a61536b93_3b82da48241c43dd8aee6a4e4284a6d5\\simulation_outputs\\dqn_vsl_reward_v2_model.pth",
+                    "checkpoint_sha256": "4164919ee77b165149ae91b1bae74180c35735fed8ef08f7b0ec1b45466d4690",
+                    "checkpoint_seed": 42
+                },
+                "improved": {
+                    "checkpoint_path": "dqn_vsl_improved_model_seed123.pth",
+                    "checkpoint_sha256": "5d9c3aecbccbcabfc6a0c445371eb3112ae60bdefd772446699952dbbd434602",
+                    "checkpoint_seed": 123
+                },
+                "stability_aware": {
+                    "checkpoint_path": "dqn_vsl_stability_aware_model_seed42.pth",
+                    "checkpoint_sha256": "0eca331e393eed4a7426f35fd049b25b622e9205e0ea8679c00af4f14a2d8554",
+                    "checkpoint_seed": 42
+                },
+                "adaptive_congestion": {
+                    "checkpoint_path": "dqn_vsl_adaptive_congestion_model_seed42.pth",
+                    "checkpoint_sha256": "dd8df2b97721a3724788a5b6766a29781cfbe7a08153abeafaff96908645283e",
+                    "checkpoint_seed": 42
+                }
+            }
+        },
+        "seed_policy": {
+            "decision_status": "approved",
+            "approver": "Project owner (explicit approval supplied in the user-provided instruction)",
+            "approval_date": "2026-11-24",
+            "reference": "Owner-approved reproducibility policy in the current user-provided instruction, Step 1.",
+            "sumo_seed": 28815,
+            "ramp_flow_solver_seed": 42,
+            "sumo_seed_reset_each_hour": true,
+            "ramp_flow_rng_independence_policy": "independent_generator_per_strategy_same_seed",
+            "replication_policy": {
+                "mode": "single_paired_seed",
+                "replication_count": 1,
+                "interpretation": "Initial comparison only; one replication does not establish statistical superiority."
+            }
+        }
+    },
+    "runtime_provenance": {
+        "capture_status": "pending_runtime",
+        "python_version": null,
+        "sumo_version": null,
+        "traci_version": null,
+        "framework_version": null,
+        "source_revision": null
+    },
+    "schedule": {
+        "hours": 24,
+        "step_length_seconds": 0.25,
+        "decision_interval_seconds": 60,
+        "demand_interval_count": 1440,
+        "steps_per_interval": 240,
+        "total_steps": 345600,
+        "duration_seconds": 86400
+    },
+    "vsl_control_edge": "N_ES149",
+    "expected_strategy_ids": [
+        "original",
+        "improved",
+        "stability_aware",
+        "adaptive_congestion",
+        "fixed_vsl_60",
+        "fixed_vsl_80",
+        "fixed_vsl_100",
+        "fixed_vsl_120"
+    ],
+    "strategies": [
+        {
+            "strategy_id": "original",
+            "controller_type": "dqn",
+            "family_id": "original",
+            "run_id": "f51_original",
+            "output_root": "C:\\Users\\bhara\\AppData\\Local\\Temp\\f51_final_candidate_pending_approvals\\session_outputs\\original\\f51_original",
+            "fixed_speed_kmh": null,
+            "checkpoint_path": "prepared_dataset_runs\\600499955f7e6f892f3d47d8665c783ff14a79bab3af274645ff3e9a61536b93_3b82da48241c43dd8aee6a4e4284a6d5\\simulation_outputs\\dqn_vsl_reward_v2_model.pth",
+            "checkpoint_sha256": "4164919ee77b165149ae91b1bae74180c35735fed8ef08f7b0ec1b45466d4690",
+            "checkpoint_seed": 42,
+            "candidate": {
+                "path": "prepared_dataset_runs\\600499955f7e6f892f3d47d8665c783ff14a79bab3af274645ff3e9a61536b93_3b82da48241c43dd8aee6a4e4284a6d5\\simulation_outputs\\dqn_vsl_reward_v2_model.pth",
+                "sha256": "4164919ee77b165149ae91b1bae74180c35735fed8ef08f7b0ec1b45466d4690",
+                "training_seed": 42,
+                "status": "owner_approved_assignment"
+            }
+        },
+        {
+            "strategy_id": "improved",
+            "controller_type": "dqn",
+            "family_id": "improved",
+            "run_id": "f51_improved",
+            "output_root": "C:\\Users\\bhara\\AppData\\Local\\Temp\\f51_final_candidate_pending_approvals\\session_outputs\\improved\\f51_improved",
+            "fixed_speed_kmh": null,
+            "checkpoint_path": "dqn_vsl_improved_model_seed123.pth",
+            "checkpoint_sha256": "5d9c3aecbccbcabfc6a0c445371eb3112ae60bdefd772446699952dbbd434602",
+            "checkpoint_seed": 123,
+            "candidate": {
+                "path": "dqn_vsl_improved_model_seed123.pth",
+                "sha256": "5d9c3aecbccbcabfc6a0c445371eb3112ae60bdefd772446699952dbbd434602",
+                "training_seed": 123,
+                "status": "owner_approved_assignment"
+            }
+        },
+        {
+            "strategy_id": "stability_aware",
+            "controller_type": "dqn",
+            "family_id": "stability_aware",
+            "run_id": "f51_stability_aware",
+            "output_root": "C:\\Users\\bhara\\AppData\\Local\\Temp\\f51_final_candidate_pending_approvals\\session_outputs\\stability_aware\\f51_stability_aware",
+            "fixed_speed_kmh": null,
+            "checkpoint_path": "dqn_vsl_stability_aware_model_seed42.pth",
+            "checkpoint_sha256": "0eca331e393eed4a7426f35fd049b25b622e9205e0ea8679c00af4f14a2d8554",
+            "checkpoint_seed": 42,
+            "candidate": {
+                "path": "dqn_vsl_stability_aware_model_seed42.pth",
+                "sha256": "0eca331e393eed4a7426f35fd049b25b622e9205e0ea8679c00af4f14a2d8554",
+                "training_seed": 42,
+                "status": "owner_approved_assignment"
+            }
+        },
+        {
+            "strategy_id": "adaptive_congestion",
+            "controller_type": "dqn",
+            "family_id": "adaptive_congestion",
+            "run_id": "f51_adaptive_congestion",
+            "output_root": "C:\\Users\\bhara\\AppData\\Local\\Temp\\f51_final_candidate_pending_approvals\\session_outputs\\adaptive_congestion\\f51_adaptive_congestion",
+            "fixed_speed_kmh": null,
+            "checkpoint_path": "dqn_vsl_adaptive_congestion_model_seed42.pth",
+            "checkpoint_sha256": "dd8df2b97721a3724788a5b6766a29781cfbe7a08153abeafaff96908645283e",
+            "checkpoint_seed": 42,
+            "candidate": {
+                "path": "dqn_vsl_adaptive_congestion_model_seed42.pth",
+                "sha256": "dd8df2b97721a3724788a5b6766a29781cfbe7a08153abeafaff96908645283e",
+                "training_seed": 42,
+                "status": "owner_approved_assignment"
+            }
+        },
+        {
+            "strategy_id": "fixed_vsl_60",
+            "controller_type": "fixed_vsl",
+            "family_id": "fixed_vsl",
+            "run_id": "f51_fixed_vsl_60",
+            "output_root": "C:\\Users\\bhara\\AppData\\Local\\Temp\\f51_final_candidate_pending_approvals\\session_outputs\\fixed_vsl_60\\f51_fixed_vsl_60",
+            "fixed_speed_kmh": 60,
+            "checkpoint_path": null,
+            "checkpoint_sha256": null,
+            "checkpoint_seed": null
+        },
+        {
+            "strategy_id": "fixed_vsl_80",
+            "controller_type": "fixed_vsl",
+            "family_id": "fixed_vsl",
+            "run_id": "f51_fixed_vsl_80",
+            "output_root": "C:\\Users\\bhara\\AppData\\Local\\Temp\\f51_final_candidate_pending_approvals\\session_outputs\\fixed_vsl_80\\f51_fixed_vsl_80",
+            "fixed_speed_kmh": 80,
+            "checkpoint_path": null,
+            "checkpoint_sha256": null,
+            "checkpoint_seed": null
+        },
+        {
+            "strategy_id": "fixed_vsl_100",
+            "controller_type": "fixed_vsl",
+            "family_id": "fixed_vsl",
+            "run_id": "f51_fixed_vsl_100",
+            "output_root": "C:\\Users\\bhara\\AppData\\Local\\Temp\\f51_final_candidate_pending_approvals\\session_outputs\\fixed_vsl_100\\f51_fixed_vsl_100",
+            "fixed_speed_kmh": 100,
+            "checkpoint_path": null,
+            "checkpoint_sha256": null,
+            "checkpoint_seed": null
+        },
+        {
+            "strategy_id": "fixed_vsl_120",
+            "controller_type": "fixed_vsl",
+            "family_id": "fixed_vsl",
+            "run_id": "f51_fixed_vsl_120",
+            "output_root": "C:\\Users\\bhara\\AppData\\Local\\Temp\\f51_final_candidate_pending_approvals\\session_outputs\\fixed_vsl_120\\f51_fixed_vsl_120",
+            "fixed_speed_kmh": 120,
+            "checkpoint_path": null,
+            "checkpoint_sha256": null,
+            "checkpoint_seed": null
+        }
+    ],
+    "preflight": {
+        "status": "blocked",
+        "errors": [
+            "Motorway restriction baseline is reconciled to the original Git-tracked inline definition in DT_GM_workday_dynamic_flow.sumocfg (SHA-256 68666da95560cdcd819ed6153737ab7d83a719015ca441fa8ffb49e953d90322; commit cf5af971).",
+            "S_NE1 route-resolution problem remains an unresolved limitation under original demand.",
+            "F51 remains a preparation candidate (operational_manifest=false) and lacks the preflight-enriched operational manifest structure.",
+            "Runtime execution is unauthorized (execution_authorized=false).",
+            "Dataset provenance reconciliation completed: payload configuration fingerprints match effective dataset config (55e6b3c305675387e6d558b0d91f0fb9e3628a959b58d600e39a3d2a70723a05) and canonical simulation config (77242c1c1df395c2216a89b1a6b366a6732c27e4cfcece1583d1c360da169135)."
+        ],
+        "preflight_executed": false,
+        "execution_authorized": false,
+        "output_directories_created": false
+    }
+}

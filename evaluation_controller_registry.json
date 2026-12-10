@@ -1,0 +1,172 @@
+{
+    "schema_version":  1,
+    "checkpoint_path_policy":  "explicit_selection_required; null means unconfigured",
+    "families":  [
+                     {
+                         "family_id":  "original",
+                         "algorithm_id":  "DQN",
+                         "architecture":  {
+                                              "input_size":  2,
+                                              "hidden_layers":  [
+                                                                    32,
+                                                                    32
+                                                                ],
+                                              "output_size":  4
+                                          },
+                         "state_features":  [
+                                                {
+                                                    "name":  "vehicle_count",
+                                                    "divisor":  10.0,
+                                                    "upper_clip":  1.0
+                                                },
+                                                {
+                                                    "name":  "mean_speed_kmh",
+                                                    "divisor":  120.0,
+                                                    "upper_clip":  1.0
+                                                }
+                                            ],
+                         "actions_kmh":  [
+                                             60,
+                                             80,
+                                             100,
+                                             120
+                                         ],
+                         "reward_contract_id":  "reward_v2",
+                         "decision_interval_seconds":  60,
+                         "checkpoint_path":  "prepared_dataset_runs\\600499955f7e6f892f3d47d8665c783ff14a79bab3af274645ff3e9a61536b93_3b82da48241c43dd8aee6a4e4284a6d5\\simulation_outputs\\dqn_vsl_reward_v2_model.pth",
+                         "checkpoint_sha256":  "4164919ee77b165149ae91b1bae74180c35735fed8ef08f7b0ec1b45466d4690"
+                     },
+                     {
+                         "family_id":  "improved",
+                         "algorithm_id":  "DoubleDQN",
+                         "architecture":  {
+                                              "input_size":  4,
+                                              "hidden_layers":  [
+                                                                    64,
+                                                                    64
+                                                                ],
+                                              "output_size":  4
+                                          },
+                         "state_features":  [
+                                                {
+                                                    "name":  "vehicle_count",
+                                                    "divisor":  10.0,
+                                                    "upper_clip":  1.0
+                                                },
+                                                {
+                                                    "name":  "mean_speed_kmh",
+                                                    "divisor":  120.0,
+                                                    "upper_clip":  1.0
+                                                },
+                                                {
+                                                    "name":  "occupancy_raw",
+                                                    "divisor":  100.0,
+                                                    "upper_clip":  1.0
+                                                },
+                                                {
+                                                    "name":  "average_halting",
+                                                    "divisor":  10.0,
+                                                    "upper_clip":  1.0
+                                                }
+                                            ],
+                         "actions_kmh":  [
+                                             60,
+                                             80,
+                                             100,
+                                             120
+                                         ],
+                         "reward_contract_id":  "reward_v2",
+                         "decision_interval_seconds":  60,
+                         "checkpoint_path":  "dqn_vsl_improved_model_seed123.pth",
+                         "checkpoint_sha256":  "5d9c3aecbccbcabfc6a0c445371eb3112ae60bdefd772446699952dbbd434602"
+                     },
+                     {
+                         "family_id":  "stability_aware",
+                         "algorithm_id":  "DoubleDQN",
+                         "architecture":  {
+                                              "input_size":  4,
+                                              "hidden_layers":  [
+                                                                    64,
+                                                                    64
+                                                                ],
+                                              "output_size":  4
+                                          },
+                         "state_features":  [
+                                                {
+                                                    "name":  "vehicle_count",
+                                                    "divisor":  10.0,
+                                                    "upper_clip":  1.0
+                                                },
+                                                {
+                                                    "name":  "mean_speed_kmh",
+                                                    "divisor":  120.0,
+                                                    "upper_clip":  1.0
+                                                },
+                                                {
+                                                    "name":  "occupancy_raw",
+                                                    "divisor":  100.0,
+                                                    "upper_clip":  1.0
+                                                },
+                                                {
+                                                    "name":  "average_halting",
+                                                    "divisor":  10.0,
+                                                    "upper_clip":  1.0
+                                                }
+                                            ],
+                         "actions_kmh":  [
+                                             60,
+                                             80,
+                                             100,
+                                             120
+                                         ],
+                         "reward_contract_id":  "stability_aware",
+                         "decision_interval_seconds":  60,
+                         "checkpoint_path":  "dqn_vsl_stability_aware_model_seed42.pth",
+                         "checkpoint_sha256":  "0eca331e393eed4a7426f35fd049b25b622e9205e0ea8679c00af4f14a2d8554"
+                     },
+                     {
+                         "family_id":  "adaptive_congestion",
+                         "algorithm_id":  "DoubleDQN",
+                         "architecture":  {
+                                              "input_size":  4,
+                                              "hidden_layers":  [
+                                                                    64,
+                                                                    64
+                                                                ],
+                                              "output_size":  4
+                                          },
+                         "state_features":  [
+                                                {
+                                                    "name":  "vehicle_count",
+                                                    "divisor":  23.0,
+                                                    "upper_clip":  1.0
+                                                },
+                                                {
+                                                    "name":  "mean_speed_kmh",
+                                                    "divisor":  120.0,
+                                                    "upper_clip":  1.0
+                                                },
+                                                {
+                                                    "name":  "occupancy_raw",
+                                                    "divisor":  0.1391,
+                                                    "upper_clip":  1.0
+                                                },
+                                                {
+                                                    "name":  "maximum_halting",
+                                                    "divisor":  10.0,
+                                                    "upper_clip":  1.0
+                                                }
+                                            ],
+                         "actions_kmh":  [
+                                             60,
+                                             80,
+                                             100,
+                                             120
+                                         ],
+                         "reward_contract_id":  "stability_aware",
+                         "decision_interval_seconds":  60,
+                         "checkpoint_path":  "dqn_vsl_adaptive_congestion_model_seed42.pth",
+                         "checkpoint_sha256":  "dd8df2b97721a3724788a5b6766a29781cfbe7a08153abeafaff96908645283e"
+                     }
+                 ]
+}

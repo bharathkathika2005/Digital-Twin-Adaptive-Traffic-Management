@@ -1,0 +1,6 @@
+Total unique files in manifest: 187
+Files copied: 187
+SHA-256 hashes matched: 181
+Missing source files: 0
+Failed copies / hash mismatches: 6
+Backup directory: C:\Users\bhara\DTGM_Project\DTGM_Agent\SCENARIO-II\ARCHIVE_UNIQUE_FILES_BACKUP

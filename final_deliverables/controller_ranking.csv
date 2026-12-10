@@ -1,0 +1,9 @@
+overall_rank,display_name,type,mean_speed_kmh,mean_vehicles,mean_occupancy,mean_common_reward,total_common_reward,vsl_action_switches
+1,Original DQN (Reward v2),DQN Variant,92.58,7.8,0.0469,0.4734,681.76,0
+1,Adaptive-Congestion DQN,DQN Variant,92.58,7.8,0.0469,0.4734,681.76,0
+1,Fixed VSL 100 km/h,Fixed Baseline,92.58,7.8,0.0469,0.4734,681.76,0
+4,Stability-Aware DQN,DQN Variant,92.91,7.8,0.0468,0.4685,674.64,56
+5,Improved Double-DQN,DQN Variant,96.13,6.98,0.0419,0.4043,582.21,454
+6,Fixed VSL 80 km/h,Fixed Baseline,73.92,9.79,0.0588,0.352,506.91,0
+7,Fixed VSL 120 km/h (No Control),Fixed Baseline,110.83,6.5,0.039,0.3087,444.58,0
+8,Fixed VSL 60 km/h,Fixed Baseline,55.91,12.98,0.078,0.1217,175.26,0

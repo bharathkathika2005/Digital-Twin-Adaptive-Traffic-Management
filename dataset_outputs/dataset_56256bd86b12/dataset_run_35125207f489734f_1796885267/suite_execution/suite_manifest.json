@@ -1,0 +1,1070 @@
+{
+  "approval_metadata": {
+    "checkpoints": {
+      "approval_date": null,
+      "approved_assignments": {},
+      "approver": null,
+      "decision_status": "pending",
+      "reference": null
+    },
+    "demand": {
+      "approval_date": null,
+      "approved_configuration_sha256": null,
+      "approver": null,
+      "decision_status": "pending",
+      "reference": null
+    },
+    "seed_policy": {
+      "approval_date": null,
+      "approver": null,
+      "decision_status": "pending",
+      "ramp_flow_rng_independence_policy": null,
+      "ramp_flow_solver_seed": null,
+      "reference": null,
+      "replication_policy": null,
+      "sumo_seed": null,
+      "sumo_seed_reset_each_hour": null
+    }
+  },
+  "created_at_utc": "2026-12-10T06:47:47.587328+00:00",
+  "dataset_config": {
+    "column_mapping": {
+      "carFlows": "carFlows",
+      "carSpeeds": "carSpeeds",
+      "truckFlows": "truckFlows",
+      "truckSpeeds": "truckSpeeds"
+    },
+    "detector_id_column": "detector_id",
+    "detector_mapping": {},
+    "file_path": "workday_traffic.xlsx",
+    "flow_unit": "vehicles/hour",
+    "reporting_label_column": "reporting_label",
+    "reporting_labels_file_path": null,
+    "speed_unit": "km/h",
+    "sumo_mapping": {},
+    "timestamp_column": "timestamp"
+  },
+  "demand_flow_selection": null,
+  "expected_strategy_ids": [
+    "original",
+    "improved",
+    "stability_aware",
+    "adaptive_congestion",
+    "fixed_vsl_60",
+    "fixed_vsl_80",
+    "fixed_vsl_100",
+    "fixed_vsl_120"
+  ],
+  "flow_file_override": null,
+  "network_config": {
+    "additional_files": [
+      "in/add/vtype/vtype_distribution.add.xml",
+      "in/route/routesDistributions.rou.xml",
+      "in/flow/flows.flows.xml",
+      "in/add/detector/detectors.add.xml",
+      "in/add/cali/cali_E_NS_edge.add.xml",
+      "in/add/cali/cali_S_NE_edge.add.xml",
+      "in/add/cali/cali_N_ES_edge.add.xml",
+      "in/add/cali/cali_N_ES_onRamp1.add.xml",
+      "in/add/cali/cali_ES_N_onRamp1.add.xml",
+      "in/add/cali/cali_x15_E_onRamp.add.xml",
+      "in/add/cali/cali_x16_N_onRamp.add.xml",
+      "in/add/motorway_restrictions.add.xml"
+    ],
+    "calibrator_groups": [
+      {
+        "car_calibrator": "caliCar1_E_NS5_0",
+        "edge": "E_NS4",
+        "file": "in/add/cali/cali_E_NS_edge.add.xml",
+        "route_edges": [
+          "E_NS4",
+          "E_NS5",
+          "E_NS6",
+          "E_NS7"
+        ],
+        "route_id": "route_cali_E_NS5",
+        "truck_calibrator": "caliTruck1_E_NS5_0"
+      },
+      {
+        "car_calibrator": "caliCar1_S_NE11_0",
+        "edge": "S_NE11",
+        "file": "in/add/cali/cali_S_NE_edge.add.xml",
+        "route_edges": [
+          "S_NE11",
+          "S_NE12",
+          "S_NE13"
+        ],
+        "route_id": "route_cali_S_NE11",
+        "truck_calibrator": "caliTruck1_S_NE11_0"
+      },
+      {
+        "car_calibrator": "caliCar1_N_ES147_0",
+        "edge": "N_ES147",
+        "file": "in/add/cali/cali_N_ES_edge.add.xml",
+        "route_edges": [
+          "N_ES147",
+          "N_ES148",
+          "N_ES149"
+        ],
+        "route_id": "route_cali_N_ES147",
+        "truck_calibrator": "caliTruck1_N_ES147_0"
+      },
+      {
+        "car_calibrator": "caliCar1_N_ES_onRamp1",
+        "edge": "N_ES152_onramp1",
+        "file": "in/add/cali/cali_N_ES_onRamp1.add.xml",
+        "route_edges": [
+          "N_ES152_onramp1",
+          "N_ES152_onramp1.89",
+          "N_ES152_onramp1.762",
+          "N_ES152_onramp1.318",
+          "N_ES153",
+          "N_ES154",
+          "N_ES155",
+          "N_ES156",
+          "N_ES157",
+          "N_ES158",
+          "N_ES159"
+        ],
+        "route_id": "route_cali_N_ES152_onRamp1",
+        "truck_calibrator": "caliTruck1_N_ES_onRamp1"
+      },
+      {
+        "car_calibrator": "caliCar1_ES_N_onRamp1",
+        "edge": "ES_N56_onramp1",
+        "file": "in/add/cali/cali_ES_N_onRamp1.add.xml",
+        "route_edges": [
+          "ES_N56_onramp1",
+          "ES_N56_onramp1.90",
+          "ES_N57_onramp1",
+          "ES_N57_onramp1.140",
+          "ES_N12",
+          "ES_N13",
+          "ES_N14",
+          "ES_N15",
+          "ES_N16",
+          "ES_N17",
+          "ES_N18"
+        ],
+        "route_id": "route_cali_ES_N56_onRamp1",
+        "truck_calibrator": "caliTruck1_ES_N_onRamp1"
+      },
+      {
+        "car_calibrator": "caliCar1_x15_E_onRamp",
+        "edge": "E11",
+        "file": "in/add/cali/cali_x15_E_onRamp.add.xml",
+        "route_edges": [
+          "E11",
+          "E11.196",
+          "E7",
+          "SE5",
+          "SN_E1",
+          "SN_E2",
+          "SN_E3",
+          "SN_E4",
+          "SN_E5",
+          "SN_E6",
+          "SN_E7",
+          "SN_E8",
+          "SN_E9"
+        ],
+        "route_id": "route_cali_x15_E_onRamp",
+        "truck_calibrator": "caliTruck1_x15_E_onRamp"
+      },
+      {
+        "car_calibrator": "caliCar1_x16_N_onRamp",
+        "edge": "E10",
+        "file": "in/add/cali/cali_x16_N_onRamp.add.xml",
+        "route_edges": [
+          "E10",
+          "E10.25",
+          "E10.138",
+          "EN2",
+          "ES_N1",
+          "ES_N2",
+          "ES_N3",
+          "ES_N4",
+          "ES_N5",
+          "ES_N6"
+        ],
+        "route_id": "route_cali_x16_N_onRamp",
+        "truck_calibrator": "caliTruck1_x16_N_onRamp"
+      }
+    ],
+    "calibrator_input_mapping": {
+      "E_NS": [
+        "X_0224_01",
+        "X_0224_02"
+      ],
+      "N_ES": [
+        "X_0272_03",
+        "X_0272_04"
+      ],
+      "S_NE": [
+        "X_0200_01",
+        "X_0200_02",
+        "X_0200_03"
+      ]
+    },
+    "network_file": "in/motorway_GE_edges_300m_x16.net.xml",
+    "network_name": "Geneva Motorway Scenario-II",
+    "routing_edges": {
+      "border": [
+        "EN_S1",
+        "EN_S1.136"
+      ],
+      "eastbound": [
+        "E_NS5",
+        "E_NS6"
+      ],
+      "northbound_ramp1": [
+        "N_ES148",
+        "N_ES149"
+      ],
+      "northbound_south_east": [
+        "N_ES158",
+        "N_ES159"
+      ],
+      "southbound": [
+        "ES_N6",
+        "ES_N7"
+      ],
+      "southbound_route": [
+        "S_NE12",
+        "S_NE13"
+      ]
+    },
+    "routing_start_ids": {
+      "border": "EN_S",
+      "eastbound": "E_NS",
+      "northbound": "N_S_Router",
+      "northbound_south_east": "N_SE",
+      "southbound": "ES_N_Router",
+      "southbound_route": "S_NE"
+    },
+    "step_length": 0.25,
+    "sumocfg": "DT_GM_workday_dynamic_flow.sumocfg",
+    "traffic_measurement_edges": {
+      "eastbound": [
+        "E_NS5",
+        "E_NS6"
+      ],
+      "northbound": [
+        "N_ES148",
+        "N_ES149"
+      ],
+      "off_ramp_x13_S": [
+        "N_ES151_offramp1",
+        "N_ES151_offramp1.431"
+      ],
+      "off_ramp_x9_N": [
+        "ES_N11_offramp1",
+        "ES_N11_offramp1.206"
+      ],
+      "on_ramp_x11_S": [
+        "N_ES152_onramp1.89",
+        "N_ES152_onramp1.762"
+      ],
+      "on_ramp_x12_N": [
+        "ES_N56_onramp1.90",
+        "ES_N57_onramp1"
+      ],
+      "on_ramp_x15_E": [
+        "E11.196",
+        "E7"
+      ],
+      "on_ramp_x16_N": [
+        "E10.25",
+        "E10.138"
+      ],
+      "outgoing_east": [
+        "SN_E5",
+        "SN_E6"
+      ],
+      "outgoing_north": [
+        "ES_N17",
+        "ES_N18"
+      ],
+      "outgoing_south": [
+        "EN_S2",
+        "EN_S3"
+      ],
+      "southbound": [
+        "S_NE12",
+        "S_NE13"
+      ]
+    },
+    "vehicle_types": [
+      "vtype_car1",
+      "vtype_truck1"
+    ]
+  },
+  "operational_metadata_version": 2,
+  "payload": {
+    "dataset_config_sha256": null,
+    "dataset_id": null,
+    "path": "C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II\\dataset_outputs\\dataset_56256bd86b12\\dataset_run_35125207f489734f_1796885267\\prepared_payload\\35125207f489734f5dc3e2c181c0b8fc40047c4bd65890b5cdbd38220ca23107_fd2eac8b8e6848d88b7d36e65c7763eb\\prepared_dataset_947f0de8c74647418a5b5ec61454b821.json",
+    "reporting_labels_path": null,
+    "sha256": null,
+    "simulation_config_sha256": null
+  },
+  "policy_verification_error": null,
+  "policy_verification_status": "not_started",
+  "preflight_errors": [
+    {
+      "message": "Payload provenance/compatibility failed: Prepared payload dataset_config_sha256 mismatch: stored '2bb111f10301e62a950a326efbfc161fe70644244594c628f1351f5d34bfa622', effective configuration '55e6b3c305675387e6d558b0d91f0fb9e3628a959b58d600e39a3d2a70723a05'.",
+      "scope": "payload"
+    },
+    {
+      "message": "Demand-flow selection failed: Demand-flow selection must be explicit for the suite.",
+      "scope": "demand"
+    },
+    {
+      "message": "Required approval metadata failed: Explicit approval_metadata is required for operational preflight.",
+      "scope": "approval"
+    },
+    {
+      "message": "Output isolation failed: Output root for 'original' must match SumoSessionFactory layout: C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II\\dataset_outputs\\dataset_56256bd86b12\\dataset_run_35125207f489734f_1796885267\\suite_execution\\sessions\\original_0682c5f207\\original_run.",
+      "scope": "output"
+    },
+    {
+      "message": "Output C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II\\dataset_outputs\\dataset_56256bd86b12\\dataset_run_35125207f489734f_1796885267\\suite_execution\\original overlaps protected input C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II.",
+      "scope": "output"
+    },
+    {
+      "message": "Output C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II\\dataset_outputs\\dataset_56256bd86b12\\dataset_run_35125207f489734f_1796885267\\suite_execution\\improved overlaps protected input C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II.",
+      "scope": "output"
+    },
+    {
+      "message": "Output C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II\\dataset_outputs\\dataset_56256bd86b12\\dataset_run_35125207f489734f_1796885267\\suite_execution\\stability_aware overlaps protected input C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II.",
+      "scope": "output"
+    },
+    {
+      "message": "Output C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II\\dataset_outputs\\dataset_56256bd86b12\\dataset_run_35125207f489734f_1796885267\\suite_execution\\adaptive_congestion overlaps protected input C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II.",
+      "scope": "output"
+    },
+    {
+      "message": "Output C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II\\dataset_outputs\\dataset_56256bd86b12\\dataset_run_35125207f489734f_1796885267\\suite_execution\\fixed_vsl_60 overlaps protected input C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II.",
+      "scope": "output"
+    },
+    {
+      "message": "Output C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II\\dataset_outputs\\dataset_56256bd86b12\\dataset_run_35125207f489734f_1796885267\\suite_execution\\fixed_vsl_80 overlaps protected input C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II.",
+      "scope": "output"
+    },
+    {
+      "message": "Output C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II\\dataset_outputs\\dataset_56256bd86b12\\dataset_run_35125207f489734f_1796885267\\suite_execution\\fixed_vsl_100 overlaps protected input C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II.",
+      "scope": "output"
+    },
+    {
+      "message": "Output C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II\\dataset_outputs\\dataset_56256bd86b12\\dataset_run_35125207f489734f_1796885267\\suite_execution\\fixed_vsl_120 overlaps protected input C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II.",
+      "scope": "output"
+    }
+  ],
+  "preparation_error": null,
+  "project_root": "C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II",
+  "ramp_flow_solver_seed": 42,
+  "runtime_provenance": {
+    "capture_status": "pending_runtime",
+    "framework_version": null,
+    "note": "Actual runtime values are captured in strategy summaries when available.",
+    "python_version": null,
+    "source_revision": null,
+    "sumo_version": null,
+    "traci_version": null
+  },
+  "schedule": {
+    "decision_interval_seconds": 60,
+    "demand_interval_count": 1440,
+    "duration_seconds": 86400,
+    "hours": 24,
+    "step_length_seconds": 0.25,
+    "steps_per_interval": 240,
+    "total_steps": 345600
+  },
+  "schema_version": 1,
+  "seed_policy": {
+    "ramp_flow_rng_independence_policy": null,
+    "replication_policy": null,
+    "sumo_seed_reset_each_hour": null
+  },
+  "session_output_base": "C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II\\dataset_outputs\\dataset_56256bd86b12\\dataset_run_35125207f489734f_1796885267\\suite_execution\\sessions",
+  "simulation_config": {
+    "calibrator_default_speed_mps": 22.22,
+    "calibrator_groups": [
+      {
+        "file": "in/add/cali/cali_E_NS_edge.add.xml"
+      }
+    ],
+    "decision_interval_seconds": 60,
+    "dqn_random_seed": 42,
+    "fallback_route_percentage": 50,
+    "improved_dqn": {
+      "algorithm": "DoubleDQN",
+      "batch_size": 32,
+      "epsilon_decay": 0.999,
+      "epsilon_min": 0.05,
+      "epsilon_start": 1.0,
+      "gamma": 0.95,
+      "gradient_clip": 1.0,
+      "hidden_layer_sizes": [
+        64,
+        64
+      ],
+      "learning_rate": 0.0005,
+      "loss_function": "SmoothL1",
+      "replay_buffer_capacity": 10000,
+      "target_update_frequency": 100
+    },
+    "measurement_interval_seconds": 1,
+    "num_simplex_runs": 300,
+    "original_dqn": {
+      "batch_size": 32,
+      "checkpoint_save_interval": 30,
+      "epsilon_decay": 0.995,
+      "epsilon_min": 0.05,
+      "epsilon_start": 1.0,
+      "gamma": 0.95,
+      "hidden_layer_sizes": [
+        32,
+        32
+      ],
+      "learning_rate": 0.001,
+      "loss_function": "MSE",
+      "replay_buffer_capacity": 5000,
+      "target_update_frequency": 50
+    },
+    "output_files": {
+      "checkpoint": "dqn_vsl_training_seed42_checkpoint.pth",
+      "final_model": "dqn_vsl_reward_v2_model.pth",
+      "training_log": "dqn_training_reward_v2_log.csv"
+    },
+    "quit_on_end": true,
+    "random_seed": 28815,
+    "reward": {
+      "congestion_normalization": 10.0,
+      "congestion_weight": 0.7,
+      "target_speed": 90.0
+    },
+    "routing_cleanup_interval_seconds": 2400,
+    "seconds_per_hour": 3600,
+    "seconds_per_minute": 60,
+    "simulation_duration_hours": 24,
+    "simulation_sleep_seconds": 0,
+    "start_simulation": true,
+    "state": {
+      "speed_normalization": 120.0,
+      "vehicle_count_normalization": 10.0
+    },
+    "step_length": 0.25,
+    "sumo_executable": "C:/Program Files (x86)/Eclipse/Sumo/bin/sumo.exe",
+    "vsl": {
+      "actions": [
+        60,
+        80,
+        100,
+        120
+      ],
+      "control_edge": "N_ES149"
+    }
+  },
+  "simulation_input_provenance": [],
+  "strategies": [
+    {
+      "architecture": {
+        "hidden_layers": [
+          32,
+          32
+        ],
+        "input_size": 2,
+        "output_size": 4
+      },
+      "checkpoint_path": "C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II\\prepared_dataset_runs\\600499955f7e6f892f3d47d8665c783ff14a79bab3af274645ff3e9a61536b93_3b82da48241c43dd8aee6a4e4284a6d5\\simulation_outputs\\dqn_vsl_reward_v2_model.pth",
+      "checkpoint_seed": 42,
+      "checkpoint_sha256": "4164919ee77b165149ae91b1bae74180c35735fed8ef08f7b0ec1b45466d4690",
+      "controller_type": "dqn",
+      "error": [
+        {
+          "message": "Payload provenance/compatibility failed: Prepared payload dataset_config_sha256 mismatch: stored '2bb111f10301e62a950a326efbfc161fe70644244594c628f1351f5d34bfa622', effective configuration '55e6b3c305675387e6d558b0d91f0fb9e3628a959b58d600e39a3d2a70723a05'.",
+          "scope": "payload"
+        },
+        {
+          "message": "Demand-flow selection failed: Demand-flow selection must be explicit for the suite.",
+          "scope": "demand"
+        },
+        {
+          "message": "Required approval metadata failed: Explicit approval_metadata is required for operational preflight.",
+          "scope": "approval"
+        },
+        {
+          "message": "Output isolation failed: Output root for 'original' must match SumoSessionFactory layout: C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II\\dataset_outputs\\dataset_56256bd86b12\\dataset_run_35125207f489734f_1796885267\\suite_execution\\sessions\\original_0682c5f207\\original_run.",
+          "scope": "output"
+        },
+        {
+          "message": "Output C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II\\dataset_outputs\\dataset_56256bd86b12\\dataset_run_35125207f489734f_1796885267\\suite_execution\\original overlaps protected input C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II.",
+          "scope": "output"
+        },
+        {
+          "message": "Output C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II\\dataset_outputs\\dataset_56256bd86b12\\dataset_run_35125207f489734f_1796885267\\suite_execution\\improved overlaps protected input C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II.",
+          "scope": "output"
+        },
+        {
+          "message": "Output C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II\\dataset_outputs\\dataset_56256bd86b12\\dataset_run_35125207f489734f_1796885267\\suite_execution\\stability_aware overlaps protected input C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II.",
+          "scope": "output"
+        },
+        {
+          "message": "Output C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II\\dataset_outputs\\dataset_56256bd86b12\\dataset_run_35125207f489734f_1796885267\\suite_execution\\adaptive_congestion overlaps protected input C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II.",
+          "scope": "output"
+        },
+        {
+          "message": "Output C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II\\dataset_outputs\\dataset_56256bd86b12\\dataset_run_35125207f489734f_1796885267\\suite_execution\\fixed_vsl_60 overlaps protected input C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II.",
+          "scope": "output"
+        },
+        {
+          "message": "Output C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II\\dataset_outputs\\dataset_56256bd86b12\\dataset_run_35125207f489734f_1796885267\\suite_execution\\fixed_vsl_80 overlaps protected input C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II.",
+          "scope": "output"
+        },
+        {
+          "message": "Output C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II\\dataset_outputs\\dataset_56256bd86b12\\dataset_run_35125207f489734f_1796885267\\suite_execution\\fixed_vsl_100 overlaps protected input C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II.",
+          "scope": "output"
+        },
+        {
+          "message": "Output C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II\\dataset_outputs\\dataset_56256bd86b12\\dataset_run_35125207f489734f_1796885267\\suite_execution\\fixed_vsl_120 overlaps protected input C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II.",
+          "scope": "output"
+        }
+      ],
+      "execution_status": "not_started",
+      "family_id": "original",
+      "fixed_speed_kmh": null,
+      "handoff_status": "not_started",
+      "output_root": "C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II\\dataset_outputs\\dataset_56256bd86b12\\dataset_run_35125207f489734f_1796885267\\suite_execution\\original",
+      "policy_status": "not_started",
+      "preflight_status": "blocked",
+      "run_id": "original_run",
+      "strategy_id": "original"
+    },
+    {
+      "architecture": {
+        "hidden_layers": [
+          64,
+          64
+        ],
+        "input_size": 4,
+        "output_size": 4
+      },
+      "checkpoint_path": "C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II\\dqn_vsl_improved_model_seed123.pth",
+      "checkpoint_seed": 42,
+      "checkpoint_sha256": "5d9c3aecbccbcabfc6a0c445371eb3112ae60bdefd772446699952dbbd434602",
+      "controller_type": "dqn",
+      "error": [
+        {
+          "message": "Payload provenance/compatibility failed: Prepared payload dataset_config_sha256 mismatch: stored '2bb111f10301e62a950a326efbfc161fe70644244594c628f1351f5d34bfa622', effective configuration '55e6b3c305675387e6d558b0d91f0fb9e3628a959b58d600e39a3d2a70723a05'.",
+          "scope": "payload"
+        },
+        {
+          "message": "Demand-flow selection failed: Demand-flow selection must be explicit for the suite.",
+          "scope": "demand"
+        },
+        {
+          "message": "Required approval metadata failed: Explicit approval_metadata is required for operational preflight.",
+          "scope": "approval"
+        },
+        {
+          "message": "Output isolation failed: Output root for 'original' must match SumoSessionFactory layout: C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II\\dataset_outputs\\dataset_56256bd86b12\\dataset_run_35125207f489734f_1796885267\\suite_execution\\sessions\\original_0682c5f207\\original_run.",
+          "scope": "output"
+        },
+        {
+          "message": "Output C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II\\dataset_outputs\\dataset_56256bd86b12\\dataset_run_35125207f489734f_1796885267\\suite_execution\\original overlaps protected input C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II.",
+          "scope": "output"
+        },
+        {
+          "message": "Output C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II\\dataset_outputs\\dataset_56256bd86b12\\dataset_run_35125207f489734f_1796885267\\suite_execution\\improved overlaps protected input C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II.",
+          "scope": "output"
+        },
+        {
+          "message": "Output C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II\\dataset_outputs\\dataset_56256bd86b12\\dataset_run_35125207f489734f_1796885267\\suite_execution\\stability_aware overlaps protected input C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II.",
+          "scope": "output"
+        },
+        {
+          "message": "Output C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II\\dataset_outputs\\dataset_56256bd86b12\\dataset_run_35125207f489734f_1796885267\\suite_execution\\adaptive_congestion overlaps protected input C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II.",
+          "scope": "output"
+        },
+        {
+          "message": "Output C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II\\dataset_outputs\\dataset_56256bd86b12\\dataset_run_35125207f489734f_1796885267\\suite_execution\\fixed_vsl_60 overlaps protected input C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II.",
+          "scope": "output"
+        },
+        {
+          "message": "Output C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II\\dataset_outputs\\dataset_56256bd86b12\\dataset_run_35125207f489734f_1796885267\\suite_execution\\fixed_vsl_80 overlaps protected input C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II.",
+          "scope": "output"
+        },
+        {
+          "message": "Output C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II\\dataset_outputs\\dataset_56256bd86b12\\dataset_run_35125207f489734f_1796885267\\suite_execution\\fixed_vsl_100 overlaps protected input C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II.",
+          "scope": "output"
+        },
+        {
+          "message": "Output C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II\\dataset_outputs\\dataset_56256bd86b12\\dataset_run_35125207f489734f_1796885267\\suite_execution\\fixed_vsl_120 overlaps protected input C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II.",
+          "scope": "output"
+        }
+      ],
+      "execution_status": "not_started",
+      "family_id": "improved",
+      "fixed_speed_kmh": null,
+      "handoff_status": "not_started",
+      "output_root": "C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II\\dataset_outputs\\dataset_56256bd86b12\\dataset_run_35125207f489734f_1796885267\\suite_execution\\improved",
+      "policy_status": "not_started",
+      "preflight_status": "blocked",
+      "run_id": "improved_run",
+      "strategy_id": "improved"
+    },
+    {
+      "architecture": {
+        "hidden_layers": [
+          64,
+          64
+        ],
+        "input_size": 4,
+        "output_size": 4
+      },
+      "checkpoint_path": "C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II\\dqn_vsl_stability_aware_model_seed42.pth",
+      "checkpoint_seed": 42,
+      "checkpoint_sha256": "0eca331e393eed4a7426f35fd049b25b622e9205e0ea8679c00af4f14a2d8554",
+      "controller_type": "dqn",
+      "error": [
+        {
+          "message": "Payload provenance/compatibility failed: Prepared payload dataset_config_sha256 mismatch: stored '2bb111f10301e62a950a326efbfc161fe70644244594c628f1351f5d34bfa622', effective configuration '55e6b3c305675387e6d558b0d91f0fb9e3628a959b58d600e39a3d2a70723a05'.",
+          "scope": "payload"
+        },
+        {
+          "message": "Demand-flow selection failed: Demand-flow selection must be explicit for the suite.",
+          "scope": "demand"
+        },
+        {
+          "message": "Required approval metadata failed: Explicit approval_metadata is required for operational preflight.",
+          "scope": "approval"
+        },
+        {
+          "message": "Output isolation failed: Output root for 'original' must match SumoSessionFactory layout: C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II\\dataset_outputs\\dataset_56256bd86b12\\dataset_run_35125207f489734f_1796885267\\suite_execution\\sessions\\original_0682c5f207\\original_run.",
+          "scope": "output"
+        },
+        {
+          "message": "Output C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II\\dataset_outputs\\dataset_56256bd86b12\\dataset_run_35125207f489734f_1796885267\\suite_execution\\original overlaps protected input C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II.",
+          "scope": "output"
+        },
+        {
+          "message": "Output C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II\\dataset_outputs\\dataset_56256bd86b12\\dataset_run_35125207f489734f_1796885267\\suite_execution\\improved overlaps protected input C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II.",
+          "scope": "output"
+        },
+        {
+          "message": "Output C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II\\dataset_outputs\\dataset_56256bd86b12\\dataset_run_35125207f489734f_1796885267\\suite_execution\\stability_aware overlaps protected input C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II.",
+          "scope": "output"
+        },
+        {
+          "message": "Output C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II\\dataset_outputs\\dataset_56256bd86b12\\dataset_run_35125207f489734f_1796885267\\suite_execution\\adaptive_congestion overlaps protected input C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II.",
+          "scope": "output"
+        },
+        {
+          "message": "Output C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II\\dataset_outputs\\dataset_56256bd86b12\\dataset_run_35125207f489734f_1796885267\\suite_execution\\fixed_vsl_60 overlaps protected input C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II.",
+          "scope": "output"
+        },
+        {
+          "message": "Output C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II\\dataset_outputs\\dataset_56256bd86b12\\dataset_run_35125207f489734f_1796885267\\suite_execution\\fixed_vsl_80 overlaps protected input C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II.",
+          "scope": "output"
+        },
+        {
+          "message": "Output C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II\\dataset_outputs\\dataset_56256bd86b12\\dataset_run_35125207f489734f_1796885267\\suite_execution\\fixed_vsl_100 overlaps protected input C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II.",
+          "scope": "output"
+        },
+        {
+          "message": "Output C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II\\dataset_outputs\\dataset_56256bd86b12\\dataset_run_35125207f489734f_1796885267\\suite_execution\\fixed_vsl_120 overlaps protected input C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II.",
+          "scope": "output"
+        }
+      ],
+      "execution_status": "not_started",
+      "family_id": "stability_aware",
+      "fixed_speed_kmh": null,
+      "handoff_status": "not_started",
+      "output_root": "C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II\\dataset_outputs\\dataset_56256bd86b12\\dataset_run_35125207f489734f_1796885267\\suite_execution\\stability_aware",
+      "policy_status": "not_started",
+      "preflight_status": "blocked",
+      "run_id": "stability_aware_run",
+      "strategy_id": "stability_aware"
+    },
+    {
+      "architecture": {
+        "hidden_layers": [
+          64,
+          64
+        ],
+        "input_size": 4,
+        "output_size": 4
+      },
+      "checkpoint_path": "C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II\\dqn_vsl_adaptive_congestion_model_seed42.pth",
+      "checkpoint_seed": 42,
+      "checkpoint_sha256": "dd8df2b97721a3724788a5b6766a29781cfbe7a08153abeafaff96908645283e",
+      "controller_type": "dqn",
+      "error": [
+        {
+          "message": "Payload provenance/compatibility failed: Prepared payload dataset_config_sha256 mismatch: stored '2bb111f10301e62a950a326efbfc161fe70644244594c628f1351f5d34bfa622', effective configuration '55e6b3c305675387e6d558b0d91f0fb9e3628a959b58d600e39a3d2a70723a05'.",
+          "scope": "payload"
+        },
+        {
+          "message": "Demand-flow selection failed: Demand-flow selection must be explicit for the suite.",
+          "scope": "demand"
+        },
+        {
+          "message": "Required approval metadata failed: Explicit approval_metadata is required for operational preflight.",
+          "scope": "approval"
+        },
+        {
+          "message": "Output isolation failed: Output root for 'original' must match SumoSessionFactory layout: C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II\\dataset_outputs\\dataset_56256bd86b12\\dataset_run_35125207f489734f_1796885267\\suite_execution\\sessions\\original_0682c5f207\\original_run.",
+          "scope": "output"
+        },
+        {
+          "message": "Output C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II\\dataset_outputs\\dataset_56256bd86b12\\dataset_run_35125207f489734f_1796885267\\suite_execution\\original overlaps protected input C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II.",
+          "scope": "output"
+        },
+        {
+          "message": "Output C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II\\dataset_outputs\\dataset_56256bd86b12\\dataset_run_35125207f489734f_1796885267\\suite_execution\\improved overlaps protected input C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II.",
+          "scope": "output"
+        },
+        {
+          "message": "Output C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II\\dataset_outputs\\dataset_56256bd86b12\\dataset_run_35125207f489734f_1796885267\\suite_execution\\stability_aware overlaps protected input C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II.",
+          "scope": "output"
+        },
+        {
+          "message": "Output C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II\\dataset_outputs\\dataset_56256bd86b12\\dataset_run_35125207f489734f_1796885267\\suite_execution\\adaptive_congestion overlaps protected input C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II.",
+          "scope": "output"
+        },
+        {
+          "message": "Output C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II\\dataset_outputs\\dataset_56256bd86b12\\dataset_run_35125207f489734f_1796885267\\suite_execution\\fixed_vsl_60 overlaps protected input C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II.",
+          "scope": "output"
+        },
+        {
+          "message": "Output C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II\\dataset_outputs\\dataset_56256bd86b12\\dataset_run_35125207f489734f_1796885267\\suite_execution\\fixed_vsl_80 overlaps protected input C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II.",
+          "scope": "output"
+        },
+        {
+          "message": "Output C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II\\dataset_outputs\\dataset_56256bd86b12\\dataset_run_35125207f489734f_1796885267\\suite_execution\\fixed_vsl_100 overlaps protected input C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II.",
+          "scope": "output"
+        },
+        {
+          "message": "Output C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II\\dataset_outputs\\dataset_56256bd86b12\\dataset_run_35125207f489734f_1796885267\\suite_execution\\fixed_vsl_120 overlaps protected input C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II.",
+          "scope": "output"
+        }
+      ],
+      "execution_status": "not_started",
+      "family_id": "adaptive_congestion",
+      "fixed_speed_kmh": null,
+      "handoff_status": "not_started",
+      "output_root": "C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II\\dataset_outputs\\dataset_56256bd86b12\\dataset_run_35125207f489734f_1796885267\\suite_execution\\adaptive_congestion",
+      "policy_status": "not_started",
+      "preflight_status": "blocked",
+      "run_id": "adaptive_congestion_run",
+      "strategy_id": "adaptive_congestion"
+    },
+    {
+      "checkpoint_path": null,
+      "checkpoint_seed": null,
+      "checkpoint_sha256": null,
+      "controller_type": "fixed_vsl",
+      "error": [
+        {
+          "message": "Payload provenance/compatibility failed: Prepared payload dataset_config_sha256 mismatch: stored '2bb111f10301e62a950a326efbfc161fe70644244594c628f1351f5d34bfa622', effective configuration '55e6b3c305675387e6d558b0d91f0fb9e3628a959b58d600e39a3d2a70723a05'.",
+          "scope": "payload"
+        },
+        {
+          "message": "Demand-flow selection failed: Demand-flow selection must be explicit for the suite.",
+          "scope": "demand"
+        },
+        {
+          "message": "Required approval metadata failed: Explicit approval_metadata is required for operational preflight.",
+          "scope": "approval"
+        },
+        {
+          "message": "Output isolation failed: Output root for 'original' must match SumoSessionFactory layout: C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II\\dataset_outputs\\dataset_56256bd86b12\\dataset_run_35125207f489734f_1796885267\\suite_execution\\sessions\\original_0682c5f207\\original_run.",
+          "scope": "output"
+        },
+        {
+          "message": "Output C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II\\dataset_outputs\\dataset_56256bd86b12\\dataset_run_35125207f489734f_1796885267\\suite_execution\\original overlaps protected input C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II.",
+          "scope": "output"
+        },
+        {
+          "message": "Output C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II\\dataset_outputs\\dataset_56256bd86b12\\dataset_run_35125207f489734f_1796885267\\suite_execution\\improved overlaps protected input C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II.",
+          "scope": "output"
+        },
+        {
+          "message": "Output C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II\\dataset_outputs\\dataset_56256bd86b12\\dataset_run_35125207f489734f_1796885267\\suite_execution\\stability_aware overlaps protected input C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II.",
+          "scope": "output"
+        },
+        {
+          "message": "Output C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II\\dataset_outputs\\dataset_56256bd86b12\\dataset_run_35125207f489734f_1796885267\\suite_execution\\adaptive_congestion overlaps protected input C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II.",
+          "scope": "output"
+        },
+        {
+          "message": "Output C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II\\dataset_outputs\\dataset_56256bd86b12\\dataset_run_35125207f489734f_1796885267\\suite_execution\\fixed_vsl_60 overlaps protected input C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II.",
+          "scope": "output"
+        },
+        {
+          "message": "Output C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II\\dataset_outputs\\dataset_56256bd86b12\\dataset_run_35125207f489734f_1796885267\\suite_execution\\fixed_vsl_80 overlaps protected input C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II.",
+          "scope": "output"
+        },
+        {
+          "message": "Output C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II\\dataset_outputs\\dataset_56256bd86b12\\dataset_run_35125207f489734f_1796885267\\suite_execution\\fixed_vsl_100 overlaps protected input C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II.",
+          "scope": "output"
+        },
+        {
+          "message": "Output C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II\\dataset_outputs\\dataset_56256bd86b12\\dataset_run_35125207f489734f_1796885267\\suite_execution\\fixed_vsl_120 overlaps protected input C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II.",
+          "scope": "output"
+        }
+      ],
+      "execution_status": "not_started",
+      "family_id": "fixed_vsl",
+      "fixed_speed_kmh": 60,
+      "handoff_status": "not_started",
+      "output_root": "C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II\\dataset_outputs\\dataset_56256bd86b12\\dataset_run_35125207f489734f_1796885267\\suite_execution\\fixed_vsl_60",
+      "policy_status": "not_applicable",
+      "preflight_status": "blocked",
+      "run_id": "fixed_vsl_60_run",
+      "strategy_id": "fixed_vsl_60"
+    },
+    {
+      "checkpoint_path": null,
+      "checkpoint_seed": null,
+      "checkpoint_sha256": null,
+      "controller_type": "fixed_vsl",
+      "error": [
+        {
+          "message": "Payload provenance/compatibility failed: Prepared payload dataset_config_sha256 mismatch: stored '2bb111f10301e62a950a326efbfc161fe70644244594c628f1351f5d34bfa622', effective configuration '55e6b3c305675387e6d558b0d91f0fb9e3628a959b58d600e39a3d2a70723a05'.",
+          "scope": "payload"
+        },
+        {
+          "message": "Demand-flow selection failed: Demand-flow selection must be explicit for the suite.",
+          "scope": "demand"
+        },
+        {
+          "message": "Required approval metadata failed: Explicit approval_metadata is required for operational preflight.",
+          "scope": "approval"
+        },
+        {
+          "message": "Output isolation failed: Output root for 'original' must match SumoSessionFactory layout: C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II\\dataset_outputs\\dataset_56256bd86b12\\dataset_run_35125207f489734f_1796885267\\suite_execution\\sessions\\original_0682c5f207\\original_run.",
+          "scope": "output"
+        },
+        {
+          "message": "Output C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II\\dataset_outputs\\dataset_56256bd86b12\\dataset_run_35125207f489734f_1796885267\\suite_execution\\original overlaps protected input C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II.",
+          "scope": "output"
+        },
+        {
+          "message": "Output C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II\\dataset_outputs\\dataset_56256bd86b12\\dataset_run_35125207f489734f_1796885267\\suite_execution\\improved overlaps protected input C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II.",
+          "scope": "output"
+        },
+        {
+          "message": "Output C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II\\dataset_outputs\\dataset_56256bd86b12\\dataset_run_35125207f489734f_1796885267\\suite_execution\\stability_aware overlaps protected input C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II.",
+          "scope": "output"
+        },
+        {
+          "message": "Output C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II\\dataset_outputs\\dataset_56256bd86b12\\dataset_run_35125207f489734f_1796885267\\suite_execution\\adaptive_congestion overlaps protected input C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II.",
+          "scope": "output"
+        },
+        {
+          "message": "Output C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II\\dataset_outputs\\dataset_56256bd86b12\\dataset_run_35125207f489734f_1796885267\\suite_execution\\fixed_vsl_60 overlaps protected input C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II.",
+          "scope": "output"
+        },
+        {
+          "message": "Output C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II\\dataset_outputs\\dataset_56256bd86b12\\dataset_run_35125207f489734f_1796885267\\suite_execution\\fixed_vsl_80 overlaps protected input C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II.",
+          "scope": "output"
+        },
+        {
+          "message": "Output C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II\\dataset_outputs\\dataset_56256bd86b12\\dataset_run_35125207f489734f_1796885267\\suite_execution\\fixed_vsl_100 overlaps protected input C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II.",
+          "scope": "output"
+        },
+        {
+          "message": "Output C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II\\dataset_outputs\\dataset_56256bd86b12\\dataset_run_35125207f489734f_1796885267\\suite_execution\\fixed_vsl_120 overlaps protected input C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II.",
+          "scope": "output"
+        }
+      ],
+      "execution_status": "not_started",
+      "family_id": "fixed_vsl",
+      "fixed_speed_kmh": 80,
+      "handoff_status": "not_started",
+      "output_root": "C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II\\dataset_outputs\\dataset_56256bd86b12\\dataset_run_35125207f489734f_1796885267\\suite_execution\\fixed_vsl_80",
+      "policy_status": "not_applicable",
+      "preflight_status": "blocked",
+      "run_id": "fixed_vsl_80_run",
+      "strategy_id": "fixed_vsl_80"
+    },
+    {
+      "checkpoint_path": null,
+      "checkpoint_seed": null,
+      "checkpoint_sha256": null,
+      "controller_type": "fixed_vsl",
+      "error": [
+        {
+          "message": "Payload provenance/compatibility failed: Prepared payload dataset_config_sha256 mismatch: stored '2bb111f10301e62a950a326efbfc161fe70644244594c628f1351f5d34bfa622', effective configuration '55e6b3c305675387e6d558b0d91f0fb9e3628a959b58d600e39a3d2a70723a05'.",
+          "scope": "payload"
+        },
+        {
+          "message": "Demand-flow selection failed: Demand-flow selection must be explicit for the suite.",
+          "scope": "demand"
+        },
+        {
+          "message": "Required approval metadata failed: Explicit approval_metadata is required for operational preflight.",
+          "scope": "approval"
+        },
+        {
+          "message": "Output isolation failed: Output root for 'original' must match SumoSessionFactory layout: C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II\\dataset_outputs\\dataset_56256bd86b12\\dataset_run_35125207f489734f_1796885267\\suite_execution\\sessions\\original_0682c5f207\\original_run.",
+          "scope": "output"
+        },
+        {
+          "message": "Output C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II\\dataset_outputs\\dataset_56256bd86b12\\dataset_run_35125207f489734f_1796885267\\suite_execution\\original overlaps protected input C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II.",
+          "scope": "output"
+        },
+        {
+          "message": "Output C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II\\dataset_outputs\\dataset_56256bd86b12\\dataset_run_35125207f489734f_1796885267\\suite_execution\\improved overlaps protected input C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II.",
+          "scope": "output"
+        },
+        {
+          "message": "Output C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II\\dataset_outputs\\dataset_56256bd86b12\\dataset_run_35125207f489734f_1796885267\\suite_execution\\stability_aware overlaps protected input C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II.",
+          "scope": "output"
+        },
+        {
+          "message": "Output C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II\\dataset_outputs\\dataset_56256bd86b12\\dataset_run_35125207f489734f_1796885267\\suite_execution\\adaptive_congestion overlaps protected input C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II.",
+          "scope": "output"
+        },
+        {
+          "message": "Output C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II\\dataset_outputs\\dataset_56256bd86b12\\dataset_run_35125207f489734f_1796885267\\suite_execution\\fixed_vsl_60 overlaps protected input C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II.",
+          "scope": "output"
+        },
+        {
+          "message": "Output C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II\\dataset_outputs\\dataset_56256bd86b12\\dataset_run_35125207f489734f_1796885267\\suite_execution\\fixed_vsl_80 overlaps protected input C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II.",
+          "scope": "output"
+        },
+        {
+          "message": "Output C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II\\dataset_outputs\\dataset_56256bd86b12\\dataset_run_35125207f489734f_1796885267\\suite_execution\\fixed_vsl_100 overlaps protected input C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II.",
+          "scope": "output"
+        },
+        {
+          "message": "Output C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II\\dataset_outputs\\dataset_56256bd86b12\\dataset_run_35125207f489734f_1796885267\\suite_execution\\fixed_vsl_120 overlaps protected input C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II.",
+          "scope": "output"
+        }
+      ],
+      "execution_status": "not_started",
+      "family_id": "fixed_vsl",
+      "fixed_speed_kmh": 100,
+      "handoff_status": "not_started",
+      "output_root": "C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II\\dataset_outputs\\dataset_56256bd86b12\\dataset_run_35125207f489734f_1796885267\\suite_execution\\fixed_vsl_100",
+      "policy_status": "not_applicable",
+      "preflight_status": "blocked",
+      "run_id": "fixed_vsl_100_run",
+      "strategy_id": "fixed_vsl_100"
+    },
+    {
+      "checkpoint_path": null,
+      "checkpoint_seed": null,
+      "checkpoint_sha256": null,
+      "controller_type": "fixed_vsl",
+      "error": [
+        {
+          "message": "Payload provenance/compatibility failed: Prepared payload dataset_config_sha256 mismatch: stored '2bb111f10301e62a950a326efbfc161fe70644244594c628f1351f5d34bfa622', effective configuration '55e6b3c305675387e6d558b0d91f0fb9e3628a959b58d600e39a3d2a70723a05'.",
+          "scope": "payload"
+        },
+        {
+          "message": "Demand-flow selection failed: Demand-flow selection must be explicit for the suite.",
+          "scope": "demand"
+        },
+        {
+          "message": "Required approval metadata failed: Explicit approval_metadata is required for operational preflight.",
+          "scope": "approval"
+        },
+        {
+          "message": "Output isolation failed: Output root for 'original' must match SumoSessionFactory layout: C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II\\dataset_outputs\\dataset_56256bd86b12\\dataset_run_35125207f489734f_1796885267\\suite_execution\\sessions\\original_0682c5f207\\original_run.",
+          "scope": "output"
+        },
+        {
+          "message": "Output C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II\\dataset_outputs\\dataset_56256bd86b12\\dataset_run_35125207f489734f_1796885267\\suite_execution\\original overlaps protected input C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II.",
+          "scope": "output"
+        },
+        {
+          "message": "Output C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II\\dataset_outputs\\dataset_56256bd86b12\\dataset_run_35125207f489734f_1796885267\\suite_execution\\improved overlaps protected input C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II.",
+          "scope": "output"
+        },
+        {
+          "message": "Output C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II\\dataset_outputs\\dataset_56256bd86b12\\dataset_run_35125207f489734f_1796885267\\suite_execution\\stability_aware overlaps protected input C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II.",
+          "scope": "output"
+        },
+        {
+          "message": "Output C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II\\dataset_outputs\\dataset_56256bd86b12\\dataset_run_35125207f489734f_1796885267\\suite_execution\\adaptive_congestion overlaps protected input C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II.",
+          "scope": "output"
+        },
+        {
+          "message": "Output C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II\\dataset_outputs\\dataset_56256bd86b12\\dataset_run_35125207f489734f_1796885267\\suite_execution\\fixed_vsl_60 overlaps protected input C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II.",
+          "scope": "output"
+        },
+        {
+          "message": "Output C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II\\dataset_outputs\\dataset_56256bd86b12\\dataset_run_35125207f489734f_1796885267\\suite_execution\\fixed_vsl_80 overlaps protected input C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II.",
+          "scope": "output"
+        },
+        {
+          "message": "Output C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II\\dataset_outputs\\dataset_56256bd86b12\\dataset_run_35125207f489734f_1796885267\\suite_execution\\fixed_vsl_100 overlaps protected input C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II.",
+          "scope": "output"
+        },
+        {
+          "message": "Output C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II\\dataset_outputs\\dataset_56256bd86b12\\dataset_run_35125207f489734f_1796885267\\suite_execution\\fixed_vsl_120 overlaps protected input C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II.",
+          "scope": "output"
+        }
+      ],
+      "execution_status": "not_started",
+      "family_id": "fixed_vsl",
+      "fixed_speed_kmh": 120,
+      "handoff_status": "not_started",
+      "output_root": "C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II\\dataset_outputs\\dataset_56256bd86b12\\dataset_run_35125207f489734f_1796885267\\suite_execution\\fixed_vsl_120",
+      "policy_status": "not_applicable",
+      "preflight_status": "blocked",
+      "run_id": "fixed_vsl_120_run",
+      "strategy_id": "fixed_vsl_120"
+    }
+  ],
+  "suite_complete": false,
+  "suite_id": "suite_35125207f489",
+  "suite_root": "C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II\\dataset_outputs\\dataset_56256bd86b12\\dataset_run_35125207f489734f_1796885267\\suite_execution",
+  "suite_status": "blocked",
+  "sumo_seed": 28815,
+  "sumocfg_path": "C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II\\DT_GM_workday_dynamic_flow.sumocfg",
+  "traffic_group_config": {
+    "speed_groups": {
+      "v_E_ref": "q1",
+      "v_E_ref_in": "q2",
+      "v_N_ref": "q3",
+      "v_N_ref_in": "q4",
+      "v_S_ref": "q5",
+      "v_S_ref_in": "q6"
+    },
+    "traffic_groups": {
+      "q1": [
+        "X_0224_03",
+        "X_0224_04"
+      ],
+      "q2": [
+        "X_0224_01",
+        "X_0224_02"
+      ],
+      "q3": [
+        "X_0272_01",
+        "X_0272_02"
+      ],
+      "q4": [
+        "X_0272_03",
+        "X_0272_04"
+      ],
+      "q5": [
+        "X_0200_04",
+        "X_0200_05",
+        "X_0200_06"
+      ],
+      "q6": [
+        "X_0200_01",
+        "X_0200_02",
+        "X_0200_03"
+      ]
+    }
+  },
+  "vsl_control_edge": "N_ES149"
+}

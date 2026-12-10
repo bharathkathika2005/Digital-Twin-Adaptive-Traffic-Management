@@ -1,0 +1,18 @@
+{
+    "file_path": "workday_traffic.xlsx",
+    "flow_unit": "vehicles/hour",
+    "speed_unit": "km/h",
+    "timestamp_column": "timestamp",
+    "detector_id_column": "detector_id",
+    "reporting_labels_file_path": null,
+    "reporting_label_column": "reporting_label",
+    "column_mapping": {
+        "carFlows": "carFlows",
+        "carSpeeds": "carSpeeds",
+        "truckFlows": "truckFlows",
+        "truckSpeeds": "truckSpeeds"
+        
+    },
+    "detector_mapping": {},
+    "sumo_mapping": {}
+}

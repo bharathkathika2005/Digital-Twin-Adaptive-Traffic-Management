@@ -1,0 +1,20 @@
+{
+  "dataset": "C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II\\workday_traffic.xlsx",
+  "dataset_id": "b3357ae439bcd83b7185bca00f1e063c583f9652170fe11ac4916a2b396a7bde",
+  "controllers": [
+    "original",
+    "improved",
+    "stability_aware",
+    "adaptive_congestion",
+    "fixed_vsl_60",
+    "fixed_vsl_80",
+    "fixed_vsl_100",
+    "fixed_vsl_120"
+  ],
+  "gui": false,
+  "seed": 42,
+  "duration_hours": 24,
+  "generate_reports": true,
+  "dry_run": true,
+  "output_dir": "C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II\\dataset_outputs\\dataset_b3357ae439bc"
+}

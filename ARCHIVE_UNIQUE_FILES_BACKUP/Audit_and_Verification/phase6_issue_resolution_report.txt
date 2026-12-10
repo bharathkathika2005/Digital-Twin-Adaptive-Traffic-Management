@@ -1,0 +1,36 @@
+PHASE 6 ISSUE RESOLUTION REPORT
+===============================
+
+ISSUE 1: 22 PYTHON SYNTAX ERRORS (LEGACY/EXPERIMENTAL ROOT SCRIPTS)
+- configure_baseline.py (line 1): invalid non-printable character U+FEFF | Category: Legacy/Utility | Active refs: None
+- create_adaptive_congestion.py (line 1): invalid non-printable character U+FEFF | Category: Legacy/Utility | Active refs: None
+- create_fixed_vsl_baselines.py (line 1): invalid non-printable character U+FEFF | Category: Legacy/Utility | Active refs: None
+- disable_baseline_training.py (line 1): invalid non-printable character U+FEFF | Category: Legacy/Utility | Active refs: None
+- DT_GM_DQN_adaptive_congestion_evaluation_seed123.py (line 1): invalid non-printable character U+FEFF | Category: Legacy/Experimental | Active refs: None
+- DT_GM_DQN_adaptive_congestion_evaluation_seed21.py (line 1): invalid non-printable character U+FEFF | Category: Legacy/Experimental | Active refs: None
+- DT_GM_DQN_adaptive_congestion_training_seed123.py (line 1): invalid non-printable character U+FEFF | Category: Legacy/Experimental | Active refs: None
+- DT_GM_DQN_adaptive_congestion_training_seed21.py (line 1): invalid non-printable character U+FEFF | Category: Legacy/Experimental | Active refs: None
+- DT_GM_DQN_evaluation_batch_seed21_sumo28816.py (line 1): invalid non-printable character U+FEFF | Category: Legacy/Experimental | Active refs: None
+- DT_GM_DQN_improved_evaluation_seed21.py (line 1): invalid non-printable character U+FEFF | Category: Legacy/Experimental | Active refs: ['prepare_dataset1_manifest.py']
+- DT_GM_DQN_improved_training_seed21.py (line 1): invalid non-printable character U+FEFF | Category: Legacy/Experimental | Active refs: None
+- DT_GM_DQN_stability_aware_evaluation_seed123.py (line 1): invalid non-printable character U+FEFF | Category: Legacy/Experimental | Active refs: None
+- DT_GM_DQN_stability_aware_evaluation_seed21.py (line 1): invalid non-printable character U+FEFF | Category: Legacy/Experimental | Active refs: None
+- DT_GM_DQN_stability_aware_training_seed123.py (line 1): invalid non-printable character U+FEFF | Category: Legacy/Experimental | Active refs: None
+- DT_GM_DQN_stability_aware_training_seed21.py (line 1): invalid non-printable character U+FEFF | Category: Legacy/Experimental | Active refs: None
+- DT_GM_DQN_stable_evaluation_seed42.py (line 1): invalid non-printable character U+FEFF | Category: Legacy/Experimental | Active refs: None
+- DT_GM_DQN_stable_training_seed42.py (line 1): invalid non-printable character U+FEFF | Category: Legacy/Experimental | Active refs: None
+- DT_GM_fixed_vsl_60_dataset2.py (line 1): invalid non-printable character U+FEFF | Category: Legacy/Experimental | Active refs: None
+- fix_new_fixed_vsl.py (line 1): invalid non-printable character U+FEFF | Category: Legacy/Utility | Active refs: None
+- patch_stability_aware.py (line 1): invalid non-printable character U+FEFF | Category: Legacy/Utility | Active refs: None
+- prepare_baseline.py (line 1): invalid non-printable character U+FEFF | Category: Legacy/Utility | Active refs: None
+- run_dqn_prepared_evaluation.py (line 1): invalid non-printable character U+FEFF | Category: Legacy/Utility | Active refs: ['test_dqn_evaluation_checkpoint_loading.py', 'test_dqn_prepared_evaluation.py', 'test_prepared_payload_provenance.py']
+
+Core Dataset-1/Dataset-2 pipeline impact: NONE (none of these files are imported by run_pipeline.py, auto_dataset_pipeline.py, or shared_evaluation_suite.py).
+
+ISSUE 2: ACADEMIC FILE COUNT DISCREPANCY (55 inventory rows vs 50 unique files)
+Excluded due to identical destination filenames in Final_Academic_Deliverables:
+- Final_Academic_Deliverables\Project_Reports\Digital_Twin_Traffic_Management_Final_Report.pdf: final_deliverables\Digital_Twin_Traffic_Management_Final_Report.pdf (sha256=7d9bd1bccb82b06a) vs final_deliverables_backup_linear_reward\Digital_Twin_Traffic_Management_Final_Report.pdf (sha256=a90316bb18a9e2a0)
+- Final_Academic_Deliverables\Presentations\Digital_Twin_Traffic_Management_Presentation.pptx: FINAL_PROJECT_SUBMISSION\Presentation\Digital_Twin_Traffic_Management_Presentation.pptx (sha256=c8b38ccb93ba6934) vs FINAL_PROJECT_SUBMISSION_BACKUP_PRE_CORRECTION\Presentation\Digital_Twin_Traffic_Management_Presentation.pptx (sha256=5f41b268ff8e24b8)
+- Final_Academic_Deliverables\Project_Reports\BTech_Final_Project_Report_Digital_Twin_Traffic_Management.pdf: FINAL_PROJECT_SUBMISSION\Project_Report\BTech_Final_Project_Report_Digital_Twin_Traffic_Management.pdf (sha256=af3fd1bc8d6c96f7) vs FINAL_PROJECT_SUBMISSION_BACKUP_PRE_CORRECTION\Project_Report\BTech_Final_Project_Report_Digital_Twin_Traffic_Management.pdf (sha256=7a70a2b4801f914e)
+- Final_Academic_Deliverables\Project_Reports\Official_Evaluation_Final_Report_Backup.pdf: FINAL_PROJECT_SUBMISSION\Project_Report\Official_Evaluation_Final_Report_Backup.pdf (sha256=7d9bd1bccb82b06a) vs FINAL_PROJECT_SUBMISSION_BACKUP_PRE_CORRECTION\Project_Report\Official_Evaluation_Final_Report_Backup.pdf (sha256=7d9bd1bccb82b06a)
+- Final_Academic_Deliverables\Viva_QA\viva_preparation.md: FINAL_PROJECT_SUBMISSION\Viva_Preparation\viva_preparation.md (sha256=f6a4862931b64c57) vs FINAL_PROJECT_SUBMISSION_BACKUP_PRE_CORRECTION\Viva_Preparation\viva_preparation.md (sha256=f2498d20aa3c7a2d)

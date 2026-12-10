@@ -1,0 +1,15 @@
+﻿================================================================================
+TRAFFIC_100_RECORDS CLEANUP COMPLETION REPORT
+================================================================================
+Deleted Items (Post-Deletion Exists = False):
+  1. C:\Users\bhara\DTGM_Project\DTGM_Agent\SCENARIO-II\external_datasets\traffic_100_records.csv -> Exists: False
+  2. C:\Users\bhara\DTGM_Project\DTGM_Agent\SCENARIO-II\external_datasets\junction_csv_outputs_100 -> Exists: False
+  3. C:\Users\bhara\DTGM_Project\DTGM_Agent\SCENARIO-II\dataset_outputs\dataset_2e8120b10074 -> Exists: False
+
+Preserved Items (Post-Deletion Exists = True):
+  - Dataset-1 (workday_traffic.xlsx)     : True
+  - Dataset-2 (workday_traffic_new.xlsx) : True
+  - dqn_vsl_reward_v2_model.pth          : True
+  - dqn_vsl_improved_model_seed123.pth   : True
+  - dqn_vsl_stability_aware_model_seed42.pth : True
+  - dqn_vsl_adaptive_congestion_model_seed42.pth : True

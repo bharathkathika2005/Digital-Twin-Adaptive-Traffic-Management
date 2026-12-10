@@ -1,0 +1,686 @@
+***Starting server on port 13947 ***
+Loading net-file from 'C:/Users/bhara/DTGM_Project/DTGM_Agent/SCENARIO-II/in/motorway_GE_edges_300m_x16.net.xml' ... done (13ms).
+Loading additional-files from 'C:/Users/bhara/DTGM_Project/DTGM_Agent/SCENARIO-II/in/add/vtype/vtype_distribution.add.xml' ... done (39ms).
+Loading additional-files from 'C:/Users/bhara/DTGM_Project/DTGM_Agent/SCENARIO-II/in/route/routesDistributions.rou.xml' ... done (7ms).
+Loading additional-files from 'C:/Users/bhara/DTGM_Project/DTGM_Agent/SCENARIO-II/in/flow/flows.flows.xml' ... done (6ms).
+Loading additional-files from 'C:/Users/bhara/DTGM_Project/DTGM_Agent/SCENARIO-II/in/add/detector/detectors.add.xml' ... done (4ms).
+Loading additional-files from 'C:/Users/bhara/DTGM_Project/DTGM_Agent/SCENARIO-II/in/add/cali/cali_E_NS_edge.add.xml' ... done (67ms).
+Loading additional-files from 'C:/Users/bhara/DTGM_Project/DTGM_Agent/SCENARIO-II/in/add/cali/cali_S_NE_edge.add.xml' ... done (69ms).
+Loading additional-files from 'C:/Users/bhara/DTGM_Project/DTGM_Agent/SCENARIO-II/in/add/cali/cali_N_ES_edge.add.xml' ... done (70ms).
+Loading additional-files from 'C:/Users/bhara/DTGM_Project/DTGM_Agent/SCENARIO-II/in/add/cali/cali_N_ES_onRamp1.add.xml' ... done (72ms).
+Loading additional-files from 'C:/Users/bhara/DTGM_Project/DTGM_Agent/SCENARIO-II/in/add/cali/cali_ES_N_onRamp1.add.xml' ... done (72ms).
+Loading additional-files from 'C:/Users/bhara/DTGM_Project/DTGM_Agent/SCENARIO-II/in/add/cali/cali_x15_E_onRamp.add.xml' ... done (74ms).
+Loading additional-files from 'C:/Users/bhara/DTGM_Project/DTGM_Agent/SCENARIO-II/in/add/cali/cali_x16_N_onRamp.add.xml' ... done (70ms).
+Loading additional-files from 'C:/Users/bhara/DTGM_Project/DTGM_Agent/SCENARIO-II/in/add/motorway_restrictions.add.xml' ... done (2ms).
+Loading done.
+Simulation version 1.27.1 started with time: 0.00.
+C:\Users\bhara\DTGM_Project\DTGM_Agent\SCENARIO-II\functions_DT_GE_live24h.py:238: OptimizeWarning: Solving system with option 'cholesky':True failed. It is normal for this to happen occasionally, especially as the solution is approached. However, if you see this frequently, consider setting option 'cholesky' to False.
+  res = linprog(c, A_ub=A_con, b_ub=b_con, bounds=boun)
+C:\Users\bhara\DTGM_Project\DTGM_Agent\SCENARIO-II\functions_DT_GE_live24h.py:238: OptimizeWarning: Solving system with option 'sym_pos':True failed. It is normal for this to happen occasionally, especially as the solution is approached. However, if you see this frequently, consider setting option 'sym_pos' to False.
+  res = linprog(c, A_ub=A_con, b_ub=b_con, bounds=boun)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=8.4593e-40): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DTGM_Agent\SCENARIO-II\functions_DT_GE_live24h.py:131: OptimizeWarning: Solving system with option 'cholesky':True failed. It is normal for this to happen occasionally, especially as the solution is approached. However, if you see this frequently, consider setting option 'cholesky' to False.
+  res = linprog(c, A_ub=A_con, b_ub=b_con)
+C:\Users\bhara\DTGM_Project\DTGM_Agent\SCENARIO-II\functions_DT_GE_live24h.py:131: OptimizeWarning: Solving system with option 'sym_pos':True failed. It is normal for this to happen occasionally, especially as the solution is approached. However, if you see this frequently, consider setting option 'sym_pos' to False.
+  res = linprog(c, A_ub=A_con, b_ub=b_con)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=1.10409e-17): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DTGM_Agent\SCENARIO-II\functions_DT_GE_live24h.py:131: OptimizeWarning: Solving system with option 'sym_pos':False failed. This may happen occasionally, especially as the solution is approached. However, if you see this frequently, your problem may be numerically challenging. If you cannot improve the formulation, consider setting 'lstsq' to True. Consider also setting `presolve` to True, if it is not already.
+  res = linprog(c, A_ub=A_con, b_ub=b_con)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=9.95612e-18): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=1.0537e-17): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=1.78196e-17): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=1.08737e-17): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=9.93312e-18): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=1.13216e-17): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DTGM_Agent\SCENARIO-II\functions_DT_GE_live24h.py:238: OptimizeWarning: Solving system with option 'sym_pos':False failed. This may happen occasionally, especially as the solution is approached. However, if you see this frequently, your problem may be numerically challenging. If you cannot improve the formulation, consider setting 'lstsq' to True. Consider also setting `presolve` to True, if it is not already.
+  res = linprog(c, A_ub=A_con, b_ub=b_con, bounds=boun)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=1.75938e-18): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=6.61794e-18): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=1.00224e-35): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=5.49483e-42): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=9.83339e-47): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=8.65228e-42): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=4.91205e-38): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=2.32146e-39): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=2.3364e-40): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=1.48421e-38): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=1.33801e-42): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=1.94487e-37): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=1.22959e-18): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=1.45309e-35): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=6.00215e-36): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=1.70514e-42): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=8.75673e-42): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=2.08846e-41): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=4.01386e-35): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=4.55926e-35): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=4.56189e-35): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=2.58578e-19): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=6.29128e-39): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=1.44115e-44): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=2.43177e-38): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=4.64813e-39): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=1.71655e-44): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=1.80837e-38): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=6.41705e-19): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=9.47515e-46): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=3.32392e-40): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=5.84665e-35): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=1.41457e-18): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=1.05994e-40): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=5.84377e-38): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=1.64557e-18): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=1.81699e-18): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=6.14085e-38): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=3.83833e-47): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=6.141e-38): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=3.83832e-47): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=5.63888e-18): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=1.61401e-18): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=1.06225e-17): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=7.93522e-18): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=1.3604e-17): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=6.55145e-18): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=1.1173e-17): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=5.47606e-18): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=1.22392e-17): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=1.44248e-17): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=8.79637e-18): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=5.99847e-18): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=5.76097e-18): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=6.21837e-19): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=5.77175e-44): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=1.62654e-19): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=2.53797e-18): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=1.43563e-18): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=4.62098e-40): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=1.25947e-42): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=2.56725e-39): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=1.60461e-48): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=1.39331e-43): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=2.22919e-34): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=1.97259e-33): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=2.04604e-18): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=4.53997e-19): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=1.88948e-40): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=5.21864e-45): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=7.44742e-40): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=9.74174e-40): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=5.79976e-19): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=2.34885e-37): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=8.66082e-35): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=1.32517e-17): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=1.26912e-17): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=1.27438e-17): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=7.23484e-18): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=1.08714e-17): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=1.20795e-17): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=1.01406e-17): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=1.25282e-17): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=9.96104e-18): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=5.14003e-18): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=7.4015e-18): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=9.04279e-18): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=9.44873e-19): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+Step #0.00 (1ms ~= 250.00*RT, ~1000.00UPS, TraCI: 0ms, vehicles TOT 1 ACT 1 BUF 0)        Step #25.00 (0ms ?*RT. ?UPS, TraCI: 0ms, vehicles TOT 39 ACT 25 BUF 0)                    Step #50.00 (0ms ?*RT. ?UPS, TraCI: 0ms, vehicles TOT 86 ACT 40 BUF 0)                    Step #75.00 (1ms ~= 250.00*RT, ~50000.00UPS, TraCI: 0ms, vehicles TOT 121 ACT 50 BUF 0)   Step #100.00 (0ms ?*RT. ?UPS, TraCI: 0ms, vehicles TOT 152 ACT 62 BUF 0)                  Step #125.00 (1ms ~= 250.00*RT, ~78000.00UPS, TraCI: 0ms, vehicles TOT 192 ACT 78 BUF 0)  Step #150.00 (1ms ~= 250.00*RT, ~89000.00UPS, TraCI: 0ms, vehicles TOT 244 ACT 89 BUF 0)  Step #175.00 (0ms ?*RT. ?UPS, TraCI: 1ms, vehicles TOT 284 ACT 93 BUF 0)                  Step #200.00 (1ms ~= 250.00*RT, ~116000.00UPS, TraCI: 0ms, vehicles TOT 341 ACT 116 BUF 0)Step #225.00 (0ms ?*RT. ?UPS, TraCI: 1ms, vehicles TOT 373 ACT 104 BUF 0)                 Step #250.00 (1ms ~= 250.00*RT, ~113000.00UPS, TraCI: 0ms, vehicles TOT 425 ACT 113 BUF 0)Step #275.00 (0ms ?*RT. ?UPS, TraCI: 0ms, vehicles TOT 476 ACT 127 BUF 0)                 Step #300.00 (1ms ~= 250.00*RT, ~115000.00UPS, TraCI: 0ms, vehicles TOT 519 ACT 115 BUF 0)Step #325.00 (0ms ?*RT. ?UPS, TraCI: 0ms, vehicles TOT 564 ACT 121 BUF 0)                 Step #350.00 (0ms ?*RT. ?UPS, TraCI: 1ms, vehicles TOT 608 ACT 120 BUF 0)                 Step #375.00 (0ms ?*RT. ?UPS, TraCI: 0ms, vehicles TOT 636 ACT 108 BUF 0)                 Step #400.00 (1ms ~= 250.00*RT, ~116000.00UPS, TraCI: 0ms, vehicles TOT 689 ACT 116 BUF 0)Step #425.00 (1ms ~= 250.00*RT, ~109000.00UPS, TraCI: 0ms, vehicles TOT 731 ACT 109 BUF 0)Step #450.00 (1ms ~= 250.00*RT, ~114000.00UPS, TraCI: 0ms, vehicles TOT 777 ACT 114 BUF 0)Step #475.00 (1ms ~= 250.00*RT, ~114000.00UPS, TraCI: 0ms, vehicles TOT 829 ACT 114 BUF 0)Step #500.00 (1ms ~= 250.00*RT, ~124000.00UPS, TraCI: 0ms, vehicles TOT 874 ACT 124 BUF 0)Step #525.00 (1ms ~= 250.00*RT, ~123000.00UPS, TraCI: 0ms, vehicles TOT 920 ACT 123 BUF 0)Step #550.00 (0ms ?*RT. ?UPS, TraCI: 1ms, vehicles TOT 987 ACT 131 BUF 0)                 Step #575.00 (1ms ~= 250.00*RT, ~135000.00UPS, TraCI: 0ms, vehicles TOT 1046 ACT 135 BUF 0Step #600.00 (1ms ~= 250.00*RT, ~125000.00UPS, TraCI: 0ms, vehicles TOT 1098 ACT 125 BUF 0Step #625.00 (1ms ~= 250.00*RT, ~134000.00UPS, TraCI: 0ms, vehicles TOT 1146 ACT 134 BUF 0Step #650.00 (1ms ~= 250.00*RT, ~127000.00UPS, TraCI: 0ms, vehicles TOT 1199 ACT 127 BUF 0Step #675.00 (1ms ~= 250.00*RT, ~133000.00UPS, TraCI: 0ms, vehicles TOT 1253 ACT 133 BUF 0Step #700.00 (3ms ~= 83.33*RT, ~43000.00UPS, TraCI: 1ms, vehicles TOT 1301 ACT 129 BUF 0) Step #725.00 (2ms ~= 125.00*RT, ~60500.00UPS, TraCI: 0ms, vehicles TOT 1345 ACT 121 BUF 0)Step #750.00 (1ms ~= 250.00*RT, ~105000.00UPS, TraCI: 1ms, vehicles TOT 1396 ACT 105 BUF 0Step #775.00 (1ms ~= 250.00*RT, ~109000.00UPS, TraCI: 1ms, vehicles TOT 1443 ACT 109 BUF 0Step #800.00 (2ms ~= 125.00*RT, ~62000.00UPS, TraCI: 1ms, vehicles TOT 1490 ACT 124 BUF 0)Step #825.00 (2ms ~= 125.00*RT, ~66000.00UPS, TraCI: 0ms, vehicles TOT 1541 ACT 132 BUF 0)Step #850.00 (2ms ~= 125.00*RT, ~67000.00UPS, TraCI: 0ms, vehicles TOT 1590 ACT 134 BUF 0)Step #875.00 (1ms ~= 250.00*RT, ~123000.00UPS, TraCI: 1ms, vehicles TOT 1630 ACT 123 BUF 0Step #900.00 (1ms ~= 250.00*RT, ~118000.00UPS, TraCI: 0ms, vehicles TOT 1675 ACT 118 BUF 0Step #925.00 (1ms ~= 250.00*RT, ~113000.00UPS, TraCI: 0ms, vehicles TOT 1716 ACT 113 BUF 0Step #950.00 (2ms ~= 125.00*RT, ~61500.00UPS, TraCI: 0ms, vehicles TOT 1775 ACT 123 BUF 0)Step #975.00 (2ms ~= 125.00*RT, ~61500.00UPS, TraCI: 0ms, vehicles TOT 1817 ACT 123 BUF 0)Step #1000.00 (1ms ~= 250.00*RT, ~113000.00UPS, TraCI: 1ms, vehicles TOT 1855 ACT 113 BUF Step #1025.00 (1ms ~= 250.00*RT, ~114000.00UPS, TraCI: 1ms, vehicles TOT 1890 ACT 114 BUF Step #1050.00 (2ms ~= 125.00*RT, ~59500.00UPS, TraCI: 0ms, vehicles TOT 1939 ACT 119 BUF 0Step #1075.00 (2ms ~= 125.00*RT, ~58000.00UPS, TraCI: 0ms, vehicles TOT 1979 ACT 116 BUF 0Step #1100.00 (1ms ~= 250.00*RT, ~113000.00UPS, TraCI: 0ms, vehicles TOT 2019 ACT 113 BUF SC:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=1.20717e-36): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=4.06118e-42): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=4.0679e-18): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=4.40895e-19): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=7.68371e-18): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=6.86324e-18): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=5.67953e-18): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=3.78211e-18): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=3.54652e-18): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=3.42151e-18): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=5.51778e-18): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=1.24123e-18): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=1.20877e-18): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=6.54062e-20): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=1.82744e-19): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=4.88893e-19): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=7.79664e-19): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=2.64441e-19): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=5.68042e-39): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=3.8599e-42): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=3.18554e-37): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=1.87574e-36): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=2.17768e-42): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=2.77971e-43): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=2.60464e-39): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=6.33405e-45): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=7.22807e-18): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=4.47463e-18): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=5.05574e-19): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=3.34491e-18): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=6.86253e-18): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=2.89949e-18): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=4.00889e-18): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=1.60076e-19): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=4.79706e-20): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=1.54556e-38): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=4.73549e-45): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=2.63822e-19): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=6.33298e-18): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=3.18932e-18): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=6.32098e-45): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=3.68562e-43): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=7.77477e-47): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=1.2439e-37): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=2.44249e-46): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=1.25127e-38): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=7.65425e-105): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=1.87382e-39): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=1.9141e-39): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=3.42993e-19): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=4.76893e-19): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=2.02015e-38): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=5.07876e-19): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=2.21894e-40): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=1.97281e-18): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=7.97748e-44): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=6.1693e-43): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=7.00089e-37): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=4.3757e-46): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=7.00078e-37): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=5.03687e-18): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=1.15308e-17): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=3.9988e-18): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=9.9829e-18): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=1.07307e-17): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=1.01797e-17): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=1.51328e-17): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=9.81259e-18): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=1.30657e-18): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=1.50968e-17): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=3.11868e-18): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=2.53503e-18): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=9.1137e-18): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=1.09842e-17): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=8.64105e-18): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=1.10989e-17): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=2.94738e-19): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=9.31197e-36): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=6.69802e-38): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=4.18647e-47): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=1.93155e-19): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=1.17675e-39): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=2.74182e-38): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=3.17889e-40): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=1.73829e-17): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=1.46349e-17): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=2.11939e-18): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=2.1387e-18): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=6.33103e-19): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=3.75297e-40): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=7.30869e-38): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=9.39577e-43): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+tep #1125.00 (2ms ~= 125.00*RT, ~56000.00UPS, TraCI: 0ms, vehicles TOT 2062 ACT 112 BUF 0Step #1150.00 (1ms ~= 250.00*RT, ~112000.00UPS, TraCI: 1ms, vehicles TOT 2106 ACT 112 BUF Step #1175.00 (1ms ~= 250.00*RT, ~113000.00UPS, TraCI: 1ms, vehicles TOT 2148 ACT 113 BUF Step #1200.00 (1ms ~= 250.00*RT, ~101000.00UPS, TraCI: 0ms, vehicles TOT 2189 ACT 101 BUF Step #1225.00 (2ms ~= 125.00*RT, ~53500.00UPS, TraCI: 1ms, vehicles TOT 2237 ACT 107 BUF 0Step #1250.00 (2ms ~= 125.00*RT, ~53500.00UPS, TraCI: 0ms, vehicles TOT 2288 ACT 107 BUF 0Step #1275.00 (2ms ~= 125.00*RT, ~59000.00UPS, TraCI: 0ms, vehicles TOT 2339 ACT 118 BUF 0Step #1300.00 (2ms ~= 125.00*RT, ~57000.00UPS, TraCI: 0ms, vehicles TOT 2388 ACT 114 BUF 0Step #1325.00 (1ms ~= 250.00*RT, ~98000.00UPS, TraCI: 0ms, vehicles TOT 2419 ACT 98 BUF 0)Step #1350.00 (1ms ~= 250.00*RT, ~103000.00UPS, TraCI: 0ms, vehicles TOT 2467 ACT 103 BUF Step #1375.00 (1ms ~= 250.00*RT, ~105000.00UPS, TraCI: 0ms, vehicles TOT 2523 ACT 105 BUF Step #1400.00 (1ms ~= 250.00*RT, ~105000.00UPS, TraCI: 0ms, vehicles TOT 2559 ACT 105 BUF Step #1425.00 (0ms ?*RT. ?UPS, TraCI: 0ms, vehicles TOT 2603 ACT 93 BUF 0)                Step #1450.00 (1ms ~= 250.00*RT, ~93000.00UPS, TraCI: 0ms, vehicles TOT 2637 ACT 93 BUF 0)Step #1475.00 (0ms ?*RT. ?UPS, TraCI: 1ms, vehicles TOT 2687 ACT 104 BUF 0)               Step #1500.00 (1ms ~= 250.00*RT, ~99000.00UPS, TraCI: 0ms, vehicles TOT 2732 ACT 99 BUF 0)Step #1525.00 (1ms ~= 250.00*RT, ~103000.00UPS, TraCI: 0ms, vehicles TOT 2777 ACT 103 BUF Step #1550.00 (1ms ~= 250.00*RT, ~106000.00UPS, TraCI: 0ms, vehicles TOT 2837 ACT 106 BUF Step #1575.00 (0ms ?*RT. ?UPS, TraCI: 1ms, vehicles TOT 2887 ACT 108 BUF 0)               Step #1600.00 (1ms ~= 250.00*RT, ~103000.00UPS, TraCI: 1ms, vehicles TOT 2934 ACT 103 BUF Step #1625.00 (1ms ~= 250.00*RT, ~91000.00UPS, TraCI: 0ms, vehicles TOT 2977 ACT 91 BUF 0)Step #1650.00 (1ms ~= 250.00*RT, ~99000.00UPS, TraCI: 0ms, vehicles TOT 3023 ACT 99 BUF 0)Step #1675.00 (1ms ~= 250.00*RT, ~103000.00UPS, TraCI: 0ms, vehicles TOT 3085 ACT 103 BUF Step #1700.00 (1ms ~= 250.00*RT, ~100000.00UPS, TraCI: 0ms, vehicles TOT 3125 ACT 100 BUF Step #1725.00 (1ms ~= 250.00*RT, ~107000.00UPS, TraCI: 0ms, vehicles TOT 3175 ACT 107 BUF Step #1750.00 (0ms ?*RT. ?UPS, TraCI: 0ms, vehicles TOT 3220 ACT 113 BUF 0)               Step #1775.00 (1ms ~= 250.00*RT, ~104000.00UPS, TraCI: 0ms, vehicles TOT 3272 ACT 104 BUF Step #1800.00 (1ms ~= 250.00*RT, ~85000.00UPS, TraCI: 0ms, vehicles TOT 3320 ACT 85 BUF 0)Step #1825.00 (1ms ~= 250.00*RT, ~88000.00UPS, TraCI: 0ms, vehicles TOT 3373 ACT 88 BUF 0)Step #1850.00 (0ms ?*RT. ?UPS, TraCI: 0ms, vehicles TOT 3413 ACT 85 BUF 0)                Step #1875.00 (1ms ~= 250.00*RT, ~85000.00UPS, TraCI: 0ms, vehicles TOT 3451 ACT 85 BUF 0)Step #1900.00 (1ms ~= 250.00*RT, ~92000.00UPS, TraCI: 0ms, vehicles TOT 3505 ACT 92 BUF 0)Step #1925.00 (1ms ~= 250.00*RT, ~99000.00UPS, TraCI: 0ms, vehicles TOT 3546 ACT 99 BUF 0)Step #1950.00 (0ms ?*RT. ?UPS, TraCI: 1ms, vehicles TOT 3595 ACT 101 BUF 0)               Step #1975.00 (1ms ~= 250.00*RT, ~86000.00UPS, TraCI: 0ms, vehicles TOT 3640 ACT 86 BUF 0)Step #2000.00 (0ms ?*RT. ?UPS, TraCI: 0ms, vehicles TOT 3681 ACT 92 BUF 0)                Step #2025.00 (0ms ?*RT. ?UPS, TraCI: 0ms, vehicles TOT 3725 ACT 90 BUF 0)                Step #2050.00 (1ms ~= 250.00*RT, ~95000.00UPS, TraCI: 0ms, vehicles TOT 3786 ACT 95 BUF 0)Step #2075.00 (0ms ?*RT. ?UPS, TraCI: 1ms, vehicles TOT 3835 ACT 92 BUF 0)                Step #2100.00 (0ms ?*RT. ?UPS, TraCI: 1ms, vehicles TOT 3881 ACT 86 BUF 0)                Step #2125.00 (1ms ~= 250.00*RT, ~86000.00UPS, TraCI: 0ms, vehicles TOT 3931 ACT 86 BUF 0)Step #2150.00 (1ms ~= 250.00*RT, ~93000.00UPS, TraCI: 0ms, vehicles TOT 3980 ACT 93 BUF 0)Step #2175.00 (1ms ~= 250.00*RT, ~94000.00UPS, TraCI: 0ms, vehicles TOT 4030 ACT 94 BUF 0)Step #2200.00 (1ms ~= 250.00*RT, ~89000.00UPS, TraCI: 0ms, vehicles TOT 4069 ACT 89 BUF 0)Step #2225.00 (0ms ?*RT. ?UPS, TraCI: 1ms, vehicles TOT 4110 ACT 78 BUF 0)                StC:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=1.36558e-17): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=3.02242e-40): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=1.5763e-39): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=6.18414e-38): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=2.41086e-38): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=1.29132e-17): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=9.65222e-18): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=9.23188e-18): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=9.96498e-18): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=9.36161e-18): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=1.11705e-17): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=8.66481e-18): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=9.77645e-18): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=2.41129e-20): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=2.38022e-19): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=3.39424e-18): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=1.24406e-17): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=1.45208e-17): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=1.63614e-17): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py:117: LinAlgWarning: Ill-conditioned matrix (rcond=1.01114e-17): result may not be accurate.
+  return sp.linalg.solve(M, r, sym_pos=sym_pos)
+ep #2250.00 (0ms ?*RT. ?UPS, TraCI: 1ms, vehicles TOT 4145 ACT 82 BUF 0)                Step #2275.00 (0ms ?*RT. ?UPS, TraCI: 1ms, vehicles TOT 4183 ACT 80 BUF 0)                Step #2300.00 (1ms ~= 250.00*RT, ~76000.00UPS, TraCI: 0ms, vehicles TOT 4221 ACT 76 BUF 0)Step #2325.00 (0ms ?*RT. ?UPS, TraCI: 0ms, vehicles TOT 4258 ACT 73 BUF 0)                Step #2350.00 (1ms ~= 250.00*RT, ~71000.00UPS, TraCI: 0ms, vehicles TOT 4296 ACT 71 BUF 0)Step #2375.00 (1ms ~= 250.00*RT, ~80000.00UPS, TraCI: 0ms, vehicles TOT 4354 ACT 80 BUF 0)Step #2400.00 (0ms ?*RT. ?UPS, TraCI: 1ms, vehicles TOT 4400 ACT 72 BUF 0)                Step #2425.00 (0ms ?*RT. ?UPS, TraCI: 0ms, vehicles TOT 4435 ACT 70 BUF 0)                Step #2450.00 (0ms ?*RT. ?UPS, TraCI: 0ms, vehicles TOT 4478 ACT 66 BUF 0)                Interrupt signal received, trying to exit gracefully.
+DEBUG after imports: dict_keys([])
+Starting fresh DQN training
+DQN model loaded: dqn_vsl_training_seed42_model.pth
+DQN EVALUATION MODE
+Evaluation model: dqn_vsl_training_seed42_model.pth
+Evaluation epsilon: 0.0
+DEBUG after agent creation: dict_keys([])
+DQN VSL Agent initialized
+Control edge: N_ES149
+Available VSL actions: [60, 80, 100, 120]
+DEBUG before Excel loading: dict_keys([])
+DEBUG after Excel loading: dict_keys([])
+DEBUG before traci.start: False dict_keys([])
+TIME CHECK | step: 0 | step_time: 0.0 | SUMO time: 0.25
+DQN STATE | Time: 60 | Edge: N_ES149 | Avg Vehicles: 0.61 | Avg Speed: 122.92 km/h
+DQN EVAL - Reward: 0.969 VSL: 120 Epsilon: 0.0
+DQN DECISION | Action: 3 | Selected VSL: 120 km/h
+VSL APPLIED | Edge: N_ES149 | Speed limit: 120 km/h
+TIME CHECK | step: 240 | step_time: 60.0 | SUMO time: 60.25
+DQN STATE | Time: 120 | Edge: N_ES149 | Avg Vehicles: 2.47 | Avg Speed: 116.95 km/h
+DQN EVAL - Reward: 0.851 VSL: 120 Epsilon: 0.0
+DQN DECISION | Action: 3 | Selected VSL: 120 km/h
+VSL APPLIED | Edge: N_ES149 | Speed limit: 120 km/h
+TIME CHECK | step: 480 | step_time: 120.0 | SUMO time: 120.25
+DQN STATE | Time: 180 | Edge: N_ES149 | Avg Vehicles: 2.32 | Avg Speed: 119.49 km/h
+DQN EVAL - Reward: 0.88 VSL: 120 Epsilon: 0.0
+DQN DECISION | Action: 3 | Selected VSL: 120 km/h
+VSL APPLIED | Edge: N_ES149 | Speed limit: 120 km/h
+TIME CHECK | step: 720 | step_time: 180.0 | SUMO time: 180.25
+DQN STATE | Time: 240 | Edge: N_ES149 | Avg Vehicles: 2.93 | Avg Speed: 111.46 km/h
+DQN EVAL - Reward: 0.782 VSL: 120 Epsilon: 0.0
+DQN DECISION | Action: 3 | Selected VSL: 120 km/h
+VSL APPLIED | Edge: N_ES149 | Speed limit: 120 km/h
+TIME CHECK | step: 960 | step_time: 240.0 | SUMO time: 240.25
+DQN STATE | Time: 300 | Edge: N_ES149 | Avg Vehicles: 2.1 | Avg Speed: 119.34 km/h
+DQN EVAL - Reward: 0.89 VSL: 120 Epsilon: 0.0
+DQN DECISION | Action: 3 | Selected VSL: 120 km/h
+VSL APPLIED | Edge: N_ES149 | Speed limit: 120 km/h
+TIME CHECK | step: 1200 | step_time: 300.0 | SUMO time: 300.25
+DQN STATE | Time: 360 | Edge: N_ES149 | Avg Vehicles: 3.03 | Avg Speed: 112.64 km/h
+DQN EVAL - Reward: 0.787 VSL: 120 Epsilon: 0.0
+DQN DECISION | Action: 3 | Selected VSL: 120 km/h
+VSL APPLIED | Edge: N_ES149 | Speed limit: 120 km/h
+TIME CHECK | step: 1440 | step_time: 360.0 | SUMO time: 360.25
+DQN STATE | Time: 420 | Edge: N_ES149 | Avg Vehicles: 2.68 | Avg Speed: 113.35 km/h
+DQN EVAL - Reward: 0.811 VSL: 120 Epsilon: 0.0
+DQN DECISION | Action: 3 | Selected VSL: 120 km/h
+VSL APPLIED | Edge: N_ES149 | Speed limit: 120 km/h
+TIME CHECK | step: 1680 | step_time: 420.0 | SUMO time: 420.25
+DQN STATE | Time: 480 | Edge: N_ES149 | Avg Vehicles: 3.64 | Avg Speed: 116.58 km/h
+DQN EVAL - Reward: 0.789 VSL: 120 Epsilon: 0.0
+DQN DECISION | Action: 3 | Selected VSL: 120 km/h
+VSL APPLIED | Edge: N_ES149 | Speed limit: 120 km/h
+TIME CHECK | step: 1920 | step_time: 480.0 | SUMO time: 480.25
+DQN STATE | Time: 540 | Edge: N_ES149 | Avg Vehicles: 3.38 | Avg Speed: 116.57 km/h
+DQN EVAL - Reward: 0.802 VSL: 120 Epsilon: 0.0
+DQN DECISION | Action: 3 | Selected VSL: 120 km/h
+VSL APPLIED | Edge: N_ES149 | Speed limit: 120 km/h
+TIME CHECK | step: 2160 | step_time: 540.0 | SUMO time: 540.25
+DQN STATE | Time: 600 | Edge: N_ES149 | Avg Vehicles: 2.87 | Avg Speed: 119.93 km/h
+DQN EVAL - Reward: 0.856 VSL: 120 Epsilon: 0.0
+DQN DECISION | Action: 3 | Selected VSL: 120 km/h
+VSL APPLIED | Edge: N_ES149 | Speed limit: 120 km/h
+TIME CHECK | step: 2400 | step_time: 600.0 | SUMO time: 600.25
+DQN STATE | Time: 660 | Edge: N_ES149 | Avg Vehicles: 3.67 | Avg Speed: 114.58 km/h
+DQN EVAL - Reward: 0.771 VSL: 120 Epsilon: 0.0
+DQN DECISION | Action: 3 | Selected VSL: 120 km/h
+VSL APPLIED | Edge: N_ES149 | Speed limit: 120 km/h
+TIME CHECK | step: 2640 | step_time: 660.0 | SUMO time: 660.25
+DQN STATE | Time: 720 | Edge: N_ES149 | Avg Vehicles: 3.17 | Avg Speed: 112.75 km/h
+DQN EVAL - Reward: 0.781 VSL: 120 Epsilon: 0.0
+DQN DECISION | Action: 3 | Selected VSL: 120 km/h
+VSL APPLIED | Edge: N_ES149 | Speed limit: 120 km/h
+TIME CHECK | step: 2880 | step_time: 720.0 | SUMO time: 720.25
+DQN STATE | Time: 780 | Edge: N_ES149 | Avg Vehicles: 3.45 | Avg Speed: 121.45 km/h
+DQN EVAL - Reward: 0.827 VSL: 120 Epsilon: 0.0
+DQN DECISION | Action: 3 | Selected VSL: 120 km/h
+VSL APPLIED | Edge: N_ES149 | Speed limit: 120 km/h
+TIME CHECK | step: 3120 | step_time: 780.0 | SUMO time: 780.25
+DQN STATE | Time: 840 | Edge: N_ES149 | Avg Vehicles: 4.94 | Avg Speed: 115.69 km/h
+DQN EVAL - Reward: 0.717 VSL: 120 Epsilon: 0.0
+DQN DECISION | Action: 3 | Selected VSL: 120 km/h
+VSL APPLIED | Edge: N_ES149 | Speed limit: 120 km/h
+TIME CHECK | step: 3360 | step_time: 840.0 | SUMO time: 840.25
+DQN STATE | Time: 900 | Edge: N_ES149 | Avg Vehicles: 3.15 | Avg Speed: 117.32 km/h
+DQN EVAL - Reward: 0.82 VSL: 120 Epsilon: 0.0
+DQN DECISION | Action: 3 | Selected VSL: 120 km/h
+VSL APPLIED | Edge: N_ES149 | Speed limit: 120 km/h
+TIME CHECK | step: 3600 | step_time: 900.0 | SUMO time: 900.25
+DQN STATE | Time: 960 | Edge: N_ES149 | Avg Vehicles: 2.77 | Avg Speed: 116.29 km/h
+DQN EVAL - Reward: 0.831 VSL: 120 Epsilon: 0.0
+DQN DECISION | Action: 3 | Selected VSL: 120 km/h
+VSL APPLIED | Edge: N_ES149 | Speed limit: 120 km/h
+TIME CHECK | step: 3840 | step_time: 960.0 | SUMO time: 960.25
+DQN STATE | Time: 1020 | Edge: N_ES149 | Avg Vehicles: 2.32 | Avg Speed: 118.9 km/h
+DQN EVAL - Reward: 0.875 VSL: 120 Epsilon: 0.0
+DQN DECISION | Action: 3 | Selected VSL: 120 km/h
+VSL APPLIED | Edge: N_ES149 | Speed limit: 120 km/h
+TIME CHECK | step: 4080 | step_time: 1020.0 | SUMO time: 1020.25
+DQN STATE | Time: 1080 | Edge: N_ES149 | Avg Vehicles: 2.7 | Avg Speed: 113.99 km/h
+DQN EVAL - Reward: 0.815 VSL: 120 Epsilon: 0.0
+DQN DECISION | Action: 3 | Selected VSL: 120 km/h
+VSL APPLIED | Edge: N_ES149 | Speed limit: 120 km/h
+TIME CHECK | step: 4320 | step_time: 1080.0 | SUMO time: 1080.25
+DQN STATE | Time: 1140 | Edge: N_ES149 | Avg Vehicles: 1.85 | Avg Speed: 120.34 km/h
+DQN EVAL - Reward: 0.908 VSL: 120 Epsilon: 0.0
+DQN DECISION | Action: 3 | Selected VSL: 120 km/h
+VSL APPLIED | Edge: N_ES149 | Speed limit: 120 km/h
+TIME CHECK | step: 4560 | step_time: 1140.0 | SUMO time: 1140.25
+DQN STATE | Time: 1200 | Edge: N_ES149 | Avg Vehicles: 2.75 | Avg Speed: 121.74 km/h
+DQN EVAL - Reward: 0.863 VSL: 120 Epsilon: 0.0
+DQN DECISION | Action: 3 | Selected VSL: 120 km/h
+VSL APPLIED | Edge: N_ES149 | Speed limit: 120 km/h
+TIME CHECK | step: 4800 | step_time: 1200.0 | SUMO time: 1200.25
+DQN STATE | Time: 1260 | Edge: N_ES149 | Avg Vehicles: 2.1 | Avg Speed: 121.45 km/h
+DQN EVAL - Reward: 0.895 VSL: 120 Epsilon: 0.0
+DQN DECISION | Action: 3 | Selected VSL: 120 km/h
+VSL APPLIED | Edge: N_ES149 | Speed limit: 120 km/h
+TIME CHECK | step: 5040 | step_time: 1260.0 | SUMO time: 1260.25
+DQN STATE | Time: 1320 | Edge: N_ES149 | Avg Vehicles: 2.15 | Avg Speed: 121.72 km/h
+DQN EVAL - Reward: 0.892 VSL: 120 Epsilon: 0.0
+DQN DECISION | Action: 3 | Selected VSL: 120 km/h
+VSL APPLIED | Edge: N_ES149 | Speed limit: 120 km/h
+TIME CHECK | step: 5280 | step_time: 1320.0 | SUMO time: 1320.25
+DQN STATE | Time: 1380 | Edge: N_ES149 | Avg Vehicles: 1.79 | Avg Speed: 121.3 km/h
+DQN EVAL - Reward: 0.911 VSL: 120 Epsilon: 0.0
+DQN DECISION | Action: 3 | Selected VSL: 120 km/h
+VSL APPLIED | Edge: N_ES149 | Speed limit: 120 km/h
+TIME CHECK | step: 5520 | step_time: 1380.0 | SUMO time: 1380.25
+DQN STATE | Time: 1440 | Edge: N_ES149 | Avg Vehicles: 2.05 | Avg Speed: 112.99 km/h
+DQN EVAL - Reward: 0.839 VSL: 120 Epsilon: 0.0
+DQN DECISION | Action: 3 | Selected VSL: 120 km/h
+VSL APPLIED | Edge: N_ES149 | Speed limit: 120 km/h
+TIME CHECK | step: 5760 | step_time: 1440.0 | SUMO time: 1440.25
+DQN STATE | Time: 1500 | Edge: N_ES149 | Avg Vehicles: 1.1 | Avg Speed: 116.9 km/h
+DQN EVAL - Reward: 0.919 VSL: 120 Epsilon: 0.0
+DQN DECISION | Action: 3 | Selected VSL: 120 km/h
+VSL APPLIED | Edge: N_ES149 | Speed limit: 120 km/h
+TIME CHECK | step: 6000 | step_time: 1500.0 | SUMO time: 1500.25
+DQN STATE | Time: 1560 | Edge: N_ES149 | Avg Vehicles: 3.12 | Avg Speed: 114.89 km/h
+DQN EVAL - Reward: 0.802 VSL: 120 Epsilon: 0.0
+DQN DECISION | Action: 3 | Selected VSL: 120 km/h
+VSL APPLIED | Edge: N_ES149 | Speed limit: 120 km/h
+TIME CHECK | step: 6240 | step_time: 1560.0 | SUMO time: 1560.25
+DQN STATE | Time: 1620 | Edge: N_ES149 | Avg Vehicles: 3.08 | Avg Speed: 117.58 km/h
+DQN EVAL - Reward: 0.826 VSL: 120 Epsilon: 0.0
+DQN DECISION | Action: 3 | Selected VSL: 120 km/h
+VSL APPLIED | Edge: N_ES149 | Speed limit: 120 km/h
+TIME CHECK | step: 6480 | step_time: 1620.0 | SUMO time: 1620.25
+DQN STATE | Time: 1680 | Edge: N_ES149 | Avg Vehicles: 1.43 | Avg Speed: 119.35 km/h
+DQN EVAL - Reward: 0.923 VSL: 120 Epsilon: 0.0
+DQN DECISION | Action: 3 | Selected VSL: 120 km/h
+VSL APPLIED | Edge: N_ES149 | Speed limit: 120 km/h
+TIME CHECK | step: 6720 | step_time: 1680.0 | SUMO time: 1680.25
+DQN STATE | Time: 1740 | Edge: N_ES149 | Avg Vehicles: 0.47 | Avg Speed: 114.24 km/h
+DQN EVAL - Reward: 0.929 VSL: 120 Epsilon: 0.0
+DQN DECISION | Action: 3 | Selected VSL: 120 km/h
+VSL APPLIED | Edge: N_ES149 | Speed limit: 120 km/h
+TIME CHECK | step: 6960 | step_time: 1740.0 | SUMO time: 1740.25
+DQN STATE | Time: 1800 | Edge: N_ES149 | Avg Vehicles: 1.49 | Avg Speed: 115.82 km/h
+DQN EVAL - Reward: 0.891 VSL: 120 Epsilon: 0.0
+DQN DECISION | Action: 3 | Selected VSL: 120 km/h
+VSL APPLIED | Edge: N_ES149 | Speed limit: 120 km/h
+TIME CHECK | step: 7200 | step_time: 1800.0 | SUMO time: 1800.25
+DQN STATE | Time: 1860 | Edge: N_ES149 | Avg Vehicles: 1.41 | Avg Speed: 114.21 km/h
+DQN EVAL - Reward: 0.881 VSL: 120 Epsilon: 0.0
+DQN DECISION | Action: 3 | Selected VSL: 120 km/h
+VSL APPLIED | Edge: N_ES149 | Speed limit: 120 km/h
+TIME CHECK | step: 7440 | step_time: 1860.0 | SUMO time: 1860.25
+DQN STATE | Time: 1920 | Edge: N_ES149 | Avg Vehicles: 2.09 | Avg Speed: 125.4 km/h
+DQN EVAL - Reward: 0.896 VSL: 120 Epsilon: 0.0
+DQN DECISION | Action: 3 | Selected VSL: 120 km/h
+VSL APPLIED | Edge: N_ES149 | Speed limit: 120 km/h
+TIME CHECK | step: 7680 | step_time: 1920.0 | SUMO time: 1920.25
+DQN STATE | Time: 1980 | Edge: N_ES149 | Avg Vehicles: 2.32 | Avg Speed: 115.96 km/h
+DQN EVAL - Reward: 0.85 VSL: 120 Epsilon: 0.0
+DQN DECISION | Action: 3 | Selected VSL: 120 km/h
+VSL APPLIED | Edge: N_ES149 | Speed limit: 120 km/h
+TIME CHECK | step: 7920 | step_time: 1980.0 | SUMO time: 1980.25
+DQN STATE | Time: 2040 | Edge: N_ES149 | Avg Vehicles: 1.2 | Avg Speed: 112.64 km/h
+DQN EVAL - Reward: 0.878 VSL: 120 Epsilon: 0.0
+DQN DECISION | Action: 3 | Selected VSL: 120 km/h
+VSL APPLIED | Edge: N_ES149 | Speed limit: 120 km/h
+TIME CHECK | step: 8160 | step_time: 2040.0 | SUMO time: 2040.25
+DQN STATE | Time: 2100 | Edge: N_ES149 | Avg Vehicles: 1.45 | Avg Speed: 118.3 km/h
+DQN EVAL - Reward: 0.913 VSL: 120 Epsilon: 0.0
+DQN DECISION | Action: 3 | Selected VSL: 120 km/h
+VSL APPLIED | Edge: N_ES149 | Speed limit: 120 km/h
+TIME CHECK | step: 8400 | step_time: 2100.0 | SUMO time: 2100.25
+DQN STATE | Time: 2160 | Edge: N_ES149 | Avg Vehicles: 0.78 | Avg Speed: 124.12 km/h
+DQN EVAL - Reward: 0.961 VSL: 120 Epsilon: 0.0
+DQN DECISION | Action: 3 | Selected VSL: 120 km/h
+VSL APPLIED | Edge: N_ES149 | Speed limit: 120 km/h
+TIME CHECK | step: 8640 | step_time: 2160.0 | SUMO time: 2160.25
+DQN STATE | Time: 2220 | Edge: N_ES149 | Avg Vehicles: 1.92 | Avg Speed: 119.47 km/h
+DQN EVAL - Reward: 0.9 VSL: 120 Epsilon: 0.0
+DQN DECISION | Action: 3 | Selected VSL: 120 km/h
+VSL APPLIED | Edge: N_ES149 | Speed limit: 120 km/h
+TIME CHECK | step: 8880 | step_time: 2220.0 | SUMO time: 2220.25
+DQN STATE | Time: 2280 | Edge: N_ES149 | Avg Vehicles: 1.9 | Avg Speed: 120.89 km/h
+DQN EVAL - Reward: 0.905 VSL: 120 Epsilon: 0.0
+DQN DECISION | Action: 3 | Selected VSL: 120 km/h
+VSL APPLIED | Edge: N_ES149 | Speed limit: 120 km/h
+TIME CHECK | step: 9120 | step_time: 2280.0 | SUMO time: 2280.25
+DQN STATE | Time: 2340 | Edge: N_ES149 | Avg Vehicles: 1.03 | Avg Speed: 111.56 km/h
+DQN EVAL - Reward: 0.878 VSL: 120 Epsilon: 0.0
+DQN DECISION | Action: 3 | Selected VSL: 120 km/h
+VSL APPLIED | Edge: N_ES149 | Speed limit: 120 km/h
+TIME CHECK | step: 9360 | step_time: 2340.0 | SUMO time: 2340.25
+DQN STATE | Time: 2400 | Edge: N_ES149 | Avg Vehicles: 2.83 | Avg Speed: 112.12 km/h
+DQN EVAL - Reward: 0.793 VSL: 120 Epsilon: 0.0
+DQN DECISION | Action: 3 | Selected VSL: 120 km/h
+VSL APPLIED | Edge: N_ES149 | Speed limit: 120 km/h
+TIME CHECK | step: 9600 | step_time: 2400.0 | SUMO time: 2400.25
+DQN STATE | Time: 2460 | Edge: N_ES149 | Avg Vehicles: 0.66 | Avg Speed: 121.1 km/h
+DQN EVAL - Reward: 0.967 VSL: 120 Epsilon: 0.0
+DQN DECISION | Action: 3 | Selected VSL: 120 km/h
+VSL APPLIED | Edge: N_ES149 | Speed limit: 120 km/h
+Traceback (most recent call last):
+  File "C:\Users\bhara\DTGM_Project\DTGM_Agent\SCENARIO-II\DT_GM_DQN_visualization.py", line 753, in <module>
+    fn.restrictedfreeVarRange(q1,q2,q3,q4,q5,q6, num_simplex_runs, target_idx_x6, target_idx_x11,\
+  File "C:\Users\bhara\DTGM_Project\DTGM_Agent\SCENARIO-II\functions_DT_GE_live24h.py", line 184, in restrictedfreeVarRange
+    results = freeVarRange(q1,q2,q3,q4,q5,q6,num_simplex_runs)
+  File "C:\Users\bhara\DTGM_Project\DTGM_Agent\SCENARIO-II\functions_DT_GE_live24h.py", line 131, in freeVarRange
+    res = linprog(c, A_ub=A_con, b_ub=b_con)
+  File "C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog.py", line 657, in linprog
+    x, status, message, iteration = _linprog_ip(
+  File "C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py", line 1119, in _linprog_ip
+    x, status, message, iteration = _ip_hsd(A, b, c, c0, alpha0, beta,
+  File "C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py", line 705, in _ip_hsd
+    rho_p, rho_d, rho_A, rho_g, rho_mu, obj = _indicators(
+  File "C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py", line 498, in _indicators
+    rho_g = norm(r_g(x, y, kappa)) / max(1, norm(r_g0))
+  File "C:\Users\bhara\DTGM_Project\DigitalTwin_GenevaMotorway\venvDTGM\lib\site-packages\scipy\optimize\_linprog_ip.py", line 479, in r_g
+    return kappa + c.dot(x) - b.dot(y)
+KeyboardInterrupt
+Error: tcpip::Socket::recvAndCheck @ recv: peer shutdown
+Quitting (on error).
+DijkstraRouter answered 6116 queries and explored 7.30 edges on average.
+DijkstraRouter spent 0.02s answering queries (0.00ms on average).
+^C

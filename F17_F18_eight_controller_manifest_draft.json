@@ -1,0 +1,652 @@
+{
+    "draft_only":  true,
+    "operational_manifest":  false,
+    "draft_notice":  "Do not pass this file to suite execution. Null demand, checkpoint selections, and solver seed deliberately block preparation.",
+    "schema_version":  1,
+    "suite_id":  "f17f18_suite_draft_96b969679ec748a7bd6ed559417f7b25",
+    "created_at_utc":  "2026-11-23",
+    "suite_status":  "blocked",
+    "suite_complete":  false,
+    "policy_verification_status":  "not_started",
+    "policy_verification_error":  null,
+    "preparation_error":  null,
+    "suite_root":  "C:\\Users\\bhara\\AppData\\Local\\Temp\\f17f18_suite_draft_96b969679ec748a7bd6ed559417f7b25",
+    "project_root":  "C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II",
+    "payload":  {
+                    "path":  "C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II\\prepared_dataset_runs\\600499955f7e6f892f3d47d8665c783ff14a79bab3af274645ff3e9a61536b93_e82883acd4c24a0191d233241311e0f0\\prepared_dataset_1120f6ba765b4279b8eb4d264c1fa82d.json",
+                    "sha256":  "cef15daa6f3dc09ceae3b5946eff33c0a84634078d9edfd8d92ee658f8caae7a",
+                    "dataset_id":  "600499955f7e6f892f3d47d8665c783ff14a79bab3af274645ff3e9a61536b93",
+                    "dataset_config_sha256":  "55e6b3c305675387e6d558b0d91f0fb9e3628a959b58d600e39a3d2a70723a05",
+                    "simulation_config_sha256":  "77242c1c1df395c2216a89b1a6b366a6732c27e4cfcece1583d1c360da169135",
+                    "reporting_labels_path":  null
+                },
+    "dataset_config":  {
+                           "file_path":  "workday_traffic.xlsx",
+                           "flow_unit":  "vehicles/hour",
+                           "speed_unit":  "km/h",
+                           "timestamp_column":  "timestamp",
+                           "detector_id_column":  "detector_id",
+                           "reporting_labels_file_path":  null,
+                           "reporting_label_column":  "reporting_label",
+                           "column_mapping":  {
+                                                  "carFlows":  "carFlows",
+                                                  "carSpeeds":  "carSpeeds",
+                                                  "truckFlows":  "truckFlows",
+                                                  "truckSpeeds":  "truckSpeeds"
+                                              },
+                           "detector_mapping":  {
+
+                                                },
+                           "sumo_mapping":  {
+
+                                            }
+                       },
+    "network_config":  {
+                           "network_name":  "Geneva Motorway Scenario-II",
+                           "sumocfg":  "DT_GM_workday_dynamic_flow.sumocfg",
+                           "network_file":  "in/motorway_GE_edges_300m_x16.net.xml",
+                           "step_length":  0.25,
+                           "vehicle_types":  [
+                                                 "vtype_car1",
+                                                 "vtype_truck1"
+                                             ],
+                           "routing_start_ids":  {
+                                                     "eastbound":  "E_NS",
+                                                     "southbound":  "ES_N_Router",
+                                                     "northbound":  "N_S_Router",
+                                                     "northbound_south_east":  "N_SE",
+                                                     "border":  "EN_S",
+                                                     "southbound_route":  "S_NE"
+                                                 },
+                           "routing_edges":  {
+                                                 "eastbound":  [
+                                                                   "E_NS5",
+                                                                   "E_NS6"
+                                                               ],
+                                                 "southbound":  [
+                                                                    "ES_N6",
+                                                                    "ES_N7"
+                                                                ],
+                                                 "northbound_ramp1":  [
+                                                                          "N_ES148",
+                                                                          "N_ES149"
+                                                                      ],
+                                                 "northbound_south_east":  [
+                                                                               "N_ES158",
+                                                                               "N_ES159"
+                                                                           ],
+                                                 "border":  [
+                                                                "EN_S1",
+                                                                "EN_S1.136"
+                                                            ],
+                                                 "southbound_route":  [
+                                                                          "S_NE12",
+                                                                          "S_NE13"
+                                                                      ]
+                                             },
+                           "traffic_measurement_edges":  {
+                                                             "northbound":  [
+                                                                                "N_ES148",
+                                                                                "N_ES149"
+                                                                            ],
+                                                             "eastbound":  [
+                                                                               "E_NS5",
+                                                                               "E_NS6"
+                                                                           ],
+                                                             "southbound":  [
+                                                                                "S_NE12",
+                                                                                "S_NE13"
+                                                                            ],
+                                                             "on_ramp_x12_N":  [
+                                                                                   "ES_N56_onramp1.90",
+                                                                                   "ES_N57_onramp1"
+                                                                               ],
+                                                             "on_ramp_x11_S":  [
+                                                                                   "N_ES152_onramp1.89",
+                                                                                   "N_ES152_onramp1.762"
+                                                                               ],
+                                                             "on_ramp_x15_E":  [
+                                                                                   "E11.196",
+                                                                                   "E7"
+                                                                               ],
+                                                             "on_ramp_x16_N":  [
+                                                                                   "E10.25",
+                                                                                   "E10.138"
+                                                                               ],
+                                                             "outgoing_east":  [
+                                                                                   "SN_E5",
+                                                                                   "SN_E6"
+                                                                               ],
+                                                             "outgoing_north":  [
+                                                                                    "ES_N17",
+                                                                                    "ES_N18"
+                                                                                ],
+                                                             "outgoing_south":  [
+                                                                                    "EN_S2",
+                                                                                    "EN_S3"
+                                                                                ],
+                                                             "off_ramp_x13_S":  [
+                                                                                    "N_ES151_offramp1",
+                                                                                    "N_ES151_offramp1.431"
+                                                                                ],
+                                                             "off_ramp_x9_N":  [
+                                                                                   "ES_N11_offramp1",
+                                                                                   "ES_N11_offramp1.206"
+                                                                               ]
+                                                         },
+                           "additional_files":  [
+                                                    "in/add/vtype/vtype_distribution.add.xml",
+                                                    "in/route/routesDistributions.rou.xml",
+                                                    "in/flow/flows.flows.xml",
+                                                    "in/add/detector/detectors.add.xml",
+                                                    "in/add/cali/cali_E_NS_edge.add.xml",
+                                                    "in/add/cali/cali_S_NE_edge.add.xml",
+                                                    "in/add/cali/cali_N_ES_edge.add.xml",
+                                                    "in/add/cali/cali_N_ES_onRamp1.add.xml",
+                                                    "in/add/cali/cali_ES_N_onRamp1.add.xml",
+                                                    "in/add/cali/cali_x15_E_onRamp.add.xml",
+                                                    "in/add/cali/cali_x16_N_onRamp.add.xml",
+                                                    "in/add/motorway_restrictions.add.xml"
+                                                ],
+                           "calibrator_groups":  [
+                                                     {
+                                                         "file":  "in/add/cali/cali_E_NS_edge.add.xml",
+                                                         "edge":  "E_NS4",
+                                                         "car_calibrator":  "caliCar1_E_NS5_0",
+                                                         "truck_calibrator":  "caliTruck1_E_NS5_0",
+                                                         "route_id":  "route_cali_E_NS5",
+                                                         "route_edges":  [
+                                                                             "E_NS4",
+                                                                             "E_NS5",
+                                                                             "E_NS6",
+                                                                             "E_NS7"
+                                                                         ]
+                                                     },
+                                                     {
+                                                         "file":  "in/add/cali/cali_S_NE_edge.add.xml",
+                                                         "edge":  "S_NE11",
+                                                         "car_calibrator":  "caliCar1_S_NE11_0",
+                                                         "truck_calibrator":  "caliTruck1_S_NE11_0",
+                                                         "route_id":  "route_cali_S_NE11",
+                                                         "route_edges":  [
+                                                                             "S_NE11",
+                                                                             "S_NE12",
+                                                                             "S_NE13"
+                                                                         ]
+                                                     },
+                                                     {
+                                                         "file":  "in/add/cali/cali_N_ES_edge.add.xml",
+                                                         "edge":  "N_ES147",
+                                                         "car_calibrator":  "caliCar1_N_ES147_0",
+                                                         "truck_calibrator":  "caliTruck1_N_ES147_0",
+                                                         "route_id":  "route_cali_N_ES147",
+                                                         "route_edges":  [
+                                                                             "N_ES147",
+                                                                             "N_ES148",
+                                                                             "N_ES149"
+                                                                         ]
+                                                     },
+                                                     {
+                                                         "file":  "in/add/cali/cali_N_ES_onRamp1.add.xml",
+                                                         "edge":  "N_ES152_onramp1",
+                                                         "car_calibrator":  "caliCar1_N_ES_onRamp1",
+                                                         "truck_calibrator":  "caliTruck1_N_ES_onRamp1",
+                                                         "route_id":  "route_cali_N_ES152_onRamp1",
+                                                         "route_edges":  [
+                                                                             "N_ES152_onramp1",
+                                                                             "N_ES152_onramp1.89",
+                                                                             "N_ES152_onramp1.762",
+                                                                             "N_ES152_onramp1.318",
+                                                                             "N_ES153",
+                                                                             "N_ES154",
+                                                                             "N_ES155",
+                                                                             "N_ES156",
+                                                                             "N_ES157",
+                                                                             "N_ES158",
+                                                                             "N_ES159"
+                                                                         ]
+                                                     },
+                                                     {
+                                                         "file":  "in/add/cali/cali_ES_N_onRamp1.add.xml",
+                                                         "edge":  "ES_N56_onramp1",
+                                                         "car_calibrator":  "caliCar1_ES_N_onRamp1",
+                                                         "truck_calibrator":  "caliTruck1_ES_N_onRamp1",
+                                                         "route_id":  "route_cali_ES_N56_onRamp1",
+                                                         "route_edges":  [
+                                                                             "ES_N56_onramp1",
+                                                                             "ES_N56_onramp1.90",
+                                                                             "ES_N57_onramp1",
+                                                                             "ES_N57_onramp1.140",
+                                                                             "ES_N12",
+                                                                             "ES_N13",
+                                                                             "ES_N14",
+                                                                             "ES_N15",
+                                                                             "ES_N16",
+                                                                             "ES_N17",
+                                                                             "ES_N18"
+                                                                         ]
+                                                     },
+                                                     {
+                                                         "file":  "in/add/cali/cali_x15_E_onRamp.add.xml",
+                                                         "edge":  "E11",
+                                                         "car_calibrator":  "caliCar1_x15_E_onRamp",
+                                                         "truck_calibrator":  "caliTruck1_x15_E_onRamp",
+                                                         "route_id":  "route_cali_x15_E_onRamp",
+                                                         "route_edges":  [
+                                                                             "E11",
+                                                                             "E11.196",
+                                                                             "E7",
+                                                                             "SE5",
+                                                                             "SN_E1",
+                                                                             "SN_E2",
+                                                                             "SN_E3",
+                                                                             "SN_E4",
+                                                                             "SN_E5",
+                                                                             "SN_E6",
+                                                                             "SN_E7",
+                                                                             "SN_E8",
+                                                                             "SN_E9"
+                                                                         ]
+                                                     },
+                                                     {
+                                                         "file":  "in/add/cali/cali_x16_N_onRamp.add.xml",
+                                                         "edge":  "E10",
+                                                         "car_calibrator":  "caliCar1_x16_N_onRamp",
+                                                         "truck_calibrator":  "caliTruck1_x16_N_onRamp",
+                                                         "route_id":  "route_cali_x16_N_onRamp",
+                                                         "route_edges":  [
+                                                                             "E10",
+                                                                             "E10.25",
+                                                                             "E10.138",
+                                                                             "EN2",
+                                                                             "ES_N1",
+                                                                             "ES_N2",
+                                                                             "ES_N3",
+                                                                             "ES_N4",
+                                                                             "ES_N5",
+                                                                             "ES_N6"
+                                                                         ]
+                                                     }
+                                                 ],
+                           "calibrator_input_mapping":  {
+                                                            "E_NS":  [
+                                                                         "X_0224_01",
+                                                                         "X_0224_02"
+                                                                     ],
+                                                            "S_NE":  [
+                                                                         "X_0200_01",
+                                                                         "X_0200_02",
+                                                                         "X_0200_03"
+                                                                     ],
+                                                            "N_ES":  [
+                                                                         "X_0272_03",
+                                                                         "X_0272_04"
+                                                                     ]
+                                                        }
+                       },
+    "traffic_group_config":  {
+                                 "traffic_groups":  {
+                                                        "q1":  [
+                                                                   "X_0224_03",
+                                                                   "X_0224_04"
+                                                               ],
+                                                        "q2":  [
+                                                                   "X_0224_01",
+                                                                   "X_0224_02"
+                                                               ],
+                                                        "q3":  [
+                                                                   "X_0272_01",
+                                                                   "X_0272_02"
+                                                               ],
+                                                        "q4":  [
+                                                                   "X_0272_03",
+                                                                   "X_0272_04"
+                                                               ],
+                                                        "q5":  [
+                                                                   "X_0200_04",
+                                                                   "X_0200_05",
+                                                                   "X_0200_06"
+                                                               ],
+                                                        "q6":  [
+                                                                   "X_0200_01",
+                                                                   "X_0200_02",
+                                                                   "X_0200_03"
+                                                               ]
+                                                    },
+                                 "speed_groups":  {
+                                                      "v_E_ref":  "q1",
+                                                      "v_E_ref_in":  "q2",
+                                                      "v_N_ref":  "q3",
+                                                      "v_N_ref_in":  "q4",
+                                                      "v_S_ref":  "q5",
+                                                      "v_S_ref_in":  "q6"
+                                                  }
+                             },
+    "simulation_config":  {
+                              "sumo_executable":  "C:/Program Files (x86)/Eclipse/Sumo/bin/sumo.exe",
+                              "random_seed":  28815,
+                              "start_simulation":  true,
+                              "quit_on_end":  true,
+                              "simulation_duration_hours":  24,
+                              "decision_interval_seconds":  60,
+                              "step_length":  0.25,
+                              "calibrator_default_speed_mps":  22.22,
+                              "seconds_per_hour":  3600,
+                              "fallback_route_percentage":  50,
+                              "simulation_sleep_seconds":  0,
+                              "measurement_interval_seconds":  1,
+                              "seconds_per_minute":  60,
+                              "routing_cleanup_interval_seconds":  2400,
+                              "dqn_random_seed":  42,
+                              "num_simplex_runs":  300,
+                              "output_files":  {
+                                                   "checkpoint":  "dqn_vsl_training_seed42_checkpoint.pth",
+                                                   "training_log":  "dqn_training_reward_v2_log.csv",
+                                                   "final_model":  "dqn_vsl_reward_v2_model.pth"
+                                               },
+                              "calibrator_groups":  [
+                                                        {
+                                                            "file":  "in/add/cali/cali_E_NS_edge.add.xml"
+                                                        }
+                                                    ],
+                              "state":  {
+                                            "vehicle_count_normalization":  10.0,
+                                            "speed_normalization":  120.0
+                                        },
+                              "reward":  {
+                                             "target_speed":  90.0,
+                                             "congestion_normalization":  10.0,
+                                             "congestion_weight":  0.7
+                                         },
+                              "vsl":  {
+                                          "control_edge":  "N_ES149",
+                                          "actions":  [
+                                                          60,
+                                                          80,
+                                                          100,
+                                                          120
+                                                      ]
+                                      },
+                              "original_dqn":  {
+                                                   "learning_rate":  0.001,
+                                                   "checkpoint_save_interval":  30,
+                                                   "gamma":  0.95,
+                                                   "epsilon_start":  1.0,
+                                                   "epsilon_min":  0.05,
+                                                   "epsilon_decay":  0.995,
+                                                   "replay_buffer_capacity":  5000,
+                                                   "batch_size":  32,
+                                                   "target_update_frequency":  50,
+                                                   "hidden_layer_sizes":  [
+                                                                              32,
+                                                                              32
+                                                                          ],
+                                                   "loss_function":  "MSE"
+                                               },
+                              "improved_dqn":  {
+                                                   "learning_rate":  0.0005,
+                                                   "gamma":  0.95,
+                                                   "epsilon_start":  1.0,
+                                                   "epsilon_min":  0.05,
+                                                   "epsilon_decay":  0.999,
+                                                   "replay_buffer_capacity":  10000,
+                                                   "batch_size":  32,
+                                                   "target_update_frequency":  100,
+                                                   "hidden_layer_sizes":  [
+                                                                              64,
+                                                                              64
+                                                                          ],
+                                                   "loss_function":  "SmoothL1",
+                                                   "gradient_clip":  1.0,
+                                                   "algorithm":  "DoubleDQN"
+                                               }
+                          },
+    "sumocfg_path":  "C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II\\DT_GM_workday_dynamic_flow.sumocfg",
+    "simulation_input_provenance":  [
+
+                                    ],
+    "demand_flow_selection":  null,
+    "demand_flow_selection_status":  "UNRESOLVED_RESEARCH_AND_RUNTIME_APPROVAL",
+    "flow_file_override":  null,
+    "flow_override_status":  "UNRESOLVED_DO_NOT_INTERPRET_NULL_AS_APPROVAL",
+    "sumo_seed":  28815,
+    "ramp_flow_solver_seed":  null,
+    "ramp_flow_solver_seed_status":  "UNRESOLVED_NOT_SELECTED",
+    "operational_metadata_version":  2,
+    "seed_policy":  {
+                         "sumo_seed_reset_each_hour":  null,
+                         "ramp_flow_rng_independence_policy":  null,
+                         "replication_policy":  null
+                     },
+    "approval_metadata":  {
+                             "demand":  {
+                                            "decision_status":  "pending",
+                                            "approver":  null,
+                                            "approval_date":  null,
+                                            "reference":  null,
+                                            "approved_configuration_sha256":  null
+                                        },
+                             "checkpoints":  {
+                                                 "decision_status":  "pending",
+                                                 "approver":  null,
+                                                 "approval_date":  null,
+                                                 "reference":  null,
+                                                 "approved_assignments":  { }
+                                             },
+                             "seed_policy":  {
+                                                 "decision_status":  "pending",
+                                                 "approver":  null,
+                                                 "approval_date":  null,
+                                                 "reference":  null,
+                                                 "sumo_seed":  null,
+                                                 "ramp_flow_solver_seed":  null,
+                                                 "sumo_seed_reset_each_hour":  null,
+                                                 "ramp_flow_rng_independence_policy":  null,
+                                                 "replication_policy":  null
+                                             }
+                         },
+    "runtime_provenance":  {
+                               "capture_status":  "pending_runtime",
+                               "python_version":  null,
+                               "sumo_version":  null,
+                               "traci_version":  null,
+                               "framework_version":  null,
+                               "source_revision":  null,
+                               "note":  "Runtime values are captured from authorized execution; none are fabricated in this draft."
+                           },
+    "schedule":  {
+                     "hours":  24,
+                     "step_length_seconds":  0.25,
+                     "decision_interval_seconds":  60,
+                     "demand_interval_count":  1440,
+                     "steps_per_interval":  240,
+                     "total_steps":  345600,
+                     "duration_seconds":  86400
+                 },
+    "vsl_control_edge":  "N_ES149",
+    "session_output_base":  "C:\\Users\\bhara\\AppData\\Local\\Temp\\f17f18_suite_draft_96b969679ec748a7bd6ed559417f7b25\\session_outputs",
+    "expected_strategy_ids":  [
+                                  "original",
+                                  "improved",
+                                  "stability_aware",
+                                  "adaptive_congestion",
+                                  "fixed_vsl_60",
+                                  "fixed_vsl_80",
+                                  "fixed_vsl_100",
+                                  "fixed_vsl_120"
+                              ],
+    "strategies":  [
+                       {
+                           "strategy_id":  "original",
+                           "controller_type":  "dqn",
+                           "family_id":  "original",
+                           "run_id":  "f17f18_suite_draft_96b969679ec748a7bd6ed559417f7b25_original",
+                           "output_root":  "C:\\Users\\bhara\\AppData\\Local\\Temp\\f17f18_suite_draft_96b969679ec748a7bd6ed559417f7b25\\session_outputs\\original_0682c5f207\\f17f18_suite_draft_96b969679ec748a7bd6ed559417f7b25_original",
+                           "fixed_speed_kmh":  null,
+                           "checkpoint_path":  null,
+                           "checkpoint_sha256":  null,
+                           "checkpoint_seed":  null,
+                           "preflight_status":  "pending",
+                           "handoff_status":  "not_started",
+                           "policy_status":  "not_started",
+                           "execution_status":  "not_started",
+                           "unapproved_candidate":  {
+                                                        "path":  "C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II\\prepared_dataset_runs\\600499955f7e6f892f3d47d8665c783ff14a79bab3af274645ff3e9a61536b93_3b82da48241c43dd8aee6a4e4284a6d5\\simulation_outputs\\dqn_vsl_reward_v2_model.pth",
+                                                        "sha256":  "4164919ee77b165149ae91b1bae74180c35735fed8ef08f7b0ec1b45466d4690",
+                                                        "approval":  "PENDING_USER_APPROVAL",
+                                                        "seed":  42
+                                                    }
+                       },
+                       {
+                           "strategy_id":  "improved",
+                           "controller_type":  "dqn",
+                           "family_id":  "improved",
+                           "run_id":  "f17f18_suite_draft_96b969679ec748a7bd6ed559417f7b25_improved",
+                           "output_root":  "C:\\Users\\bhara\\AppData\\Local\\Temp\\f17f18_suite_draft_96b969679ec748a7bd6ed559417f7b25\\session_outputs\\improved_e88853216d\\f17f18_suite_draft_96b969679ec748a7bd6ed559417f7b25_improved",
+                           "fixed_speed_kmh":  null,
+                           "checkpoint_path":  null,
+                           "checkpoint_sha256":  null,
+                           "checkpoint_seed":  null,
+                           "preflight_status":  "pending",
+                           "handoff_status":  "not_started",
+                           "policy_status":  "not_started",
+                           "execution_status":  "not_started",
+                           "unapproved_candidate":  {
+                                                        "path":  "C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II\\dqn_vsl_improved_model_seed123.pth",
+                                                        "sha256":  "5d9c3aecbccbcabfc6a0c445371eb3112ae60bdefd772446699952dbbd434602",
+                                                        "approval":  "PENDING_USER_APPROVAL",
+                                                        "seed":  123
+                                                    }
+                       },
+                       {
+                           "strategy_id":  "stability_aware",
+                           "controller_type":  "dqn",
+                           "family_id":  "stability_aware",
+                           "run_id":  "f17f18_suite_draft_96b969679ec748a7bd6ed559417f7b25_stability_aware",
+                           "output_root":  "C:\\Users\\bhara\\AppData\\Local\\Temp\\f17f18_suite_draft_96b969679ec748a7bd6ed559417f7b25\\session_outputs\\stability_aware_e6151aad54\\f17f18_suite_draft_96b969679ec748a7bd6ed559417f7b25_stability_aware",
+                           "fixed_speed_kmh":  null,
+                           "checkpoint_path":  null,
+                           "checkpoint_sha256":  null,
+                           "checkpoint_seed":  null,
+                           "preflight_status":  "pending",
+                           "handoff_status":  "not_started",
+                           "policy_status":  "not_started",
+                           "execution_status":  "not_started",
+                           "unapproved_candidate":  {
+                           "path":  "C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II\\dqn_vsl_stability_aware_model_seed42.pth",
+                           "sha256":  "0eca331e393eed4a7426f35fd049b25b622e9205e0ea8679c00af4f14a2d8554",
+                                                        "approval":  "PENDING_USER_APPROVAL",
+                           "seed":  42
+                                                    }
+                       },
+                       {
+                           "strategy_id":  "adaptive_congestion",
+                           "controller_type":  "dqn",
+                           "family_id":  "adaptive_congestion",
+                           "run_id":  "f17f18_suite_draft_96b969679ec748a7bd6ed559417f7b25_adaptive_congestion",
+                           "output_root":  "C:\\Users\\bhara\\AppData\\Local\\Temp\\f17f18_suite_draft_96b969679ec748a7bd6ed559417f7b25\\session_outputs\\adaptive_congestion_13bb7e836d\\f17f18_suite_draft_96b969679ec748a7bd6ed559417f7b25_adaptive_congestion",
+                           "fixed_speed_kmh":  null,
+                           "checkpoint_path":  null,
+                           "checkpoint_sha256":  null,
+                           "checkpoint_seed":  null,
+                           "preflight_status":  "pending",
+                           "handoff_status":  "not_started",
+                           "policy_status":  "not_started",
+                           "execution_status":  "not_started",
+                           "unapproved_candidate":  {
+                           "path":  "C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II\\dqn_vsl_adaptive_congestion_model_seed42.pth",
+                           "sha256":  "dd8df2b97721a3724788a5b6766a29781cfbe7a08153abeafaff96908645283e",
+                                                        "approval":  "PENDING_USER_APPROVAL",
+                           "seed":  42
+                                                    }
+                       },
+                       {
+                           "strategy_id":  "fixed_vsl_60",
+                           "controller_type":  "fixed_vsl",
+                           "family_id":  "fixed_vsl",
+                           "run_id":  "f17f18_suite_draft_96b969679ec748a7bd6ed559417f7b25_fixed_vsl_60",
+                           "output_root":  "C:\\Users\\bhara\\AppData\\Local\\Temp\\f17f18_suite_draft_96b969679ec748a7bd6ed559417f7b25\\session_outputs\\fixed_vsl_60_02d51c5f55\\f17f18_suite_draft_96b969679ec748a7bd6ed559417f7b25_fixed_vsl_60",
+                           "fixed_speed_kmh":  60,
+                           "checkpoint_path":  null,
+                           "checkpoint_sha256":  null,
+                           "checkpoint_seed":  null,
+                           "preflight_status":  "pending",
+                           "handoff_status":  "not_started",
+                           "policy_status":  "not_applicable",
+                           "execution_status":  "not_started",
+                           "unapproved_candidate":  null
+                       },
+                       {
+                           "strategy_id":  "fixed_vsl_80",
+                           "controller_type":  "fixed_vsl",
+                           "family_id":  "fixed_vsl",
+                           "run_id":  "f17f18_suite_draft_96b969679ec748a7bd6ed559417f7b25_fixed_vsl_80",
+                           "output_root":  "C:\\Users\\bhara\\AppData\\Local\\Temp\\f17f18_suite_draft_96b969679ec748a7bd6ed559417f7b25\\session_outputs\\fixed_vsl_80_a245f1a0d4\\f17f18_suite_draft_96b969679ec748a7bd6ed559417f7b25_fixed_vsl_80",
+                           "fixed_speed_kmh":  80,
+                           "checkpoint_path":  null,
+                           "checkpoint_sha256":  null,
+                           "checkpoint_seed":  null,
+                           "preflight_status":  "pending",
+                           "handoff_status":  "not_started",
+                           "policy_status":  "not_applicable",
+                           "execution_status":  "not_started",
+                           "unapproved_candidate":  null
+                       },
+                       {
+                           "strategy_id":  "fixed_vsl_100",
+                           "controller_type":  "fixed_vsl",
+                           "family_id":  "fixed_vsl",
+                           "run_id":  "f17f18_suite_draft_96b969679ec748a7bd6ed559417f7b25_fixed_vsl_100",
+                           "output_root":  "C:\\Users\\bhara\\AppData\\Local\\Temp\\f17f18_suite_draft_96b969679ec748a7bd6ed559417f7b25\\session_outputs\\fixed_vsl_100_1a56771c11\\f17f18_suite_draft_96b969679ec748a7bd6ed559417f7b25_fixed_vsl_100",
+                           "fixed_speed_kmh":  100,
+                           "checkpoint_path":  null,
+                           "checkpoint_sha256":  null,
+                           "checkpoint_seed":  null,
+                           "preflight_status":  "pending",
+                           "handoff_status":  "not_started",
+                           "policy_status":  "not_applicable",
+                           "execution_status":  "not_started",
+                           "unapproved_candidate":  null
+                       },
+                       {
+                           "strategy_id":  "fixed_vsl_120",
+                           "controller_type":  "fixed_vsl",
+                           "family_id":  "fixed_vsl",
+                           "run_id":  "f17f18_suite_draft_96b969679ec748a7bd6ed559417f7b25_fixed_vsl_120",
+                           "output_root":  "C:\\Users\\bhara\\AppData\\Local\\Temp\\f17f18_suite_draft_96b969679ec748a7bd6ed559417f7b25\\session_outputs\\fixed_vsl_120_f222f086d3\\f17f18_suite_draft_96b969679ec748a7bd6ed559417f7b25_fixed_vsl_120",
+                           "fixed_speed_kmh":  120,
+                           "checkpoint_path":  null,
+                           "checkpoint_sha256":  null,
+                           "checkpoint_seed":  null,
+                           "preflight_status":  "pending",
+                           "handoff_status":  "not_started",
+                           "policy_status":  "not_applicable",
+                           "execution_status":  "not_started",
+                           "unapproved_candidate":  null
+                       }
+                   ],
+    "preflight_errors":  [
+                             {
+                                 "category":  "demand selection unresolved",
+                                 "status":  "blocked"
+                             },
+                             {
+                                 "category":  "four DQN checkpoint selections unapproved and not assigned",
+                                 "status":  "blocked"
+                             },
+                             {
+                                 "category":  "ramp-flow solver seed unresolved",
+                                 "status":  "blocked"
+                             },
+                             {
+                                 "category":  "shared-engine route readiness unresolved",
+                                 "status":  "blocked"
+                             }
+                         ],
+    "notes":  {
+                  "preflight_executed":  false,
+                  "output_directories_created":  false,
+                  "checkpoint_deserialization_performed":  false,
+                  "execution_authorized":  false
+              }
+}

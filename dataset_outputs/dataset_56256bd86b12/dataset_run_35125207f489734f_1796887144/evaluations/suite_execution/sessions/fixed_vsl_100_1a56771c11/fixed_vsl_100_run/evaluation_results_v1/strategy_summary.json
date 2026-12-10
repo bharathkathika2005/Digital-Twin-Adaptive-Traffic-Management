@@ -1,0 +1,2231 @@
+{
+  "action_change_count": 0,
+  "aggregation": {
+    "action_change_count": "adjacent applied-VSL changes across the ordered interval stream; hourly counts reset at each hour.",
+    "hourly_metrics": "arithmetic mean of completed interval observations within each reporting hour.",
+    "reward": "mean of non-null boundary transition rewards; each reward is attributed to its prior row/action columns in decision_events.csv.",
+    "traffic_metrics": "arithmetic mean of completed 60-second interval observations; occupancy remains raw; max halting is the maximum interval maximum.",
+    "vsl_distribution": "counts applied VSL once per completed demand interval."
+  },
+  "completed_demand_duration_seconds": 86400,
+  "completed_hour_count": 24,
+  "completed_interval_count": 1440,
+  "completed_simulation_steps": 345600,
+  "dataset_id": "35125207f489734f5dc3e2c181c0b8fc40047c4bd65890b5cdbd38220ca23107",
+  "decision_count": 1440,
+  "error": null,
+  "maximum_halting": 0.0,
+  "mean_halting": 0.0,
+  "mean_occupancy_raw": 0.045234209670758384,
+  "mean_speed_kmh": 93.44311772184206,
+  "mean_vehicle_count": 7.54074074074074,
+  "metric_interval_count": 1440,
+  "reward_comparison_note": "Rewards use family-specific contracts and are not cross-family comparable.",
+  "reward_contract_id": null,
+  "reward_provider_source": "not_applicable",
+  "reward_summary": {
+    "contract_id": null,
+    "count": 0,
+    "mean": null,
+    "status": "not_applicable"
+  },
+  "run_id": "fixed_vsl_100_run",
+  "runtime_provenance": {
+    "capture_status": "captured",
+    "checkpoint_path": null,
+    "checkpoint_seed": null,
+    "checkpoint_sha256": null,
+    "controller_id": "fixed_vsl_100",
+    "controller_type": "fixed_vsl",
+    "effective_random_seeds": {
+      "ramp_flow_solver_seed": 42,
+      "sumo_seed": 28815
+    },
+    "seed_policy": {
+      "ramp_flow_rng_independence_policy": "independent_generator_per_strategy_same_seed",
+      "replication_policy": {
+        "mode": "single_paired_seed",
+        "replication_count": 1
+      },
+      "sumo_seed_reset_each_hour": true
+    },
+    "sessions": [
+      {
+        "checkpoint_path": null,
+        "checkpoint_seed": null,
+        "checkpoint_sha256": null,
+        "cleanup_attempt_ended_at_utc": null,
+        "cleanup_closed": false,
+        "command_argv": null,
+        "controller_id": "fixed_vsl_100",
+        "controller_type": "fixed_vsl",
+        "effective_random_seeds": {
+          "ramp_flow_solver_seed": 42,
+          "sumo_seed": null
+        },
+        "evaluation_session_id": "fixed_vsl_100_run:hour_00",
+        "framework_version": null,
+        "hour_index": 0,
+        "process_exit_code": null,
+        "process_launched_at_utc": null,
+        "python_version": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+        "quit_on_end": true,
+        "seed_policy": {
+          "ramp_flow_rng_independence_policy": "independent_generator_per_strategy_same_seed",
+          "replication_policy": {
+            "mode": "single_paired_seed",
+            "replication_count": 1
+          },
+          "sumo_seed_reset_each_hour": true
+        },
+        "session_ended_at_utc": null,
+        "session_start_attempted_at_utc": null,
+        "session_started_at_utc": null,
+        "simulation_end_time_seconds": null,
+        "simulation_start_time_seconds": null,
+        "source_revision": null,
+        "start_simulation": true,
+        "suite_id": "suite_35125207f489",
+        "sumo_seed_context_mismatch": false,
+        "sumo_version": null,
+        "traci_version": null
+      },
+      {
+        "checkpoint_path": null,
+        "checkpoint_seed": null,
+        "checkpoint_sha256": null,
+        "cleanup_attempt_ended_at_utc": null,
+        "cleanup_closed": false,
+        "command_argv": null,
+        "controller_id": "fixed_vsl_100",
+        "controller_type": "fixed_vsl",
+        "effective_random_seeds": {
+          "ramp_flow_solver_seed": 42,
+          "sumo_seed": null
+        },
+        "evaluation_session_id": "fixed_vsl_100_run:hour_01",
+        "framework_version": null,
+        "hour_index": 1,
+        "process_exit_code": null,
+        "process_launched_at_utc": null,
+        "python_version": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+        "quit_on_end": true,
+        "seed_policy": {
+          "ramp_flow_rng_independence_policy": "independent_generator_per_strategy_same_seed",
+          "replication_policy": {
+            "mode": "single_paired_seed",
+            "replication_count": 1
+          },
+          "sumo_seed_reset_each_hour": true
+        },
+        "session_ended_at_utc": null,
+        "session_start_attempted_at_utc": null,
+        "session_started_at_utc": null,
+        "simulation_end_time_seconds": null,
+        "simulation_start_time_seconds": null,
+        "source_revision": null,
+        "start_simulation": true,
+        "suite_id": "suite_35125207f489",
+        "sumo_seed_context_mismatch": false,
+        "sumo_version": null,
+        "traci_version": null
+      },
+      {
+        "checkpoint_path": null,
+        "checkpoint_seed": null,
+        "checkpoint_sha256": null,
+        "cleanup_attempt_ended_at_utc": null,
+        "cleanup_closed": false,
+        "command_argv": null,
+        "controller_id": "fixed_vsl_100",
+        "controller_type": "fixed_vsl",
+        "effective_random_seeds": {
+          "ramp_flow_solver_seed": 42,
+          "sumo_seed": null
+        },
+        "evaluation_session_id": "fixed_vsl_100_run:hour_02",
+        "framework_version": null,
+        "hour_index": 2,
+        "process_exit_code": null,
+        "process_launched_at_utc": null,
+        "python_version": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+        "quit_on_end": true,
+        "seed_policy": {
+          "ramp_flow_rng_independence_policy": "independent_generator_per_strategy_same_seed",
+          "replication_policy": {
+            "mode": "single_paired_seed",
+            "replication_count": 1
+          },
+          "sumo_seed_reset_each_hour": true
+        },
+        "session_ended_at_utc": null,
+        "session_start_attempted_at_utc": null,
+        "session_started_at_utc": null,
+        "simulation_end_time_seconds": null,
+        "simulation_start_time_seconds": null,
+        "source_revision": null,
+        "start_simulation": true,
+        "suite_id": "suite_35125207f489",
+        "sumo_seed_context_mismatch": false,
+        "sumo_version": null,
+        "traci_version": null
+      },
+      {
+        "checkpoint_path": null,
+        "checkpoint_seed": null,
+        "checkpoint_sha256": null,
+        "cleanup_attempt_ended_at_utc": null,
+        "cleanup_closed": false,
+        "command_argv": null,
+        "controller_id": "fixed_vsl_100",
+        "controller_type": "fixed_vsl",
+        "effective_random_seeds": {
+          "ramp_flow_solver_seed": 42,
+          "sumo_seed": null
+        },
+        "evaluation_session_id": "fixed_vsl_100_run:hour_03",
+        "framework_version": null,
+        "hour_index": 3,
+        "process_exit_code": null,
+        "process_launched_at_utc": null,
+        "python_version": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+        "quit_on_end": true,
+        "seed_policy": {
+          "ramp_flow_rng_independence_policy": "independent_generator_per_strategy_same_seed",
+          "replication_policy": {
+            "mode": "single_paired_seed",
+            "replication_count": 1
+          },
+          "sumo_seed_reset_each_hour": true
+        },
+        "session_ended_at_utc": null,
+        "session_start_attempted_at_utc": null,
+        "session_started_at_utc": null,
+        "simulation_end_time_seconds": null,
+        "simulation_start_time_seconds": null,
+        "source_revision": null,
+        "start_simulation": true,
+        "suite_id": "suite_35125207f489",
+        "sumo_seed_context_mismatch": false,
+        "sumo_version": null,
+        "traci_version": null
+      },
+      {
+        "checkpoint_path": null,
+        "checkpoint_seed": null,
+        "checkpoint_sha256": null,
+        "cleanup_attempt_ended_at_utc": null,
+        "cleanup_closed": false,
+        "command_argv": null,
+        "controller_id": "fixed_vsl_100",
+        "controller_type": "fixed_vsl",
+        "effective_random_seeds": {
+          "ramp_flow_solver_seed": 42,
+          "sumo_seed": null
+        },
+        "evaluation_session_id": "fixed_vsl_100_run:hour_04",
+        "framework_version": null,
+        "hour_index": 4,
+        "process_exit_code": null,
+        "process_launched_at_utc": null,
+        "python_version": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+        "quit_on_end": true,
+        "seed_policy": {
+          "ramp_flow_rng_independence_policy": "independent_generator_per_strategy_same_seed",
+          "replication_policy": {
+            "mode": "single_paired_seed",
+            "replication_count": 1
+          },
+          "sumo_seed_reset_each_hour": true
+        },
+        "session_ended_at_utc": null,
+        "session_start_attempted_at_utc": null,
+        "session_started_at_utc": null,
+        "simulation_end_time_seconds": null,
+        "simulation_start_time_seconds": null,
+        "source_revision": null,
+        "start_simulation": true,
+        "suite_id": "suite_35125207f489",
+        "sumo_seed_context_mismatch": false,
+        "sumo_version": null,
+        "traci_version": null
+      },
+      {
+        "checkpoint_path": null,
+        "checkpoint_seed": null,
+        "checkpoint_sha256": null,
+        "cleanup_attempt_ended_at_utc": null,
+        "cleanup_closed": false,
+        "command_argv": null,
+        "controller_id": "fixed_vsl_100",
+        "controller_type": "fixed_vsl",
+        "effective_random_seeds": {
+          "ramp_flow_solver_seed": 42,
+          "sumo_seed": null
+        },
+        "evaluation_session_id": "fixed_vsl_100_run:hour_05",
+        "framework_version": null,
+        "hour_index": 5,
+        "process_exit_code": null,
+        "process_launched_at_utc": null,
+        "python_version": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+        "quit_on_end": true,
+        "seed_policy": {
+          "ramp_flow_rng_independence_policy": "independent_generator_per_strategy_same_seed",
+          "replication_policy": {
+            "mode": "single_paired_seed",
+            "replication_count": 1
+          },
+          "sumo_seed_reset_each_hour": true
+        },
+        "session_ended_at_utc": null,
+        "session_start_attempted_at_utc": null,
+        "session_started_at_utc": null,
+        "simulation_end_time_seconds": null,
+        "simulation_start_time_seconds": null,
+        "source_revision": null,
+        "start_simulation": true,
+        "suite_id": "suite_35125207f489",
+        "sumo_seed_context_mismatch": false,
+        "sumo_version": null,
+        "traci_version": null
+      },
+      {
+        "checkpoint_path": null,
+        "checkpoint_seed": null,
+        "checkpoint_sha256": null,
+        "cleanup_attempt_ended_at_utc": null,
+        "cleanup_closed": false,
+        "command_argv": null,
+        "controller_id": "fixed_vsl_100",
+        "controller_type": "fixed_vsl",
+        "effective_random_seeds": {
+          "ramp_flow_solver_seed": 42,
+          "sumo_seed": null
+        },
+        "evaluation_session_id": "fixed_vsl_100_run:hour_06",
+        "framework_version": null,
+        "hour_index": 6,
+        "process_exit_code": null,
+        "process_launched_at_utc": null,
+        "python_version": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+        "quit_on_end": true,
+        "seed_policy": {
+          "ramp_flow_rng_independence_policy": "independent_generator_per_strategy_same_seed",
+          "replication_policy": {
+            "mode": "single_paired_seed",
+            "replication_count": 1
+          },
+          "sumo_seed_reset_each_hour": true
+        },
+        "session_ended_at_utc": null,
+        "session_start_attempted_at_utc": null,
+        "session_started_at_utc": null,
+        "simulation_end_time_seconds": null,
+        "simulation_start_time_seconds": null,
+        "source_revision": null,
+        "start_simulation": true,
+        "suite_id": "suite_35125207f489",
+        "sumo_seed_context_mismatch": false,
+        "sumo_version": null,
+        "traci_version": null
+      },
+      {
+        "checkpoint_path": null,
+        "checkpoint_seed": null,
+        "checkpoint_sha256": null,
+        "cleanup_attempt_ended_at_utc": null,
+        "cleanup_closed": false,
+        "command_argv": null,
+        "controller_id": "fixed_vsl_100",
+        "controller_type": "fixed_vsl",
+        "effective_random_seeds": {
+          "ramp_flow_solver_seed": 42,
+          "sumo_seed": null
+        },
+        "evaluation_session_id": "fixed_vsl_100_run:hour_07",
+        "framework_version": null,
+        "hour_index": 7,
+        "process_exit_code": null,
+        "process_launched_at_utc": null,
+        "python_version": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+        "quit_on_end": true,
+        "seed_policy": {
+          "ramp_flow_rng_independence_policy": "independent_generator_per_strategy_same_seed",
+          "replication_policy": {
+            "mode": "single_paired_seed",
+            "replication_count": 1
+          },
+          "sumo_seed_reset_each_hour": true
+        },
+        "session_ended_at_utc": null,
+        "session_start_attempted_at_utc": null,
+        "session_started_at_utc": null,
+        "simulation_end_time_seconds": null,
+        "simulation_start_time_seconds": null,
+        "source_revision": null,
+        "start_simulation": true,
+        "suite_id": "suite_35125207f489",
+        "sumo_seed_context_mismatch": false,
+        "sumo_version": null,
+        "traci_version": null
+      },
+      {
+        "checkpoint_path": null,
+        "checkpoint_seed": null,
+        "checkpoint_sha256": null,
+        "cleanup_attempt_ended_at_utc": null,
+        "cleanup_closed": false,
+        "command_argv": null,
+        "controller_id": "fixed_vsl_100",
+        "controller_type": "fixed_vsl",
+        "effective_random_seeds": {
+          "ramp_flow_solver_seed": 42,
+          "sumo_seed": null
+        },
+        "evaluation_session_id": "fixed_vsl_100_run:hour_08",
+        "framework_version": null,
+        "hour_index": 8,
+        "process_exit_code": null,
+        "process_launched_at_utc": null,
+        "python_version": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+        "quit_on_end": true,
+        "seed_policy": {
+          "ramp_flow_rng_independence_policy": "independent_generator_per_strategy_same_seed",
+          "replication_policy": {
+            "mode": "single_paired_seed",
+            "replication_count": 1
+          },
+          "sumo_seed_reset_each_hour": true
+        },
+        "session_ended_at_utc": null,
+        "session_start_attempted_at_utc": null,
+        "session_started_at_utc": null,
+        "simulation_end_time_seconds": null,
+        "simulation_start_time_seconds": null,
+        "source_revision": null,
+        "start_simulation": true,
+        "suite_id": "suite_35125207f489",
+        "sumo_seed_context_mismatch": false,
+        "sumo_version": null,
+        "traci_version": null
+      },
+      {
+        "checkpoint_path": null,
+        "checkpoint_seed": null,
+        "checkpoint_sha256": null,
+        "cleanup_attempt_ended_at_utc": null,
+        "cleanup_closed": false,
+        "command_argv": null,
+        "controller_id": "fixed_vsl_100",
+        "controller_type": "fixed_vsl",
+        "effective_random_seeds": {
+          "ramp_flow_solver_seed": 42,
+          "sumo_seed": null
+        },
+        "evaluation_session_id": "fixed_vsl_100_run:hour_09",
+        "framework_version": null,
+        "hour_index": 9,
+        "process_exit_code": null,
+        "process_launched_at_utc": null,
+        "python_version": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+        "quit_on_end": true,
+        "seed_policy": {
+          "ramp_flow_rng_independence_policy": "independent_generator_per_strategy_same_seed",
+          "replication_policy": {
+            "mode": "single_paired_seed",
+            "replication_count": 1
+          },
+          "sumo_seed_reset_each_hour": true
+        },
+        "session_ended_at_utc": null,
+        "session_start_attempted_at_utc": null,
+        "session_started_at_utc": null,
+        "simulation_end_time_seconds": null,
+        "simulation_start_time_seconds": null,
+        "source_revision": null,
+        "start_simulation": true,
+        "suite_id": "suite_35125207f489",
+        "sumo_seed_context_mismatch": false,
+        "sumo_version": null,
+        "traci_version": null
+      },
+      {
+        "checkpoint_path": null,
+        "checkpoint_seed": null,
+        "checkpoint_sha256": null,
+        "cleanup_attempt_ended_at_utc": null,
+        "cleanup_closed": false,
+        "command_argv": null,
+        "controller_id": "fixed_vsl_100",
+        "controller_type": "fixed_vsl",
+        "effective_random_seeds": {
+          "ramp_flow_solver_seed": 42,
+          "sumo_seed": null
+        },
+        "evaluation_session_id": "fixed_vsl_100_run:hour_10",
+        "framework_version": null,
+        "hour_index": 10,
+        "process_exit_code": null,
+        "process_launched_at_utc": null,
+        "python_version": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+        "quit_on_end": true,
+        "seed_policy": {
+          "ramp_flow_rng_independence_policy": "independent_generator_per_strategy_same_seed",
+          "replication_policy": {
+            "mode": "single_paired_seed",
+            "replication_count": 1
+          },
+          "sumo_seed_reset_each_hour": true
+        },
+        "session_ended_at_utc": null,
+        "session_start_attempted_at_utc": null,
+        "session_started_at_utc": null,
+        "simulation_end_time_seconds": null,
+        "simulation_start_time_seconds": null,
+        "source_revision": null,
+        "start_simulation": true,
+        "suite_id": "suite_35125207f489",
+        "sumo_seed_context_mismatch": false,
+        "sumo_version": null,
+        "traci_version": null
+      },
+      {
+        "checkpoint_path": null,
+        "checkpoint_seed": null,
+        "checkpoint_sha256": null,
+        "cleanup_attempt_ended_at_utc": null,
+        "cleanup_closed": false,
+        "command_argv": null,
+        "controller_id": "fixed_vsl_100",
+        "controller_type": "fixed_vsl",
+        "effective_random_seeds": {
+          "ramp_flow_solver_seed": 42,
+          "sumo_seed": null
+        },
+        "evaluation_session_id": "fixed_vsl_100_run:hour_11",
+        "framework_version": null,
+        "hour_index": 11,
+        "process_exit_code": null,
+        "process_launched_at_utc": null,
+        "python_version": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+        "quit_on_end": true,
+        "seed_policy": {
+          "ramp_flow_rng_independence_policy": "independent_generator_per_strategy_same_seed",
+          "replication_policy": {
+            "mode": "single_paired_seed",
+            "replication_count": 1
+          },
+          "sumo_seed_reset_each_hour": true
+        },
+        "session_ended_at_utc": null,
+        "session_start_attempted_at_utc": null,
+        "session_started_at_utc": null,
+        "simulation_end_time_seconds": null,
+        "simulation_start_time_seconds": null,
+        "source_revision": null,
+        "start_simulation": true,
+        "suite_id": "suite_35125207f489",
+        "sumo_seed_context_mismatch": false,
+        "sumo_version": null,
+        "traci_version": null
+      },
+      {
+        "checkpoint_path": null,
+        "checkpoint_seed": null,
+        "checkpoint_sha256": null,
+        "cleanup_attempt_ended_at_utc": null,
+        "cleanup_closed": false,
+        "command_argv": null,
+        "controller_id": "fixed_vsl_100",
+        "controller_type": "fixed_vsl",
+        "effective_random_seeds": {
+          "ramp_flow_solver_seed": 42,
+          "sumo_seed": null
+        },
+        "evaluation_session_id": "fixed_vsl_100_run:hour_12",
+        "framework_version": null,
+        "hour_index": 12,
+        "process_exit_code": null,
+        "process_launched_at_utc": null,
+        "python_version": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+        "quit_on_end": true,
+        "seed_policy": {
+          "ramp_flow_rng_independence_policy": "independent_generator_per_strategy_same_seed",
+          "replication_policy": {
+            "mode": "single_paired_seed",
+            "replication_count": 1
+          },
+          "sumo_seed_reset_each_hour": true
+        },
+        "session_ended_at_utc": null,
+        "session_start_attempted_at_utc": null,
+        "session_started_at_utc": null,
+        "simulation_end_time_seconds": null,
+        "simulation_start_time_seconds": null,
+        "source_revision": null,
+        "start_simulation": true,
+        "suite_id": "suite_35125207f489",
+        "sumo_seed_context_mismatch": false,
+        "sumo_version": null,
+        "traci_version": null
+      },
+      {
+        "checkpoint_path": null,
+        "checkpoint_seed": null,
+        "checkpoint_sha256": null,
+        "cleanup_attempt_ended_at_utc": null,
+        "cleanup_closed": false,
+        "command_argv": null,
+        "controller_id": "fixed_vsl_100",
+        "controller_type": "fixed_vsl",
+        "effective_random_seeds": {
+          "ramp_flow_solver_seed": 42,
+          "sumo_seed": null
+        },
+        "evaluation_session_id": "fixed_vsl_100_run:hour_13",
+        "framework_version": null,
+        "hour_index": 13,
+        "process_exit_code": null,
+        "process_launched_at_utc": null,
+        "python_version": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+        "quit_on_end": true,
+        "seed_policy": {
+          "ramp_flow_rng_independence_policy": "independent_generator_per_strategy_same_seed",
+          "replication_policy": {
+            "mode": "single_paired_seed",
+            "replication_count": 1
+          },
+          "sumo_seed_reset_each_hour": true
+        },
+        "session_ended_at_utc": null,
+        "session_start_attempted_at_utc": null,
+        "session_started_at_utc": null,
+        "simulation_end_time_seconds": null,
+        "simulation_start_time_seconds": null,
+        "source_revision": null,
+        "start_simulation": true,
+        "suite_id": "suite_35125207f489",
+        "sumo_seed_context_mismatch": false,
+        "sumo_version": null,
+        "traci_version": null
+      },
+      {
+        "checkpoint_path": null,
+        "checkpoint_seed": null,
+        "checkpoint_sha256": null,
+        "cleanup_attempt_ended_at_utc": null,
+        "cleanup_closed": false,
+        "command_argv": null,
+        "controller_id": "fixed_vsl_100",
+        "controller_type": "fixed_vsl",
+        "effective_random_seeds": {
+          "ramp_flow_solver_seed": 42,
+          "sumo_seed": null
+        },
+        "evaluation_session_id": "fixed_vsl_100_run:hour_14",
+        "framework_version": null,
+        "hour_index": 14,
+        "process_exit_code": null,
+        "process_launched_at_utc": null,
+        "python_version": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+        "quit_on_end": true,
+        "seed_policy": {
+          "ramp_flow_rng_independence_policy": "independent_generator_per_strategy_same_seed",
+          "replication_policy": {
+            "mode": "single_paired_seed",
+            "replication_count": 1
+          },
+          "sumo_seed_reset_each_hour": true
+        },
+        "session_ended_at_utc": null,
+        "session_start_attempted_at_utc": null,
+        "session_started_at_utc": null,
+        "simulation_end_time_seconds": null,
+        "simulation_start_time_seconds": null,
+        "source_revision": null,
+        "start_simulation": true,
+        "suite_id": "suite_35125207f489",
+        "sumo_seed_context_mismatch": false,
+        "sumo_version": null,
+        "traci_version": null
+      },
+      {
+        "checkpoint_path": null,
+        "checkpoint_seed": null,
+        "checkpoint_sha256": null,
+        "cleanup_attempt_ended_at_utc": null,
+        "cleanup_closed": false,
+        "command_argv": null,
+        "controller_id": "fixed_vsl_100",
+        "controller_type": "fixed_vsl",
+        "effective_random_seeds": {
+          "ramp_flow_solver_seed": 42,
+          "sumo_seed": null
+        },
+        "evaluation_session_id": "fixed_vsl_100_run:hour_15",
+        "framework_version": null,
+        "hour_index": 15,
+        "process_exit_code": null,
+        "process_launched_at_utc": null,
+        "python_version": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+        "quit_on_end": true,
+        "seed_policy": {
+          "ramp_flow_rng_independence_policy": "independent_generator_per_strategy_same_seed",
+          "replication_policy": {
+            "mode": "single_paired_seed",
+            "replication_count": 1
+          },
+          "sumo_seed_reset_each_hour": true
+        },
+        "session_ended_at_utc": null,
+        "session_start_attempted_at_utc": null,
+        "session_started_at_utc": null,
+        "simulation_end_time_seconds": null,
+        "simulation_start_time_seconds": null,
+        "source_revision": null,
+        "start_simulation": true,
+        "suite_id": "suite_35125207f489",
+        "sumo_seed_context_mismatch": false,
+        "sumo_version": null,
+        "traci_version": null
+      },
+      {
+        "checkpoint_path": null,
+        "checkpoint_seed": null,
+        "checkpoint_sha256": null,
+        "cleanup_attempt_ended_at_utc": null,
+        "cleanup_closed": false,
+        "command_argv": null,
+        "controller_id": "fixed_vsl_100",
+        "controller_type": "fixed_vsl",
+        "effective_random_seeds": {
+          "ramp_flow_solver_seed": 42,
+          "sumo_seed": null
+        },
+        "evaluation_session_id": "fixed_vsl_100_run:hour_16",
+        "framework_version": null,
+        "hour_index": 16,
+        "process_exit_code": null,
+        "process_launched_at_utc": null,
+        "python_version": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+        "quit_on_end": true,
+        "seed_policy": {
+          "ramp_flow_rng_independence_policy": "independent_generator_per_strategy_same_seed",
+          "replication_policy": {
+            "mode": "single_paired_seed",
+            "replication_count": 1
+          },
+          "sumo_seed_reset_each_hour": true
+        },
+        "session_ended_at_utc": null,
+        "session_start_attempted_at_utc": null,
+        "session_started_at_utc": null,
+        "simulation_end_time_seconds": null,
+        "simulation_start_time_seconds": null,
+        "source_revision": null,
+        "start_simulation": true,
+        "suite_id": "suite_35125207f489",
+        "sumo_seed_context_mismatch": false,
+        "sumo_version": null,
+        "traci_version": null
+      },
+      {
+        "checkpoint_path": null,
+        "checkpoint_seed": null,
+        "checkpoint_sha256": null,
+        "cleanup_attempt_ended_at_utc": null,
+        "cleanup_closed": false,
+        "command_argv": null,
+        "controller_id": "fixed_vsl_100",
+        "controller_type": "fixed_vsl",
+        "effective_random_seeds": {
+          "ramp_flow_solver_seed": 42,
+          "sumo_seed": null
+        },
+        "evaluation_session_id": "fixed_vsl_100_run:hour_17",
+        "framework_version": null,
+        "hour_index": 17,
+        "process_exit_code": null,
+        "process_launched_at_utc": null,
+        "python_version": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+        "quit_on_end": true,
+        "seed_policy": {
+          "ramp_flow_rng_independence_policy": "independent_generator_per_strategy_same_seed",
+          "replication_policy": {
+            "mode": "single_paired_seed",
+            "replication_count": 1
+          },
+          "sumo_seed_reset_each_hour": true
+        },
+        "session_ended_at_utc": null,
+        "session_start_attempted_at_utc": null,
+        "session_started_at_utc": null,
+        "simulation_end_time_seconds": null,
+        "simulation_start_time_seconds": null,
+        "source_revision": null,
+        "start_simulation": true,
+        "suite_id": "suite_35125207f489",
+        "sumo_seed_context_mismatch": false,
+        "sumo_version": null,
+        "traci_version": null
+      },
+      {
+        "checkpoint_path": null,
+        "checkpoint_seed": null,
+        "checkpoint_sha256": null,
+        "cleanup_attempt_ended_at_utc": null,
+        "cleanup_closed": false,
+        "command_argv": null,
+        "controller_id": "fixed_vsl_100",
+        "controller_type": "fixed_vsl",
+        "effective_random_seeds": {
+          "ramp_flow_solver_seed": 42,
+          "sumo_seed": null
+        },
+        "evaluation_session_id": "fixed_vsl_100_run:hour_18",
+        "framework_version": null,
+        "hour_index": 18,
+        "process_exit_code": null,
+        "process_launched_at_utc": null,
+        "python_version": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+        "quit_on_end": true,
+        "seed_policy": {
+          "ramp_flow_rng_independence_policy": "independent_generator_per_strategy_same_seed",
+          "replication_policy": {
+            "mode": "single_paired_seed",
+            "replication_count": 1
+          },
+          "sumo_seed_reset_each_hour": true
+        },
+        "session_ended_at_utc": null,
+        "session_start_attempted_at_utc": null,
+        "session_started_at_utc": null,
+        "simulation_end_time_seconds": null,
+        "simulation_start_time_seconds": null,
+        "source_revision": null,
+        "start_simulation": true,
+        "suite_id": "suite_35125207f489",
+        "sumo_seed_context_mismatch": false,
+        "sumo_version": null,
+        "traci_version": null
+      },
+      {
+        "checkpoint_path": null,
+        "checkpoint_seed": null,
+        "checkpoint_sha256": null,
+        "cleanup_attempt_ended_at_utc": null,
+        "cleanup_closed": false,
+        "command_argv": null,
+        "controller_id": "fixed_vsl_100",
+        "controller_type": "fixed_vsl",
+        "effective_random_seeds": {
+          "ramp_flow_solver_seed": 42,
+          "sumo_seed": null
+        },
+        "evaluation_session_id": "fixed_vsl_100_run:hour_19",
+        "framework_version": null,
+        "hour_index": 19,
+        "process_exit_code": null,
+        "process_launched_at_utc": null,
+        "python_version": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+        "quit_on_end": true,
+        "seed_policy": {
+          "ramp_flow_rng_independence_policy": "independent_generator_per_strategy_same_seed",
+          "replication_policy": {
+            "mode": "single_paired_seed",
+            "replication_count": 1
+          },
+          "sumo_seed_reset_each_hour": true
+        },
+        "session_ended_at_utc": null,
+        "session_start_attempted_at_utc": null,
+        "session_started_at_utc": null,
+        "simulation_end_time_seconds": null,
+        "simulation_start_time_seconds": null,
+        "source_revision": null,
+        "start_simulation": true,
+        "suite_id": "suite_35125207f489",
+        "sumo_seed_context_mismatch": false,
+        "sumo_version": null,
+        "traci_version": null
+      },
+      {
+        "checkpoint_path": null,
+        "checkpoint_seed": null,
+        "checkpoint_sha256": null,
+        "cleanup_attempt_ended_at_utc": null,
+        "cleanup_closed": false,
+        "command_argv": null,
+        "controller_id": "fixed_vsl_100",
+        "controller_type": "fixed_vsl",
+        "effective_random_seeds": {
+          "ramp_flow_solver_seed": 42,
+          "sumo_seed": null
+        },
+        "evaluation_session_id": "fixed_vsl_100_run:hour_20",
+        "framework_version": null,
+        "hour_index": 20,
+        "process_exit_code": null,
+        "process_launched_at_utc": null,
+        "python_version": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+        "quit_on_end": true,
+        "seed_policy": {
+          "ramp_flow_rng_independence_policy": "independent_generator_per_strategy_same_seed",
+          "replication_policy": {
+            "mode": "single_paired_seed",
+            "replication_count": 1
+          },
+          "sumo_seed_reset_each_hour": true
+        },
+        "session_ended_at_utc": null,
+        "session_start_attempted_at_utc": null,
+        "session_started_at_utc": null,
+        "simulation_end_time_seconds": null,
+        "simulation_start_time_seconds": null,
+        "source_revision": null,
+        "start_simulation": true,
+        "suite_id": "suite_35125207f489",
+        "sumo_seed_context_mismatch": false,
+        "sumo_version": null,
+        "traci_version": null
+      },
+      {
+        "checkpoint_path": null,
+        "checkpoint_seed": null,
+        "checkpoint_sha256": null,
+        "cleanup_attempt_ended_at_utc": null,
+        "cleanup_closed": false,
+        "command_argv": null,
+        "controller_id": "fixed_vsl_100",
+        "controller_type": "fixed_vsl",
+        "effective_random_seeds": {
+          "ramp_flow_solver_seed": 42,
+          "sumo_seed": null
+        },
+        "evaluation_session_id": "fixed_vsl_100_run:hour_21",
+        "framework_version": null,
+        "hour_index": 21,
+        "process_exit_code": null,
+        "process_launched_at_utc": null,
+        "python_version": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+        "quit_on_end": true,
+        "seed_policy": {
+          "ramp_flow_rng_independence_policy": "independent_generator_per_strategy_same_seed",
+          "replication_policy": {
+            "mode": "single_paired_seed",
+            "replication_count": 1
+          },
+          "sumo_seed_reset_each_hour": true
+        },
+        "session_ended_at_utc": null,
+        "session_start_attempted_at_utc": null,
+        "session_started_at_utc": null,
+        "simulation_end_time_seconds": null,
+        "simulation_start_time_seconds": null,
+        "source_revision": null,
+        "start_simulation": true,
+        "suite_id": "suite_35125207f489",
+        "sumo_seed_context_mismatch": false,
+        "sumo_version": null,
+        "traci_version": null
+      },
+      {
+        "checkpoint_path": null,
+        "checkpoint_seed": null,
+        "checkpoint_sha256": null,
+        "cleanup_attempt_ended_at_utc": null,
+        "cleanup_closed": false,
+        "command_argv": null,
+        "controller_id": "fixed_vsl_100",
+        "controller_type": "fixed_vsl",
+        "effective_random_seeds": {
+          "ramp_flow_solver_seed": 42,
+          "sumo_seed": null
+        },
+        "evaluation_session_id": "fixed_vsl_100_run:hour_22",
+        "framework_version": null,
+        "hour_index": 22,
+        "process_exit_code": null,
+        "process_launched_at_utc": null,
+        "python_version": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+        "quit_on_end": true,
+        "seed_policy": {
+          "ramp_flow_rng_independence_policy": "independent_generator_per_strategy_same_seed",
+          "replication_policy": {
+            "mode": "single_paired_seed",
+            "replication_count": 1
+          },
+          "sumo_seed_reset_each_hour": true
+        },
+        "session_ended_at_utc": null,
+        "session_start_attempted_at_utc": null,
+        "session_started_at_utc": null,
+        "simulation_end_time_seconds": null,
+        "simulation_start_time_seconds": null,
+        "source_revision": null,
+        "start_simulation": true,
+        "suite_id": "suite_35125207f489",
+        "sumo_seed_context_mismatch": false,
+        "sumo_version": null,
+        "traci_version": null
+      },
+      {
+        "checkpoint_path": null,
+        "checkpoint_seed": null,
+        "checkpoint_sha256": null,
+        "cleanup_attempt_ended_at_utc": null,
+        "cleanup_closed": false,
+        "command_argv": null,
+        "controller_id": "fixed_vsl_100",
+        "controller_type": "fixed_vsl",
+        "effective_random_seeds": {
+          "ramp_flow_solver_seed": 42,
+          "sumo_seed": null
+        },
+        "evaluation_session_id": "fixed_vsl_100_run:hour_23",
+        "framework_version": null,
+        "hour_index": 23,
+        "process_exit_code": null,
+        "process_launched_at_utc": null,
+        "python_version": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+        "quit_on_end": true,
+        "seed_policy": {
+          "ramp_flow_rng_independence_policy": "independent_generator_per_strategy_same_seed",
+          "replication_policy": {
+            "mode": "single_paired_seed",
+            "replication_count": 1
+          },
+          "sumo_seed_reset_each_hour": true
+        },
+        "session_ended_at_utc": null,
+        "session_start_attempted_at_utc": null,
+        "session_started_at_utc": null,
+        "simulation_end_time_seconds": null,
+        "simulation_start_time_seconds": null,
+        "source_revision": null,
+        "start_simulation": true,
+        "suite_id": "suite_35125207f489",
+        "sumo_seed_context_mismatch": false,
+        "sumo_version": null,
+        "traci_version": null
+      },
+      {
+        "checkpoint_path": null,
+        "checkpoint_seed": null,
+        "checkpoint_sha256": null,
+        "cleanup_attempt_ended_at_utc": "2026-12-10T10:51:14.078124+00:00",
+        "cleanup_closed": true,
+        "command_argv": [
+          "C:\\Program Files (x86)\\Eclipse\\Sumo\\bin\\sumo.exe",
+          "-c",
+          "C:\\Users\\bhara\\AppData\\Local\\Temp\\dtgm_suite_35125207f489_1796887144\\sessions\\fixed_vsl_100_1a56771c11\\fixed_vsl_100_run\\hour_00\\evaluation.sumocfg",
+          "--seed",
+          "28815",
+          "--start",
+          "--quit-on-end",
+          "--remote-port",
+          "5305"
+        ],
+        "controller_id": "fixed_vsl_100",
+        "controller_type": "fixed_vsl",
+        "effective_random_seeds": {
+          "ramp_flow_solver_seed": 42,
+          "sumo_seed": 28815
+        },
+        "evaluation_session_id": "fixed_vsl_100_run:hour_00",
+        "framework_version": null,
+        "hour_index": 0,
+        "process_exit_code": 1,
+        "process_launched_at_utc": "2026-12-10T10:50:00.504823+00:00",
+        "python_version": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+        "quit_on_end": true,
+        "seed_policy": {
+          "ramp_flow_rng_independence_policy": "independent_generator_per_strategy_same_seed",
+          "replication_policy": {
+            "mode": "single_paired_seed",
+            "replication_count": 1
+          },
+          "sumo_seed_reset_each_hour": true
+        },
+        "session_ended_at_utc": "2026-12-10T10:51:14.078124+00:00",
+        "session_start_attempted_at_utc": "2026-12-10T10:50:00.337321+00:00",
+        "session_started_at_utc": "2026-12-10T10:50:02.101506+00:00",
+        "simulation_end_time_seconds": 3600.0,
+        "simulation_start_time_seconds": 0.0,
+        "source_revision": null,
+        "start_simulation": true,
+        "suite_id": "suite_35125207f489",
+        "sumo_seed_context_mismatch": false,
+        "sumo_version": "SUMO 1.27.1",
+        "traci_version": "0.0.0"
+      },
+      {
+        "checkpoint_path": null,
+        "checkpoint_seed": null,
+        "checkpoint_sha256": null,
+        "cleanup_attempt_ended_at_utc": "2026-12-10T10:52:28.518363+00:00",
+        "cleanup_closed": true,
+        "command_argv": [
+          "C:\\Program Files (x86)\\Eclipse\\Sumo\\bin\\sumo.exe",
+          "-c",
+          "C:\\Users\\bhara\\AppData\\Local\\Temp\\dtgm_suite_35125207f489_1796887144\\sessions\\fixed_vsl_100_1a56771c11\\fixed_vsl_100_run\\hour_01\\evaluation.sumocfg",
+          "--seed",
+          "28815",
+          "--start",
+          "--quit-on-end",
+          "--remote-port",
+          "13014"
+        ],
+        "controller_id": "fixed_vsl_100",
+        "controller_type": "fixed_vsl",
+        "effective_random_seeds": {
+          "ramp_flow_solver_seed": 42,
+          "sumo_seed": 28815
+        },
+        "evaluation_session_id": "fixed_vsl_100_run:hour_01",
+        "framework_version": null,
+        "hour_index": 1,
+        "process_exit_code": 1,
+        "process_launched_at_utc": "2026-12-10T10:51:14.203982+00:00",
+        "python_version": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+        "quit_on_end": true,
+        "seed_policy": {
+          "ramp_flow_rng_independence_policy": "independent_generator_per_strategy_same_seed",
+          "replication_policy": {
+            "mode": "single_paired_seed",
+            "replication_count": 1
+          },
+          "sumo_seed_reset_each_hour": true
+        },
+        "session_ended_at_utc": "2026-12-10T10:52:28.518363+00:00",
+        "session_start_attempted_at_utc": "2026-12-10T10:51:14.133792+00:00",
+        "session_started_at_utc": "2026-12-10T10:51:15.798484+00:00",
+        "simulation_end_time_seconds": 3600.0,
+        "simulation_start_time_seconds": 0.0,
+        "source_revision": null,
+        "start_simulation": true,
+        "suite_id": "suite_35125207f489",
+        "sumo_seed_context_mismatch": false,
+        "sumo_version": "SUMO 1.27.1",
+        "traci_version": "0.0.0"
+      },
+      {
+        "checkpoint_path": null,
+        "checkpoint_seed": null,
+        "checkpoint_sha256": null,
+        "cleanup_attempt_ended_at_utc": "2026-12-10T10:53:39.929994+00:00",
+        "cleanup_closed": true,
+        "command_argv": [
+          "C:\\Program Files (x86)\\Eclipse\\Sumo\\bin\\sumo.exe",
+          "-c",
+          "C:\\Users\\bhara\\AppData\\Local\\Temp\\dtgm_suite_35125207f489_1796887144\\sessions\\fixed_vsl_100_1a56771c11\\fixed_vsl_100_run\\hour_02\\evaluation.sumocfg",
+          "--seed",
+          "28815",
+          "--start",
+          "--quit-on-end",
+          "--remote-port",
+          "12019"
+        ],
+        "controller_id": "fixed_vsl_100",
+        "controller_type": "fixed_vsl",
+        "effective_random_seeds": {
+          "ramp_flow_solver_seed": 42,
+          "sumo_seed": 28815
+        },
+        "evaluation_session_id": "fixed_vsl_100_run:hour_02",
+        "framework_version": null,
+        "hour_index": 2,
+        "process_exit_code": 1,
+        "process_launched_at_utc": "2026-12-10T10:52:28.645873+00:00",
+        "python_version": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+        "quit_on_end": true,
+        "seed_policy": {
+          "ramp_flow_rng_independence_policy": "independent_generator_per_strategy_same_seed",
+          "replication_policy": {
+            "mode": "single_paired_seed",
+            "replication_count": 1
+          },
+          "sumo_seed_reset_each_hour": true
+        },
+        "session_ended_at_utc": "2026-12-10T10:53:39.929994+00:00",
+        "session_start_attempted_at_utc": "2026-12-10T10:52:28.577422+00:00",
+        "session_started_at_utc": "2026-12-10T10:52:30.239738+00:00",
+        "simulation_end_time_seconds": 3600.0,
+        "simulation_start_time_seconds": 0.0,
+        "source_revision": null,
+        "start_simulation": true,
+        "suite_id": "suite_35125207f489",
+        "sumo_seed_context_mismatch": false,
+        "sumo_version": "SUMO 1.27.1",
+        "traci_version": "0.0.0"
+      },
+      {
+        "checkpoint_path": null,
+        "checkpoint_seed": null,
+        "checkpoint_sha256": null,
+        "cleanup_attempt_ended_at_utc": "2026-12-10T10:54:46.923520+00:00",
+        "cleanup_closed": true,
+        "command_argv": [
+          "C:\\Program Files (x86)\\Eclipse\\Sumo\\bin\\sumo.exe",
+          "-c",
+          "C:\\Users\\bhara\\AppData\\Local\\Temp\\dtgm_suite_35125207f489_1796887144\\sessions\\fixed_vsl_100_1a56771c11\\fixed_vsl_100_run\\hour_03\\evaluation.sumocfg",
+          "--seed",
+          "28815",
+          "--start",
+          "--quit-on-end",
+          "--remote-port",
+          "13475"
+        ],
+        "controller_id": "fixed_vsl_100",
+        "controller_type": "fixed_vsl",
+        "effective_random_seeds": {
+          "ramp_flow_solver_seed": 42,
+          "sumo_seed": 28815
+        },
+        "evaluation_session_id": "fixed_vsl_100_run:hour_03",
+        "framework_version": null,
+        "hour_index": 3,
+        "process_exit_code": 1,
+        "process_launched_at_utc": "2026-12-10T10:53:40.130558+00:00",
+        "python_version": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+        "quit_on_end": true,
+        "seed_policy": {
+          "ramp_flow_rng_independence_policy": "independent_generator_per_strategy_same_seed",
+          "replication_policy": {
+            "mode": "single_paired_seed",
+            "replication_count": 1
+          },
+          "sumo_seed_reset_each_hour": true
+        },
+        "session_ended_at_utc": "2026-12-10T10:54:46.923520+00:00",
+        "session_start_attempted_at_utc": "2026-12-10T10:53:39.967338+00:00",
+        "session_started_at_utc": "2026-12-10T10:53:41.737367+00:00",
+        "simulation_end_time_seconds": 3600.0,
+        "simulation_start_time_seconds": 0.0,
+        "source_revision": null,
+        "start_simulation": true,
+        "suite_id": "suite_35125207f489",
+        "sumo_seed_context_mismatch": false,
+        "sumo_version": "SUMO 1.27.1",
+        "traci_version": "0.0.0"
+      },
+      {
+        "checkpoint_path": null,
+        "checkpoint_seed": null,
+        "checkpoint_sha256": null,
+        "cleanup_attempt_ended_at_utc": "2026-12-10T10:55:52.520913+00:00",
+        "cleanup_closed": true,
+        "command_argv": [
+          "C:\\Program Files (x86)\\Eclipse\\Sumo\\bin\\sumo.exe",
+          "-c",
+          "C:\\Users\\bhara\\AppData\\Local\\Temp\\dtgm_suite_35125207f489_1796887144\\sessions\\fixed_vsl_100_1a56771c11\\fixed_vsl_100_run\\hour_04\\evaluation.sumocfg",
+          "--seed",
+          "28815",
+          "--start",
+          "--quit-on-end",
+          "--remote-port",
+          "6357"
+        ],
+        "controller_id": "fixed_vsl_100",
+        "controller_type": "fixed_vsl",
+        "effective_random_seeds": {
+          "ramp_flow_solver_seed": 42,
+          "sumo_seed": 28815
+        },
+        "evaluation_session_id": "fixed_vsl_100_run:hour_04",
+        "framework_version": null,
+        "hour_index": 4,
+        "process_exit_code": 1,
+        "process_launched_at_utc": "2026-12-10T10:54:47.060261+00:00",
+        "python_version": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+        "quit_on_end": true,
+        "seed_policy": {
+          "ramp_flow_rng_independence_policy": "independent_generator_per_strategy_same_seed",
+          "replication_policy": {
+            "mode": "single_paired_seed",
+            "replication_count": 1
+          },
+          "sumo_seed_reset_each_hour": true
+        },
+        "session_ended_at_utc": "2026-12-10T10:55:52.520913+00:00",
+        "session_start_attempted_at_utc": "2026-12-10T10:54:46.978817+00:00",
+        "session_started_at_utc": "2026-12-10T10:54:48.649339+00:00",
+        "simulation_end_time_seconds": 3600.0,
+        "simulation_start_time_seconds": 0.0,
+        "source_revision": null,
+        "start_simulation": true,
+        "suite_id": "suite_35125207f489",
+        "sumo_seed_context_mismatch": false,
+        "sumo_version": "SUMO 1.27.1",
+        "traci_version": "0.0.0"
+      },
+      {
+        "checkpoint_path": null,
+        "checkpoint_seed": null,
+        "checkpoint_sha256": null,
+        "cleanup_attempt_ended_at_utc": "2026-12-10T10:56:59.217761+00:00",
+        "cleanup_closed": true,
+        "command_argv": [
+          "C:\\Program Files (x86)\\Eclipse\\Sumo\\bin\\sumo.exe",
+          "-c",
+          "C:\\Users\\bhara\\AppData\\Local\\Temp\\dtgm_suite_35125207f489_1796887144\\sessions\\fixed_vsl_100_1a56771c11\\fixed_vsl_100_run\\hour_05\\evaluation.sumocfg",
+          "--seed",
+          "28815",
+          "--start",
+          "--quit-on-end",
+          "--remote-port",
+          "7312"
+        ],
+        "controller_id": "fixed_vsl_100",
+        "controller_type": "fixed_vsl",
+        "effective_random_seeds": {
+          "ramp_flow_solver_seed": 42,
+          "sumo_seed": 28815
+        },
+        "evaluation_session_id": "fixed_vsl_100_run:hour_05",
+        "framework_version": null,
+        "hour_index": 5,
+        "process_exit_code": 1,
+        "process_launched_at_utc": "2026-12-10T10:55:52.645153+00:00",
+        "python_version": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+        "quit_on_end": true,
+        "seed_policy": {
+          "ramp_flow_rng_independence_policy": "independent_generator_per_strategy_same_seed",
+          "replication_policy": {
+            "mode": "single_paired_seed",
+            "replication_count": 1
+          },
+          "sumo_seed_reset_each_hour": true
+        },
+        "session_ended_at_utc": "2026-12-10T10:56:59.217761+00:00",
+        "session_start_attempted_at_utc": "2026-12-10T10:55:52.566716+00:00",
+        "session_started_at_utc": "2026-12-10T10:55:54.281988+00:00",
+        "simulation_end_time_seconds": 3600.0,
+        "simulation_start_time_seconds": 0.0,
+        "source_revision": null,
+        "start_simulation": true,
+        "suite_id": "suite_35125207f489",
+        "sumo_seed_context_mismatch": false,
+        "sumo_version": "SUMO 1.27.1",
+        "traci_version": "0.0.0"
+      },
+      {
+        "checkpoint_path": null,
+        "checkpoint_seed": null,
+        "checkpoint_sha256": null,
+        "cleanup_attempt_ended_at_utc": "2026-12-10T10:58:03.717947+00:00",
+        "cleanup_closed": true,
+        "command_argv": [
+          "C:\\Program Files (x86)\\Eclipse\\Sumo\\bin\\sumo.exe",
+          "-c",
+          "C:\\Users\\bhara\\AppData\\Local\\Temp\\dtgm_suite_35125207f489_1796887144\\sessions\\fixed_vsl_100_1a56771c11\\fixed_vsl_100_run\\hour_06\\evaluation.sumocfg",
+          "--seed",
+          "28815",
+          "--start",
+          "--quit-on-end",
+          "--remote-port",
+          "4116"
+        ],
+        "controller_id": "fixed_vsl_100",
+        "controller_type": "fixed_vsl",
+        "effective_random_seeds": {
+          "ramp_flow_solver_seed": 42,
+          "sumo_seed": 28815
+        },
+        "evaluation_session_id": "fixed_vsl_100_run:hour_06",
+        "framework_version": null,
+        "hour_index": 6,
+        "process_exit_code": 1,
+        "process_launched_at_utc": "2026-12-10T10:56:59.431277+00:00",
+        "python_version": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+        "quit_on_end": true,
+        "seed_policy": {
+          "ramp_flow_rng_independence_policy": "independent_generator_per_strategy_same_seed",
+          "replication_policy": {
+            "mode": "single_paired_seed",
+            "replication_count": 1
+          },
+          "sumo_seed_reset_each_hour": true
+        },
+        "session_ended_at_utc": "2026-12-10T10:58:03.717947+00:00",
+        "session_start_attempted_at_utc": "2026-12-10T10:56:59.275589+00:00",
+        "session_started_at_utc": "2026-12-10T10:57:01.046173+00:00",
+        "simulation_end_time_seconds": 3600.0,
+        "simulation_start_time_seconds": 0.0,
+        "source_revision": null,
+        "start_simulation": true,
+        "suite_id": "suite_35125207f489",
+        "sumo_seed_context_mismatch": false,
+        "sumo_version": "SUMO 1.27.1",
+        "traci_version": "0.0.0"
+      },
+      {
+        "checkpoint_path": null,
+        "checkpoint_seed": null,
+        "checkpoint_sha256": null,
+        "cleanup_attempt_ended_at_utc": "2026-12-10T10:59:05.537998+00:00",
+        "cleanup_closed": true,
+        "command_argv": [
+          "C:\\Program Files (x86)\\Eclipse\\Sumo\\bin\\sumo.exe",
+          "-c",
+          "C:\\Users\\bhara\\AppData\\Local\\Temp\\dtgm_suite_35125207f489_1796887144\\sessions\\fixed_vsl_100_1a56771c11\\fixed_vsl_100_run\\hour_07\\evaluation.sumocfg",
+          "--seed",
+          "28815",
+          "--start",
+          "--quit-on-end",
+          "--remote-port",
+          "14311"
+        ],
+        "controller_id": "fixed_vsl_100",
+        "controller_type": "fixed_vsl",
+        "effective_random_seeds": {
+          "ramp_flow_solver_seed": 42,
+          "sumo_seed": 28815
+        },
+        "evaluation_session_id": "fixed_vsl_100_run:hour_07",
+        "framework_version": null,
+        "hour_index": 7,
+        "process_exit_code": 1,
+        "process_launched_at_utc": "2026-12-10T10:58:03.842192+00:00",
+        "python_version": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+        "quit_on_end": true,
+        "seed_policy": {
+          "ramp_flow_rng_independence_policy": "independent_generator_per_strategy_same_seed",
+          "replication_policy": {
+            "mode": "single_paired_seed",
+            "replication_count": 1
+          },
+          "sumo_seed_reset_each_hour": true
+        },
+        "session_ended_at_utc": "2026-12-10T10:59:05.537998+00:00",
+        "session_start_attempted_at_utc": "2026-12-10T10:58:03.776677+00:00",
+        "session_started_at_utc": "2026-12-10T10:58:05.451058+00:00",
+        "simulation_end_time_seconds": 3600.0,
+        "simulation_start_time_seconds": 0.0,
+        "source_revision": null,
+        "start_simulation": true,
+        "suite_id": "suite_35125207f489",
+        "sumo_seed_context_mismatch": false,
+        "sumo_version": "SUMO 1.27.1",
+        "traci_version": "0.0.0"
+      },
+      {
+        "checkpoint_path": null,
+        "checkpoint_seed": null,
+        "checkpoint_sha256": null,
+        "cleanup_attempt_ended_at_utc": "2026-12-10T11:00:06.551243+00:00",
+        "cleanup_closed": true,
+        "command_argv": [
+          "C:\\Program Files (x86)\\Eclipse\\Sumo\\bin\\sumo.exe",
+          "-c",
+          "C:\\Users\\bhara\\AppData\\Local\\Temp\\dtgm_suite_35125207f489_1796887144\\sessions\\fixed_vsl_100_1a56771c11\\fixed_vsl_100_run\\hour_08\\evaluation.sumocfg",
+          "--seed",
+          "28815",
+          "--start",
+          "--quit-on-end",
+          "--remote-port",
+          "5000"
+        ],
+        "controller_id": "fixed_vsl_100",
+        "controller_type": "fixed_vsl",
+        "effective_random_seeds": {
+          "ramp_flow_solver_seed": 42,
+          "sumo_seed": 28815
+        },
+        "evaluation_session_id": "fixed_vsl_100_run:hour_08",
+        "framework_version": null,
+        "hour_index": 8,
+        "process_exit_code": 1,
+        "process_launched_at_utc": "2026-12-10T10:59:05.678027+00:00",
+        "python_version": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+        "quit_on_end": true,
+        "seed_policy": {
+          "ramp_flow_rng_independence_policy": "independent_generator_per_strategy_same_seed",
+          "replication_policy": {
+            "mode": "single_paired_seed",
+            "replication_count": 1
+          },
+          "sumo_seed_reset_each_hour": true
+        },
+        "session_ended_at_utc": "2026-12-10T11:00:06.551243+00:00",
+        "session_start_attempted_at_utc": "2026-12-10T10:59:05.599992+00:00",
+        "session_started_at_utc": "2026-12-10T10:59:07.281776+00:00",
+        "simulation_end_time_seconds": 3600.0,
+        "simulation_start_time_seconds": 0.0,
+        "source_revision": null,
+        "start_simulation": true,
+        "suite_id": "suite_35125207f489",
+        "sumo_seed_context_mismatch": false,
+        "sumo_version": "SUMO 1.27.1",
+        "traci_version": "0.0.0"
+      },
+      {
+        "checkpoint_path": null,
+        "checkpoint_seed": null,
+        "checkpoint_sha256": null,
+        "cleanup_attempt_ended_at_utc": "2026-12-10T11:01:06.496307+00:00",
+        "cleanup_closed": true,
+        "command_argv": [
+          "C:\\Program Files (x86)\\Eclipse\\Sumo\\bin\\sumo.exe",
+          "-c",
+          "C:\\Users\\bhara\\AppData\\Local\\Temp\\dtgm_suite_35125207f489_1796887144\\sessions\\fixed_vsl_100_1a56771c11\\fixed_vsl_100_run\\hour_09\\evaluation.sumocfg",
+          "--seed",
+          "28815",
+          "--start",
+          "--quit-on-end",
+          "--remote-port",
+          "8354"
+        ],
+        "controller_id": "fixed_vsl_100",
+        "controller_type": "fixed_vsl",
+        "effective_random_seeds": {
+          "ramp_flow_solver_seed": 42,
+          "sumo_seed": 28815
+        },
+        "evaluation_session_id": "fixed_vsl_100_run:hour_09",
+        "framework_version": null,
+        "hour_index": 9,
+        "process_exit_code": 1,
+        "process_launched_at_utc": "2026-12-10T11:00:06.785664+00:00",
+        "python_version": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+        "quit_on_end": true,
+        "seed_policy": {
+          "ramp_flow_rng_independence_policy": "independent_generator_per_strategy_same_seed",
+          "replication_policy": {
+            "mode": "single_paired_seed",
+            "replication_count": 1
+          },
+          "sumo_seed_reset_each_hour": true
+        },
+        "session_ended_at_utc": "2026-12-10T11:01:06.496307+00:00",
+        "session_start_attempted_at_utc": "2026-12-10T11:00:06.607405+00:00",
+        "session_started_at_utc": "2026-12-10T11:00:08.391905+00:00",
+        "simulation_end_time_seconds": 3600.0,
+        "simulation_start_time_seconds": 0.0,
+        "source_revision": null,
+        "start_simulation": true,
+        "suite_id": "suite_35125207f489",
+        "sumo_seed_context_mismatch": false,
+        "sumo_version": "SUMO 1.27.1",
+        "traci_version": "0.0.0"
+      },
+      {
+        "checkpoint_path": null,
+        "checkpoint_seed": null,
+        "checkpoint_sha256": null,
+        "cleanup_attempt_ended_at_utc": "2026-12-10T11:02:07.196433+00:00",
+        "cleanup_closed": true,
+        "command_argv": [
+          "C:\\Program Files (x86)\\Eclipse\\Sumo\\bin\\sumo.exe",
+          "-c",
+          "C:\\Users\\bhara\\AppData\\Local\\Temp\\dtgm_suite_35125207f489_1796887144\\sessions\\fixed_vsl_100_1a56771c11\\fixed_vsl_100_run\\hour_10\\evaluation.sumocfg",
+          "--seed",
+          "28815",
+          "--start",
+          "--quit-on-end",
+          "--remote-port",
+          "3794"
+        ],
+        "controller_id": "fixed_vsl_100",
+        "controller_type": "fixed_vsl",
+        "effective_random_seeds": {
+          "ramp_flow_solver_seed": 42,
+          "sumo_seed": 28815
+        },
+        "evaluation_session_id": "fixed_vsl_100_run:hour_10",
+        "framework_version": null,
+        "hour_index": 10,
+        "process_exit_code": 1,
+        "process_launched_at_utc": "2026-12-10T11:01:06.607134+00:00",
+        "python_version": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+        "quit_on_end": true,
+        "seed_policy": {
+          "ramp_flow_rng_independence_policy": "independent_generator_per_strategy_same_seed",
+          "replication_policy": {
+            "mode": "single_paired_seed",
+            "replication_count": 1
+          },
+          "sumo_seed_reset_each_hour": true
+        },
+        "session_ended_at_utc": "2026-12-10T11:02:07.196433+00:00",
+        "session_start_attempted_at_utc": "2026-12-10T11:01:06.537261+00:00",
+        "session_started_at_utc": "2026-12-10T11:01:08.240776+00:00",
+        "simulation_end_time_seconds": 3600.0,
+        "simulation_start_time_seconds": 0.0,
+        "source_revision": null,
+        "start_simulation": true,
+        "suite_id": "suite_35125207f489",
+        "sumo_seed_context_mismatch": false,
+        "sumo_version": "SUMO 1.27.1",
+        "traci_version": "0.0.0"
+      },
+      {
+        "checkpoint_path": null,
+        "checkpoint_seed": null,
+        "checkpoint_sha256": null,
+        "cleanup_attempt_ended_at_utc": "2026-12-10T11:03:54.443380+00:00",
+        "cleanup_closed": true,
+        "command_argv": [
+          "C:\\Program Files (x86)\\Eclipse\\Sumo\\bin\\sumo.exe",
+          "-c",
+          "C:\\Users\\bhara\\AppData\\Local\\Temp\\dtgm_suite_35125207f489_1796887144\\sessions\\fixed_vsl_100_1a56771c11\\fixed_vsl_100_run\\hour_11\\evaluation.sumocfg",
+          "--seed",
+          "28815",
+          "--start",
+          "--quit-on-end",
+          "--remote-port",
+          "14666"
+        ],
+        "controller_id": "fixed_vsl_100",
+        "controller_type": "fixed_vsl",
+        "effective_random_seeds": {
+          "ramp_flow_solver_seed": 42,
+          "sumo_seed": 28815
+        },
+        "evaluation_session_id": "fixed_vsl_100_run:hour_11",
+        "framework_version": null,
+        "hour_index": 11,
+        "process_exit_code": 1,
+        "process_launched_at_utc": "2026-12-10T11:02:07.314600+00:00",
+        "python_version": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+        "quit_on_end": true,
+        "seed_policy": {
+          "ramp_flow_rng_independence_policy": "independent_generator_per_strategy_same_seed",
+          "replication_policy": {
+            "mode": "single_paired_seed",
+            "replication_count": 1
+          },
+          "sumo_seed_reset_each_hour": true
+        },
+        "session_ended_at_utc": "2026-12-10T11:03:54.443380+00:00",
+        "session_start_attempted_at_utc": "2026-12-10T11:02:07.243525+00:00",
+        "session_started_at_utc": "2026-12-10T11:02:08.945067+00:00",
+        "simulation_end_time_seconds": 3600.0,
+        "simulation_start_time_seconds": 0.0,
+        "source_revision": null,
+        "start_simulation": true,
+        "suite_id": "suite_35125207f489",
+        "sumo_seed_context_mismatch": false,
+        "sumo_version": "SUMO 1.27.1",
+        "traci_version": "0.0.0"
+      },
+      {
+        "checkpoint_path": null,
+        "checkpoint_seed": null,
+        "checkpoint_sha256": null,
+        "cleanup_attempt_ended_at_utc": "2026-12-10T11:05:49.065647+00:00",
+        "cleanup_closed": true,
+        "command_argv": [
+          "C:\\Program Files (x86)\\Eclipse\\Sumo\\bin\\sumo.exe",
+          "-c",
+          "C:\\Users\\bhara\\AppData\\Local\\Temp\\dtgm_suite_35125207f489_1796887144\\sessions\\fixed_vsl_100_1a56771c11\\fixed_vsl_100_run\\hour_12\\evaluation.sumocfg",
+          "--seed",
+          "28815",
+          "--start",
+          "--quit-on-end",
+          "--remote-port",
+          "7618"
+        ],
+        "controller_id": "fixed_vsl_100",
+        "controller_type": "fixed_vsl",
+        "effective_random_seeds": {
+          "ramp_flow_solver_seed": 42,
+          "sumo_seed": 28815
+        },
+        "evaluation_session_id": "fixed_vsl_100_run:hour_12",
+        "framework_version": null,
+        "hour_index": 12,
+        "process_exit_code": 1,
+        "process_launched_at_utc": "2026-12-10T11:03:54.744441+00:00",
+        "python_version": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+        "quit_on_end": true,
+        "seed_policy": {
+          "ramp_flow_rng_independence_policy": "independent_generator_per_strategy_same_seed",
+          "replication_policy": {
+            "mode": "single_paired_seed",
+            "replication_count": 1
+          },
+          "sumo_seed_reset_each_hour": true
+        },
+        "session_ended_at_utc": "2026-12-10T11:05:49.065647+00:00",
+        "session_start_attempted_at_utc": "2026-12-10T11:03:54.526329+00:00",
+        "session_started_at_utc": "2026-12-10T11:03:57.152202+00:00",
+        "simulation_end_time_seconds": 3600.0,
+        "simulation_start_time_seconds": 0.0,
+        "source_revision": null,
+        "start_simulation": true,
+        "suite_id": "suite_35125207f489",
+        "sumo_seed_context_mismatch": false,
+        "sumo_version": "SUMO 1.27.1",
+        "traci_version": "0.0.0"
+      },
+      {
+        "checkpoint_path": null,
+        "checkpoint_seed": null,
+        "checkpoint_sha256": null,
+        "cleanup_attempt_ended_at_utc": "2026-12-10T11:06:59.245121+00:00",
+        "cleanup_closed": true,
+        "command_argv": [
+          "C:\\Program Files (x86)\\Eclipse\\Sumo\\bin\\sumo.exe",
+          "-c",
+          "C:\\Users\\bhara\\AppData\\Local\\Temp\\dtgm_suite_35125207f489_1796887144\\sessions\\fixed_vsl_100_1a56771c11\\fixed_vsl_100_run\\hour_13\\evaluation.sumocfg",
+          "--seed",
+          "28815",
+          "--start",
+          "--quit-on-end",
+          "--remote-port",
+          "2766"
+        ],
+        "controller_id": "fixed_vsl_100",
+        "controller_type": "fixed_vsl",
+        "effective_random_seeds": {
+          "ramp_flow_solver_seed": 42,
+          "sumo_seed": 28815
+        },
+        "evaluation_session_id": "fixed_vsl_100_run:hour_13",
+        "framework_version": null,
+        "hour_index": 13,
+        "process_exit_code": 1,
+        "process_launched_at_utc": "2026-12-10T11:05:49.198389+00:00",
+        "python_version": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+        "quit_on_end": true,
+        "seed_policy": {
+          "ramp_flow_rng_independence_policy": "independent_generator_per_strategy_same_seed",
+          "replication_policy": {
+            "mode": "single_paired_seed",
+            "replication_count": 1
+          },
+          "sumo_seed_reset_each_hour": true
+        },
+        "session_ended_at_utc": "2026-12-10T11:06:59.245121+00:00",
+        "session_start_attempted_at_utc": "2026-12-10T11:05:49.121669+00:00",
+        "session_started_at_utc": "2026-12-10T11:05:50.740779+00:00",
+        "simulation_end_time_seconds": 3600.0,
+        "simulation_start_time_seconds": 0.0,
+        "source_revision": null,
+        "start_simulation": true,
+        "suite_id": "suite_35125207f489",
+        "sumo_seed_context_mismatch": false,
+        "sumo_version": "SUMO 1.27.1",
+        "traci_version": "0.0.0"
+      },
+      {
+        "checkpoint_path": null,
+        "checkpoint_seed": null,
+        "checkpoint_sha256": null,
+        "cleanup_attempt_ended_at_utc": "2026-12-10T11:08:26.211117+00:00",
+        "cleanup_closed": true,
+        "command_argv": [
+          "C:\\Program Files (x86)\\Eclipse\\Sumo\\bin\\sumo.exe",
+          "-c",
+          "C:\\Users\\bhara\\AppData\\Local\\Temp\\dtgm_suite_35125207f489_1796887144\\sessions\\fixed_vsl_100_1a56771c11\\fixed_vsl_100_run\\hour_14\\evaluation.sumocfg",
+          "--seed",
+          "28815",
+          "--start",
+          "--quit-on-end",
+          "--remote-port",
+          "13637"
+        ],
+        "controller_id": "fixed_vsl_100",
+        "controller_type": "fixed_vsl",
+        "effective_random_seeds": {
+          "ramp_flow_solver_seed": 42,
+          "sumo_seed": 28815
+        },
+        "evaluation_session_id": "fixed_vsl_100_run:hour_14",
+        "framework_version": null,
+        "hour_index": 14,
+        "process_exit_code": 1,
+        "process_launched_at_utc": "2026-12-10T11:06:59.369861+00:00",
+        "python_version": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+        "quit_on_end": true,
+        "seed_policy": {
+          "ramp_flow_rng_independence_policy": "independent_generator_per_strategy_same_seed",
+          "replication_policy": {
+            "mode": "single_paired_seed",
+            "replication_count": 1
+          },
+          "sumo_seed_reset_each_hour": true
+        },
+        "session_ended_at_utc": "2026-12-10T11:08:26.211117+00:00",
+        "session_start_attempted_at_utc": "2026-12-10T11:06:59.299798+00:00",
+        "session_started_at_utc": "2026-12-10T11:07:00.976939+00:00",
+        "simulation_end_time_seconds": 3600.0,
+        "simulation_start_time_seconds": 0.0,
+        "source_revision": null,
+        "start_simulation": true,
+        "suite_id": "suite_35125207f489",
+        "sumo_seed_context_mismatch": false,
+        "sumo_version": "SUMO 1.27.1",
+        "traci_version": "0.0.0"
+      },
+      {
+        "checkpoint_path": null,
+        "checkpoint_seed": null,
+        "checkpoint_sha256": null,
+        "cleanup_attempt_ended_at_utc": "2026-12-10T11:12:33.358630+00:00",
+        "cleanup_closed": true,
+        "command_argv": [
+          "C:\\Program Files (x86)\\Eclipse\\Sumo\\bin\\sumo.exe",
+          "-c",
+          "C:\\Users\\bhara\\AppData\\Local\\Temp\\dtgm_suite_35125207f489_1796887144\\sessions\\fixed_vsl_100_1a56771c11\\fixed_vsl_100_run\\hour_15\\evaluation.sumocfg",
+          "--seed",
+          "28815",
+          "--start",
+          "--quit-on-end",
+          "--remote-port",
+          "2590"
+        ],
+        "controller_id": "fixed_vsl_100",
+        "controller_type": "fixed_vsl",
+        "effective_random_seeds": {
+          "ramp_flow_solver_seed": 42,
+          "sumo_seed": 28815
+        },
+        "evaluation_session_id": "fixed_vsl_100_run:hour_15",
+        "framework_version": null,
+        "hour_index": 15,
+        "process_exit_code": 1,
+        "process_launched_at_utc": "2026-12-10T11:08:27.034713+00:00",
+        "python_version": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+        "quit_on_end": true,
+        "seed_policy": {
+          "ramp_flow_rng_independence_policy": "independent_generator_per_strategy_same_seed",
+          "replication_policy": {
+            "mode": "single_paired_seed",
+            "replication_count": 1
+          },
+          "sumo_seed_reset_each_hour": true
+        },
+        "session_ended_at_utc": "2026-12-10T11:12:33.358630+00:00",
+        "session_start_attempted_at_utc": "2026-12-10T11:08:26.320394+00:00",
+        "session_started_at_utc": "2026-12-10T11:08:30.308705+00:00",
+        "simulation_end_time_seconds": 3600.0,
+        "simulation_start_time_seconds": 0.0,
+        "source_revision": null,
+        "start_simulation": true,
+        "suite_id": "suite_35125207f489",
+        "sumo_seed_context_mismatch": false,
+        "sumo_version": "SUMO 1.27.1",
+        "traci_version": "0.0.0"
+      },
+      {
+        "checkpoint_path": null,
+        "checkpoint_seed": null,
+        "checkpoint_sha256": null,
+        "cleanup_attempt_ended_at_utc": "2026-12-10T11:16:24.988293+00:00",
+        "cleanup_closed": true,
+        "command_argv": [
+          "C:\\Program Files (x86)\\Eclipse\\Sumo\\bin\\sumo.exe",
+          "-c",
+          "C:\\Users\\bhara\\AppData\\Local\\Temp\\dtgm_suite_35125207f489_1796887144\\sessions\\fixed_vsl_100_1a56771c11\\fixed_vsl_100_run\\hour_16\\evaluation.sumocfg",
+          "--seed",
+          "28815",
+          "--start",
+          "--quit-on-end",
+          "--remote-port",
+          "2149"
+        ],
+        "controller_id": "fixed_vsl_100",
+        "controller_type": "fixed_vsl",
+        "effective_random_seeds": {
+          "ramp_flow_solver_seed": 42,
+          "sumo_seed": 28815
+        },
+        "evaluation_session_id": "fixed_vsl_100_run:hour_16",
+        "framework_version": null,
+        "hour_index": 16,
+        "process_exit_code": 1,
+        "process_launched_at_utc": "2026-12-10T11:12:33.793709+00:00",
+        "python_version": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+        "quit_on_end": true,
+        "seed_policy": {
+          "ramp_flow_rng_independence_policy": "independent_generator_per_strategy_same_seed",
+          "replication_policy": {
+            "mode": "single_paired_seed",
+            "replication_count": 1
+          },
+          "sumo_seed_reset_each_hour": true
+        },
+        "session_ended_at_utc": "2026-12-10T11:16:24.988293+00:00",
+        "session_start_attempted_at_utc": "2026-12-10T11:12:33.583129+00:00",
+        "session_started_at_utc": "2026-12-10T11:12:37.218843+00:00",
+        "simulation_end_time_seconds": 3600.0,
+        "simulation_start_time_seconds": 0.0,
+        "source_revision": null,
+        "start_simulation": true,
+        "suite_id": "suite_35125207f489",
+        "sumo_seed_context_mismatch": false,
+        "sumo_version": "SUMO 1.27.1",
+        "traci_version": "0.0.0"
+      },
+      {
+        "checkpoint_path": null,
+        "checkpoint_seed": null,
+        "checkpoint_sha256": null,
+        "cleanup_attempt_ended_at_utc": "2026-12-10T11:20:12.659206+00:00",
+        "cleanup_closed": true,
+        "command_argv": [
+          "C:\\Program Files (x86)\\Eclipse\\Sumo\\bin\\sumo.exe",
+          "-c",
+          "C:\\Users\\bhara\\AppData\\Local\\Temp\\dtgm_suite_35125207f489_1796887144\\sessions\\fixed_vsl_100_1a56771c11\\fixed_vsl_100_run\\hour_17\\evaluation.sumocfg",
+          "--seed",
+          "28815",
+          "--start",
+          "--quit-on-end",
+          "--remote-port",
+          "6036"
+        ],
+        "controller_id": "fixed_vsl_100",
+        "controller_type": "fixed_vsl",
+        "effective_random_seeds": {
+          "ramp_flow_solver_seed": 42,
+          "sumo_seed": 28815
+        },
+        "evaluation_session_id": "fixed_vsl_100_run:hour_17",
+        "framework_version": null,
+        "hour_index": 17,
+        "process_exit_code": 1,
+        "process_launched_at_utc": "2026-12-10T11:16:25.356058+00:00",
+        "python_version": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+        "quit_on_end": true,
+        "seed_policy": {
+          "ramp_flow_rng_independence_policy": "independent_generator_per_strategy_same_seed",
+          "replication_policy": {
+            "mode": "single_paired_seed",
+            "replication_count": 1
+          },
+          "sumo_seed_reset_each_hour": true
+        },
+        "session_ended_at_utc": "2026-12-10T11:20:12.659206+00:00",
+        "session_start_attempted_at_utc": "2026-12-10T11:16:25.144444+00:00",
+        "session_started_at_utc": "2026-12-10T11:16:28.436111+00:00",
+        "simulation_end_time_seconds": 3600.0,
+        "simulation_start_time_seconds": 0.0,
+        "source_revision": null,
+        "start_simulation": true,
+        "suite_id": "suite_35125207f489",
+        "sumo_seed_context_mismatch": false,
+        "sumo_version": "SUMO 1.27.1",
+        "traci_version": "0.0.0"
+      },
+      {
+        "checkpoint_path": null,
+        "checkpoint_seed": null,
+        "checkpoint_sha256": null,
+        "cleanup_attempt_ended_at_utc": "2026-12-10T11:23:36.148539+00:00",
+        "cleanup_closed": true,
+        "command_argv": [
+          "C:\\Program Files (x86)\\Eclipse\\Sumo\\bin\\sumo.exe",
+          "-c",
+          "C:\\Users\\bhara\\AppData\\Local\\Temp\\dtgm_suite_35125207f489_1796887144\\sessions\\fixed_vsl_100_1a56771c11\\fixed_vsl_100_run\\hour_18\\evaluation.sumocfg",
+          "--seed",
+          "28815",
+          "--start",
+          "--quit-on-end",
+          "--remote-port",
+          "13908"
+        ],
+        "controller_id": "fixed_vsl_100",
+        "controller_type": "fixed_vsl",
+        "effective_random_seeds": {
+          "ramp_flow_solver_seed": 42,
+          "sumo_seed": 28815
+        },
+        "evaluation_session_id": "fixed_vsl_100_run:hour_18",
+        "framework_version": null,
+        "hour_index": 18,
+        "process_exit_code": 1,
+        "process_launched_at_utc": "2026-12-10T11:20:13.522454+00:00",
+        "python_version": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+        "quit_on_end": true,
+        "seed_policy": {
+          "ramp_flow_rng_independence_policy": "independent_generator_per_strategy_same_seed",
+          "replication_policy": {
+            "mode": "single_paired_seed",
+            "replication_count": 1
+          },
+          "sumo_seed_reset_each_hour": true
+        },
+        "session_ended_at_utc": "2026-12-10T11:23:36.148539+00:00",
+        "session_start_attempted_at_utc": "2026-12-10T11:20:12.787161+00:00",
+        "session_started_at_utc": "2026-12-10T11:20:16.776203+00:00",
+        "simulation_end_time_seconds": 3600.0,
+        "simulation_start_time_seconds": 0.0,
+        "source_revision": null,
+        "start_simulation": true,
+        "suite_id": "suite_35125207f489",
+        "sumo_seed_context_mismatch": false,
+        "sumo_version": "SUMO 1.27.1",
+        "traci_version": "0.0.0"
+      },
+      {
+        "checkpoint_path": null,
+        "checkpoint_seed": null,
+        "checkpoint_sha256": null,
+        "cleanup_attempt_ended_at_utc": "2026-12-10T11:24:45.337568+00:00",
+        "cleanup_closed": true,
+        "command_argv": [
+          "C:\\Program Files (x86)\\Eclipse\\Sumo\\bin\\sumo.exe",
+          "-c",
+          "C:\\Users\\bhara\\AppData\\Local\\Temp\\dtgm_suite_35125207f489_1796887144\\sessions\\fixed_vsl_100_1a56771c11\\fixed_vsl_100_run\\hour_19\\evaluation.sumocfg",
+          "--seed",
+          "28815",
+          "--start",
+          "--quit-on-end",
+          "--remote-port",
+          "2274"
+        ],
+        "controller_id": "fixed_vsl_100",
+        "controller_type": "fixed_vsl",
+        "effective_random_seeds": {
+          "ramp_flow_solver_seed": 42,
+          "sumo_seed": 28815
+        },
+        "evaluation_session_id": "fixed_vsl_100_run:hour_19",
+        "framework_version": null,
+        "hour_index": 19,
+        "process_exit_code": 1,
+        "process_launched_at_utc": "2026-12-10T11:23:36.284773+00:00",
+        "python_version": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+        "quit_on_end": true,
+        "seed_policy": {
+          "ramp_flow_rng_independence_policy": "independent_generator_per_strategy_same_seed",
+          "replication_policy": {
+            "mode": "single_paired_seed",
+            "replication_count": 1
+          },
+          "sumo_seed_reset_each_hour": true
+        },
+        "session_ended_at_utc": "2026-12-10T11:24:45.337568+00:00",
+        "session_start_attempted_at_utc": "2026-12-10T11:23:36.208995+00:00",
+        "session_started_at_utc": "2026-12-10T11:23:37.820633+00:00",
+        "simulation_end_time_seconds": 3600.0,
+        "simulation_start_time_seconds": 0.0,
+        "source_revision": null,
+        "start_simulation": true,
+        "suite_id": "suite_35125207f489",
+        "sumo_seed_context_mismatch": false,
+        "sumo_version": "SUMO 1.27.1",
+        "traci_version": "0.0.0"
+      },
+      {
+        "checkpoint_path": null,
+        "checkpoint_seed": null,
+        "checkpoint_sha256": null,
+        "cleanup_attempt_ended_at_utc": "2026-12-10T11:25:54.647127+00:00",
+        "cleanup_closed": true,
+        "command_argv": [
+          "C:\\Program Files (x86)\\Eclipse\\Sumo\\bin\\sumo.exe",
+          "-c",
+          "C:\\Users\\bhara\\AppData\\Local\\Temp\\dtgm_suite_35125207f489_1796887144\\sessions\\fixed_vsl_100_1a56771c11\\fixed_vsl_100_run\\hour_20\\evaluation.sumocfg",
+          "--seed",
+          "28815",
+          "--start",
+          "--quit-on-end",
+          "--remote-port",
+          "3054"
+        ],
+        "controller_id": "fixed_vsl_100",
+        "controller_type": "fixed_vsl",
+        "effective_random_seeds": {
+          "ramp_flow_solver_seed": 42,
+          "sumo_seed": 28815
+        },
+        "evaluation_session_id": "fixed_vsl_100_run:hour_20",
+        "framework_version": null,
+        "hour_index": 20,
+        "process_exit_code": 1,
+        "process_launched_at_utc": "2026-12-10T11:24:45.462824+00:00",
+        "python_version": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+        "quit_on_end": true,
+        "seed_policy": {
+          "ramp_flow_rng_independence_policy": "independent_generator_per_strategy_same_seed",
+          "replication_policy": {
+            "mode": "single_paired_seed",
+            "replication_count": 1
+          },
+          "sumo_seed_reset_each_hour": true
+        },
+        "session_ended_at_utc": "2026-12-10T11:25:54.647127+00:00",
+        "session_start_attempted_at_utc": "2026-12-10T11:24:45.397260+00:00",
+        "session_started_at_utc": "2026-12-10T11:24:46.983599+00:00",
+        "simulation_end_time_seconds": 3600.0,
+        "simulation_start_time_seconds": 0.0,
+        "source_revision": null,
+        "start_simulation": true,
+        "suite_id": "suite_35125207f489",
+        "sumo_seed_context_mismatch": false,
+        "sumo_version": "SUMO 1.27.1",
+        "traci_version": "0.0.0"
+      },
+      {
+        "checkpoint_path": null,
+        "checkpoint_seed": null,
+        "checkpoint_sha256": null,
+        "cleanup_attempt_ended_at_utc": "2026-12-10T11:27:04.817244+00:00",
+        "cleanup_closed": true,
+        "command_argv": [
+          "C:\\Program Files (x86)\\Eclipse\\Sumo\\bin\\sumo.exe",
+          "-c",
+          "C:\\Users\\bhara\\AppData\\Local\\Temp\\dtgm_suite_35125207f489_1796887144\\sessions\\fixed_vsl_100_1a56771c11\\fixed_vsl_100_run\\hour_21\\evaluation.sumocfg",
+          "--seed",
+          "28815",
+          "--start",
+          "--quit-on-end",
+          "--remote-port",
+          "6357"
+        ],
+        "controller_id": "fixed_vsl_100",
+        "controller_type": "fixed_vsl",
+        "effective_random_seeds": {
+          "ramp_flow_solver_seed": 42,
+          "sumo_seed": 28815
+        },
+        "evaluation_session_id": "fixed_vsl_100_run:hour_21",
+        "framework_version": null,
+        "hour_index": 21,
+        "process_exit_code": 1,
+        "process_launched_at_utc": "2026-12-10T11:25:54.761435+00:00",
+        "python_version": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+        "quit_on_end": true,
+        "seed_policy": {
+          "ramp_flow_rng_independence_policy": "independent_generator_per_strategy_same_seed",
+          "replication_policy": {
+            "mode": "single_paired_seed",
+            "replication_count": 1
+          },
+          "sumo_seed_reset_each_hour": true
+        },
+        "session_ended_at_utc": "2026-12-10T11:27:04.817244+00:00",
+        "session_start_attempted_at_utc": "2026-12-10T11:25:54.699747+00:00",
+        "session_started_at_utc": "2026-12-10T11:25:56.289330+00:00",
+        "simulation_end_time_seconds": 3600.0,
+        "simulation_start_time_seconds": 0.0,
+        "source_revision": null,
+        "start_simulation": true,
+        "suite_id": "suite_35125207f489",
+        "sumo_seed_context_mismatch": false,
+        "sumo_version": "SUMO 1.27.1",
+        "traci_version": "0.0.0"
+      },
+      {
+        "checkpoint_path": null,
+        "checkpoint_seed": null,
+        "checkpoint_sha256": null,
+        "cleanup_attempt_ended_at_utc": "2026-12-10T11:28:19.502879+00:00",
+        "cleanup_closed": true,
+        "command_argv": [
+          "C:\\Program Files (x86)\\Eclipse\\Sumo\\bin\\sumo.exe",
+          "-c",
+          "C:\\Users\\bhara\\AppData\\Local\\Temp\\dtgm_suite_35125207f489_1796887144\\sessions\\fixed_vsl_100_1a56771c11\\fixed_vsl_100_run\\hour_22\\evaluation.sumocfg",
+          "--seed",
+          "28815",
+          "--start",
+          "--quit-on-end",
+          "--remote-port",
+          "14685"
+        ],
+        "controller_id": "fixed_vsl_100",
+        "controller_type": "fixed_vsl",
+        "effective_random_seeds": {
+          "ramp_flow_solver_seed": 42,
+          "sumo_seed": 28815
+        },
+        "evaluation_session_id": "fixed_vsl_100_run:hour_22",
+        "framework_version": null,
+        "hour_index": 22,
+        "process_exit_code": 1,
+        "process_launched_at_utc": "2026-12-10T11:27:05.074305+00:00",
+        "python_version": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+        "quit_on_end": true,
+        "seed_policy": {
+          "ramp_flow_rng_independence_policy": "independent_generator_per_strategy_same_seed",
+          "replication_policy": {
+            "mode": "single_paired_seed",
+            "replication_count": 1
+          },
+          "sumo_seed_reset_each_hour": true
+        },
+        "session_ended_at_utc": "2026-12-10T11:28:19.502879+00:00",
+        "session_start_attempted_at_utc": "2026-12-10T11:27:04.995523+00:00",
+        "session_started_at_utc": "2026-12-10T11:27:06.618626+00:00",
+        "simulation_end_time_seconds": 3600.0,
+        "simulation_start_time_seconds": 0.0,
+        "source_revision": null,
+        "start_simulation": true,
+        "suite_id": "suite_35125207f489",
+        "sumo_seed_context_mismatch": false,
+        "sumo_version": "SUMO 1.27.1",
+        "traci_version": "0.0.0"
+      },
+      {
+        "checkpoint_path": null,
+        "checkpoint_seed": null,
+        "checkpoint_sha256": null,
+        "cleanup_attempt_ended_at_utc": "2026-12-10T11:29:37.410964+00:00",
+        "cleanup_closed": true,
+        "command_argv": [
+          "C:\\Program Files (x86)\\Eclipse\\Sumo\\bin\\sumo.exe",
+          "-c",
+          "C:\\Users\\bhara\\AppData\\Local\\Temp\\dtgm_suite_35125207f489_1796887144\\sessions\\fixed_vsl_100_1a56771c11\\fixed_vsl_100_run\\hour_23\\evaluation.sumocfg",
+          "--seed",
+          "28815",
+          "--start",
+          "--quit-on-end",
+          "--remote-port",
+          "5713"
+        ],
+        "controller_id": "fixed_vsl_100",
+        "controller_type": "fixed_vsl",
+        "effective_random_seeds": {
+          "ramp_flow_solver_seed": 42,
+          "sumo_seed": 28815
+        },
+        "evaluation_session_id": "fixed_vsl_100_run:hour_23",
+        "framework_version": null,
+        "hour_index": 23,
+        "process_exit_code": 1,
+        "process_launched_at_utc": "2026-12-10T11:28:19.646071+00:00",
+        "python_version": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+        "quit_on_end": true,
+        "seed_policy": {
+          "ramp_flow_rng_independence_policy": "independent_generator_per_strategy_same_seed",
+          "replication_policy": {
+            "mode": "single_paired_seed",
+            "replication_count": 1
+          },
+          "sumo_seed_reset_each_hour": true
+        },
+        "session_ended_at_utc": "2026-12-10T11:29:37.410964+00:00",
+        "session_start_attempted_at_utc": "2026-12-10T11:28:19.561660+00:00",
+        "session_started_at_utc": "2026-12-10T11:28:21.289119+00:00",
+        "simulation_end_time_seconds": 3600.0,
+        "simulation_start_time_seconds": 0.0,
+        "source_revision": null,
+        "start_simulation": true,
+        "suite_id": "suite_35125207f489",
+        "sumo_seed_context_mismatch": false,
+        "sumo_version": "SUMO 1.27.1",
+        "traci_version": "0.0.0"
+      }
+    ],
+    "suite_id": "suite_35125207f489"
+  },
+  "schema_semantics": {
+    "decision_events.csv": "One row per pre-step decision boundary. Simulation and decision time are equal and identify the start of the row's half-open demand interval. decision_index equals the global dataset row index. The observation is instantaneous for the initial DQN action and otherwise the engine's completed-interval decision observation. transition_reward belongs to the preceding transition identified by rewarded_dataset_row_index and rewarded_action_index; blank values mean unavailable/not applicable.",
+    "hourly_summary.csv": "One row per completed reporting hour. Metrics are arithmetic means of the hour's completed 60-second interval observations, except maximum_halting, which is the maximum of interval maxima.",
+    "interval_observations.csv": "One row per completed half-open 60-second demand interval. Traffic observation fields are engine-produced interval aggregates over its per-step observations; mean speed is averaged over samples with vehicles, or zero when there are none. occupancy_raw is not converted; interval_average_halting and interval_maximum_halting are separate measures."
+  },
+  "schema_version": 1,
+  "status": "completed",
+  "strategy_family": "fixed_vsl",
+  "strategy_id": "fixed_vsl_100",
+  "vsl_distribution": {
+    "100": 1440,
+    "120": 0,
+    "60": 0,
+    "80": 0
+  }
+}

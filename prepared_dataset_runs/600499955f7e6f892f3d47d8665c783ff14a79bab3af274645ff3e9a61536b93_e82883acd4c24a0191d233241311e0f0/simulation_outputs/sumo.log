@@ -1,0 +1,20 @@
+***Starting server on port 6841 ***
+Loading net-file from 'C:\Users\bhara\DTGM_Project\DTGM_Agent\SCENARIO-II\in/motorway_GE_edges_300m_x16.net.xml' ... done (31ms).
+Loading additional-files from 'C:\Users\bhara\DTGM_Project\DTGM_Agent\SCENARIO-II\in\add\vtype\vtype_distribution.add.xml' ... done (42ms).
+Loading additional-files from 'C:\Users\bhara\DTGM_Project\DTGM_Agent\SCENARIO-II\in\route\routesDistributions.rou.xml' ... done (8ms).
+Loading additional-files from 'C:\Users\bhara\DTGM_Project\DTGM_Agent\SCENARIO-II\in\flow\flows.flows.xml' ... done (7ms).
+Loading additional-files from 'C:\Users\bhara\DTGM_Project\DTGM_Agent\SCENARIO-II\prepared_dataset_runs\600499955f7e6f892f3d47d8665c783ff14a79bab3af274645ff3e9a61536b93_e82883acd4c24a0191d233241311e0f0\simulation_outputs\sumo_detectors_1.add.xml' ... done (25ms).
+Loading additional-files from 'C:\Users\bhara\DTGM_Project\DTGM_Agent\SCENARIO-II\in\add\cali\cali_E_NS_edge.add.xml' ... done (70ms).
+Loading additional-files from 'C:\Users\bhara\DTGM_Project\DTGM_Agent\SCENARIO-II\in\add\cali\cali_S_NE_edge.add.xml' ... done (74ms).
+Loading additional-files from 'C:\Users\bhara\DTGM_Project\DTGM_Agent\SCENARIO-II\in\add\cali\cali_N_ES_edge.add.xml' ... done (69ms).
+Loading additional-files from 'C:\Users\bhara\DTGM_Project\DTGM_Agent\SCENARIO-II\in\add\cali\cali_N_ES_onRamp1.add.xml' ... done (73ms).
+Loading additional-files from 'C:\Users\bhara\DTGM_Project\DTGM_Agent\SCENARIO-II\in\add\cali\cali_ES_N_onRamp1.add.xml' ... done (75ms).
+Loading additional-files from 'C:\Users\bhara\DTGM_Project\DTGM_Agent\SCENARIO-II\in\add\cali\cali_x15_E_onRamp.add.xml' ... done (79ms).
+Loading additional-files from 'C:\Users\bhara\DTGM_Project\DTGM_Agent\SCENARIO-II\in\add\cali\cali_x16_N_onRamp.add.xml' ... done (74ms).
+Loading additional-files from 'C:\Users\bhara\DTGM_Project\DTGM_Agent\SCENARIO-II\in\add\motorway_restrictions.add.xml' ... done (3ms).
+Loading done.
+Simulation version 1.27.1 started with time: 0.00.
+Error: Cannot set flow for calibrator 'caliCar1_E_NS5_0' with overlapping interval.
+Quitting (on error).
+DijkstraRouter answered 14 queries and explored 5.43 edges on average.
+DijkstraRouter spent 0.00s answering queries (0.07ms on average).

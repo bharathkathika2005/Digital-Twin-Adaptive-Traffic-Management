@@ -1,0 +1,21 @@
+================================================================================
+DUPLICATE CLEANUP ELIGIBILITY FINAL REPORT: SCENARIO-II
+================================================================================
+Total duplicate hash groups analyzed : 2009
+  - KEEP_ALL_COPIES                  : 1425
+  - KEEP_ONE_COPY_REMOVE_EXTRAS      : 3
+  - REGENERABLE_CACHE                : 0
+  - ARCHIVAL_BACKUP_KEEP             : 258
+  - MANUAL_REVIEW                    : 323
+Total extra copies potentially removable (KEEP_ONE_COPY + REGENERABLE_CACHE): 3
+
+POTENTIALLY REMOVABLE EXTRA COPIES (KEEP_ONE_COPY_REMOVE_EXTRAS):
+  [DUP_0040] C:\Users\bhara\DTGM_Project\DTGM_Agent\SCENARIO-II\_TEMP_INVENTORY_REPORTS\proposed_file_movement_plan.csv
+     Retained: C:\Users\bhara\DTGM_Project\DTGM_Agent\SCENARIO-II\_TEMP_INVENTORY_REPORTS\current_complete_inventory.csv (SHA-256: 8cefc57a65bd..., 3813641 bytes)
+     Reason  : Zero code/config references; identical copies in temp/backup folders.
+  [DUP_0385] C:\Users\bhara\DTGM_Project\DTGM_Agent\SCENARIO-II\DTGM_ORGANIZED_ARCHIVE\03_Common_Project_Files\Documentation\FINAL_PROJECT_SUBMISSION_BACKUP_PRE_CORRECTION\Implementation_Evidence\final_consistency_audit.md
+     Retained: C:\Users\bhara\DTGM_Project\DTGM_Agent\SCENARIO-II\DTGM_ORGANIZED_ARCHIVE\03_Common_Project_Files\Documentation\FINAL_PROJECT_SUBMISSION\Implementation_Evidence\final_consistency_audit.md (SHA-256: d8484c7ea8f6..., 12759 bytes)
+     Reason  : Zero code/config references; identical copies in temp/backup folders.
+  [DUP_1518] C:\Users\bhara\DTGM_Project\DTGM_Agent\SCENARIO-II\DTGM_ORGANIZED_ARCHIVE\03_Common_Project_Files\Documentation\FINAL_PROJECT_SUBMISSION_BACKUP_PRE_CORRECTION\Simulation_Demonstration\demonstration_guide_and_evidence.md
+     Retained: C:\Users\bhara\DTGM_Project\DTGM_Agent\SCENARIO-II\DTGM_ORGANIZED_ARCHIVE\03_Common_Project_Files\Documentation\FINAL_PROJECT_SUBMISSION\Simulation_Demonstration\demonstration_guide_and_evidence.md (SHA-256: bf8843babb13..., 2719 bytes)
+     Reason  : Zero code/config references; identical copies in temp/backup folders.

@@ -1,0 +1,37 @@
+GENERIC DIGITAL TWIN EVALUATION REPORT
+==================================================
+
+1. DQN EVALUATION
+Records: 1392
+Sessions: 24
+Average speed: 90.5773
+Average vehicles: 8.2752
+Average reward: 0.7913
+Average common reward: 0.4587
+
+2. NETWORK EVALUATION
+Hourly files: 24.0
+Total records: 1416.0
+Daily TTS (rounded hourly): 7185.0
+Average hourly TTS: 299.3750
+
+3. TRAFFIC FLOW COMPARISON
+f_E_in_absolute_difference: 3960.0
+f_N_in_absolute_difference: 4140.0
+f_S_in_absolute_difference: 1380.0
+f_E_out_absolute_difference: 60840.0
+f_N_out_absolute_difference: 117120.0
+f_S_out_absolute_difference: 56100.0
+f_on_ramp_x12_N_absolute_difference: 373.0
+f_on_ramp_x11_S_absolute_difference: 887.0
+f_on_ramp_x15_E_absolute_difference: 56.0
+f_on_ramp_x16_N_absolute_difference: 401.0
+f_off_ramp_x13_S_absolute_difference: 45085.0
+f_off_ramp_x9_N_absolute_difference: 30192.0
+
+4. SOURCE REPORTS
+DQN: results/generic_dqn_evaluation.csv
+Network daily: results/generic_network_daily_evaluation.csv
+Network hourly: results/generic_network_hourly_evaluation.csv
+
+Note: Daily TTS is calculated from rounded hourly values.

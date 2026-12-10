@@ -1,0 +1,65 @@
+======================================================================
+FINAL PROJECT INTEGRITY AUDIT
+Generated: 2026-12-10T20:07:21
+Project: C:\Users\bhara\DTGM_Project\DTGM_Agent\SCENARIO-II
+======================================================================
+
+1. NEWLY DISCOVERED FILES (24 FILES): PASS
+   - Count: 24
+   - Exclusively in _TEMP_INVENTORY_REPORTS\: True
+   - Actual project files among the 24: 0
+   - Files:
+     * _TEMP_INVENTORY_REPORTS\academic_files_inventory.csv
+     * _TEMP_INVENTORY_REPORTS\backup_contents_inventory.csv
+     * _TEMP_INVENTORY_REPORTS\common_project_files_inventory.csv
+     * _TEMP_INVENTORY_REPORTS\conflicts_and_unresolved.csv
+     * _TEMP_INVENTORY_REPORTS\current_complete_inventory.csv
+     * _TEMP_INVENTORY_REPORTS\current_file_category_summary.csv
+     * _TEMP_INVENTORY_REPORTS\current_folder_structure.txt
+     * _TEMP_INVENTORY_REPORTS\dataset1_file_inventory.csv
+     * _TEMP_INVENTORY_REPORTS\dataset2_file_inventory.csv
+     * _TEMP_INVENTORY_REPORTS\dependency_safety_report.txt
+     * _TEMP_INVENTORY_REPORTS\duplicate_hash_groups.csv
+     * _TEMP_INVENTORY_REPORTS\exact_movement_plan.csv
+     * _TEMP_INVENTORY_REPORTS\existing_archive_comparison.csv
+     * _TEMP_INVENTORY_REPORTS\FILE_COUNT_INVESTIGATION.txt
+     * _TEMP_INVENTORY_REPORTS\inventory_count_reconciliation.txt
+     * _TEMP_INVENTORY_REPORTS\inventory_summary.txt
+     * _TEMP_INVENTORY_REPORTS\ORGANIZATION_AUDIT_SUMMARY.txt
+     * _TEMP_INVENTORY_REPORTS\ORGANIZATION_PLAN_REVIEW.txt
+     * _TEMP_INVENTORY_REPORTS\ORIGINAL_PROJECT_SCOPE_REVIEW.txt
+     * _TEMP_INVENTORY_REPORTS\proposed_deletions.csv
+     * _TEMP_INVENTORY_REPORTS\proposed_file_movement_plan.csv
+     * _TEMP_INVENTORY_REPORTS\revised_safe_movement_plan.csv
+     * _TEMP_INVENTORY_REPORTS\sumo_dependency_report.txt
+     * _TEMP_INVENTORY_REPORTS\unclassified_files.csv
+
+2. ORIGINAL 2,491-FILE BASELINE MANIFEST: NEEDS REVIEW
+   - Exact 2,491-file CSV manifest found in _TEMP_INVENTORY_REPORTS: False
+   - Available manifest: _TEMP_INVENTORY_REPORTS\current_complete_inventory.csv (4,831 non-archive files).
+   - Against the 4,831-file manifest: 4,831 unchanged, 0 modified, 0 missing, 24 new (_TEMP_INVENTORY_REPORTS).
+
+3. DUPLICATE HASH GROUPS ANALYSIS: PASS
+   - Total duplicate SHA-256 hash groups : 2,025
+   - Total files in duplicate groups     : 4,605
+   - Total extra (redundant) copies      : 2,580
+   - Reason for increase (42 -> 2,025)   : The 2,491-file baseline predates Dataset-2,
+     additional SUMO/XML configs, evaluation logs, and backup/checkpoint copies
+     that share identical content across experiment runs.
+
+4. KEY PROJECT COMPONENTS VERIFICATION: PASS
+   - Dataset-1                    : 179 files
+   - Dataset-2                    : 1,694 files
+   - Python Source Code           : 462 files (.py total: 502)
+   - SUMO Network & Config        : 414 files (.sumocfg: 386, .xml: 1,984)
+   - DQN Models & Checkpoints     : 452 files (.pth: 84)
+   - Evaluation Results & Logs    : 1,233 files (.log: 394)
+   - Comparative CSVs & Rankings  : 136 files (.csv total: 374)
+   - Graphs & Visualizations      : 32 files (.png: 150)
+   - Reports, PPTs, IEEE & Viva   : 55 files (.pdf: 13)
+
+5. PROJECT_RESULTS_ARCHIVE INTEGRITY: PASS
+   - Subfolders present: Audit_and_Verification, Common_Project_Files, Dataset-1, Dataset-2, Fresh_Inventory_Verification
+   - Read-only audit confirmed: no files deleted, moved, renamed, or modified.
+
+OVERALL AUDIT STATUS: PASS (with NEEDS REVIEW noted for missing 2,491-file CSV manifest)

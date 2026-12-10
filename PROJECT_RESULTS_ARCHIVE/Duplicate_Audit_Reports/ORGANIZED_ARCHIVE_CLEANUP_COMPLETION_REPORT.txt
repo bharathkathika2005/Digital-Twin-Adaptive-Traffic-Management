@@ -1,0 +1,19 @@
+================================================================================
+ORGANIZED ARCHIVE CLEANUP COMPLETION REPORT
+================================================================================
+Archive Path : C:\Users\bhara\DTGM_Project\DTGM_Agent\SCENARIO-II\DTGM_ORGANIZED_ARCHIVE
+
+DELETION SUMMARY
+----------------
+Manifest entries        : 2280
+Successfully deleted    : 2280
+Skipped                 : 0
+Failed                  : 0
+Exact storage recovered : 79.10 MB (82940428 bytes)
+
+POST-DELETION VERIFICATION
+--------------------------
+Preserved files verified (hash match) : 22 / 22 (failures: 0)
+Archive folder still exists           : True
+Remaining files in archive            : 22
+Remaining storage in archive          : 2.82 MB (2958824 bytes)

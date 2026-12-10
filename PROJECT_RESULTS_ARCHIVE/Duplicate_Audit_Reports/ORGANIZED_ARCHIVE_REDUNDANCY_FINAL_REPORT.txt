@@ -1,0 +1,16 @@
+================================================================================
+ORGANIZED ARCHIVE REDUNDANCY FINAL REPORT
+================================================================================
+Archive Path : C:\Users\bhara\DTGM_Project\DTGM_Agent\SCENARIO-II\DTGM_ORGANIZED_ARCHIVE
+
+SUMMARY COUNTS
+--------------
+Total files in DTGM_ORGANIZED_ARCHIVE : 2302 (81.92 MB)
+  - EXACT_DUPLICATE_OF_WORKING_FILE   : 2280
+  - UNIQUE_ARCHIVAL_FILE              : 5
+  - REQUIRED_BY_ACTIVE_PROJECT        : 0
+  - ACADEMIC_EVIDENCE                 : 17
+  - MANUAL_REVIEW                     : 0
+
+Potentially removable copies          : 2280
+Total storage potentially recoverable : 79.10 MB (82940428 bytes)

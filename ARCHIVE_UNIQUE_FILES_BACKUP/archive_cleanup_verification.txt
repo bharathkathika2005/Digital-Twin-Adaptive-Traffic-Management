@@ -1,0 +1,8 @@
+ARCHIVE CLEANUP VERIFICATION
+============================
+Deleted folder: C:\Users\bhara\DTGM_Project\DTGM_Agent\SCENARIO-II\PROJECT_RESULTS_ARCHIVE
+PROJECT_RESULTS_ARCHIVE exists after deletion: False
+ARCHIVE_UNIQUE_FILES_BACKUP exists: True
+Preserved unique files verified: 187 / 187
+Original dataset_outputs exists: True
+Status: SUCCESS

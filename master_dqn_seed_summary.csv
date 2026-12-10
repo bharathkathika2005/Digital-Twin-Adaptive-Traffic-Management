@@ -1,0 +1,5 @@
+﻿"Controller","Seeds","AvgSpeed_Mean","AvgSpeed_SD","AvgVehicles_Mean","AvgVehicles_SD","AvgOccupancy_Mean","AvgOccupancy_SD","AvgHalting_Mean","AvgHalting_SD","CommonReward_Mean","CommonReward_SD"
+"Original DQN","3","91.458813","7.504789","7.8791","0.677165",,,,,"0.424592","0.049613"
+"Improved DQN","3","92.410155","1.777641","7.91348","0.447741","0.047829","0.00268","0.003875","0.006028","0.443301","0.027187"
+"Stability-Aware DQN","3","91.246603","0.382314","8.154565","0.035195","0.04927","0.000216","0.00389","0.006015","0.460301","0.002833"
+"Adaptive Congestion DQN","3","91.001546","0.367573","8.206665","0.061059","0.049583","0.000366","0.007401","0.006207","0.460094","0.001256"

@@ -1,0 +1,2 @@
+Dataset,Total records,Average speed,Average vehicles,Average reward,Action distribution
+Original Dataset,1416,90.77563905367232,8.116712358757061,0.4616025423728813,"{100: 1333, 80: 83}"

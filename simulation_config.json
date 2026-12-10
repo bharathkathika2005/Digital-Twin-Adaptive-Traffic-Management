@@ -1,0 +1,79 @@
+{
+    "sumo_executable": "C:/Program Files (x86)/Eclipse/Sumo/bin/sumo.exe",
+    "random_seed": 28815,
+    "start_simulation": true,
+    "quit_on_end": true,
+    "simulation_duration_hours": 24,
+    "decision_interval_seconds": 60,
+    "step_length": 0.25,
+    "calibrator_default_speed_mps": 22.22,
+    "seconds_per_hour": 3600,
+    "fallback_route_percentage": 50,
+    "simulation_sleep_seconds": 0,
+    "measurement_interval_seconds": 1,
+    "seconds_per_minute": 60,
+    "routing_cleanup_interval_seconds": 2400,
+    "dqn_random_seed": 42,
+    "num_simplex_runs": 300,
+
+    "output_files": {
+        "checkpoint": "dqn_vsl_training_seed42_checkpoint.pth",
+        "training_log": "dqn_training_reward_v2_log.csv",
+        "final_model": "dqn_vsl_reward_v2_model.pth"
+    },
+    "calibrator_groups": [
+    {
+        "file": "in/add/cali/cali_E_NS_edge.add.xml"
+    }
+    ],
+    "state": {
+        "vehicle_count_normalization": 10.0,
+        "speed_normalization": 120.0
+    },
+
+    "reward": {
+        "target_speed": 90.0,
+        "congestion_normalization": 10.0,
+        "congestion_weight": 0.7
+    },
+
+    "vsl": {
+        "control_edge": "N_ES149",
+        "actions": [
+            60,
+            80,
+            100,
+            120
+        ]
+    },
+
+    "original_dqn": {
+    "learning_rate": 0.001,
+    "checkpoint_save_interval": 30,
+    "gamma": 0.95,
+    "epsilon_start": 1.0,
+    "epsilon_min": 0.05,
+    "epsilon_decay": 0.995,
+    "replay_buffer_capacity": 5000,
+    "batch_size": 32,
+    "target_update_frequency": 50,
+    "hidden_layer_sizes": [32, 32],
+    "loss_function": "MSE"
+},
+
+"improved_dqn": {
+    "learning_rate": 0.0005,
+    "gamma": 0.95,
+    "epsilon_start": 1.0,
+    "epsilon_min": 0.05,
+    "epsilon_decay": 0.999,
+    "replay_buffer_capacity": 10000,
+    "batch_size": 32,
+    "target_update_frequency": 100,
+    "hidden_layer_sizes": [64, 64],
+    "loss_function": "SmoothL1",
+    "gradient_clip": 1.0,
+    "algorithm": "DoubleDQN"
+}
+
+}

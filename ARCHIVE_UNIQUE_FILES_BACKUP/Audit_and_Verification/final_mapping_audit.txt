@@ -1,0 +1,5 @@
+Original files mapped: 2338 (unique=2338)
+Important result graphs verified: 48
+Destination path collisions: 0
+Archive-only entries reviewed: 238
+Excluded academic files: 39

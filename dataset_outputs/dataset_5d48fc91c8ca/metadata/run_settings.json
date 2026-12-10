@@ -1,0 +1,13 @@
+{
+  "dataset": "C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II\\external_datasets\\traffic.csv",
+  "dataset_id": "5d48fc91c8ca63a2d430140efb18750fe77828d058ec000e8644e819b20b1536",
+  "controllers": [
+    "stability_aware"
+  ],
+  "gui": true,
+  "seed": 42,
+  "duration_hours": 1,
+  "generate_reports": true,
+  "dry_run": false,
+  "output_dir": "C:\\Users\\bhara\\DTGM_Project\\DTGM_Agent\\SCENARIO-II\\dataset_outputs\\dataset_5d48fc91c8ca"
+}

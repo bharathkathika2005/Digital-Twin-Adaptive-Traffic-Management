@@ -1,0 +1,4 @@
+Total cleanup candidates inspected: 174
+Safe to delete (bytecode caches): 153
+Must keep (referenced in code): 0
+Needs manual review (unreferenced backup scripts): 21

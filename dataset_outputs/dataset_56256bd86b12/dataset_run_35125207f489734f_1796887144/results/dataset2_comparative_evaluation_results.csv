@@ -1,0 +1,9 @@
+strategy_id,display_name,type,mean_speed_kmh,mean_vehicles,mean_occupancy,mean_halting,mean_common_reward,vsl_action_switches
+original,Original DQN (Reward v2),DQN Variant,93.44,7.54,0.0452,0.0,0.4851,0
+improved,Improved Double-DQN,DQN Variant,96.39,6.79,0.0408,0.0,0.423,429
+stability_aware,Stability-Aware DQN,DQN Variant,93.74,7.54,0.0452,0.0,0.4822,45
+adaptive_congestion,Adaptive-Congestion DQN,DQN Variant,93.44,7.54,0.0452,0.0,0.4851,0
+fixed_vsl_60,Fixed VSL 60 km/h,Fixed Baseline,56.55,12.53,0.0752,0.0,0.126,0
+fixed_vsl_80,Fixed VSL 80 km/h,Fixed Baseline,74.44,9.46,0.0568,0.0,0.3616,0
+fixed_vsl_100,Fixed VSL 100 km/h,Fixed Baseline,93.44,7.54,0.0452,0.0,0.4851,0
+fixed_vsl_120,Fixed VSL 120 km/h,Fixed Baseline,111.95,6.28,0.0377,0.0,0.3201,0

@@ -1,0 +1,2231 @@
+{
+  "action_change_count": 0,
+  "aggregation": {
+    "action_change_count": "adjacent applied-VSL changes across the ordered interval stream; hourly counts reset at each hour.",
+    "hourly_metrics": "arithmetic mean of completed interval observations within each reporting hour.",
+    "reward": "mean of non-null boundary transition rewards; each reward is attributed to its prior row/action columns in decision_events.csv.",
+    "traffic_metrics": "arithmetic mean of completed 60-second interval observations; occupancy remains raw; max halting is the maximum interval maximum.",
+    "vsl_distribution": "counts applied VSL once per completed demand interval."
+  },
+  "completed_demand_duration_seconds": 86400,
+  "completed_hour_count": 24,
+  "completed_interval_count": 1440,
+  "completed_simulation_steps": 345600,
+  "dataset_id": "35125207f489734f5dc3e2c181c0b8fc40047c4bd65890b5cdbd38220ca23107",
+  "decision_count": 1440,
+  "error": null,
+  "maximum_halting": 0.0,
+  "mean_halting": 0.0,
+  "mean_occupancy_raw": 0.045234209670758384,
+  "mean_speed_kmh": 93.44311772184206,
+  "mean_vehicle_count": 7.54074074074074,
+  "metric_interval_count": 1440,
+  "reward_comparison_note": "Rewards use family-specific contracts and are not cross-family comparable.",
+  "reward_contract_id": "stability_aware",
+  "reward_provider_source": "built_in_contract",
+  "reward_summary": {
+    "contract_id": "stability_aware",
+    "count": 1416,
+    "mean": 0.8089222532270957,
+    "status": "available"
+  },
+  "run_id": "adaptive_congestion_run",
+  "runtime_provenance": {
+    "capture_status": "captured",
+    "checkpoint_path": "dqn_vsl_adaptive_congestion_model_seed42.pth",
+    "checkpoint_seed": 42,
+    "checkpoint_sha256": "dd8df2b97721a3724788a5b6766a29781cfbe7a08153abeafaff96908645283e",
+    "controller_id": "adaptive_congestion",
+    "controller_type": "dqn",
+    "effective_random_seeds": {
+      "ramp_flow_solver_seed": 42,
+      "sumo_seed": 28815
+    },
+    "seed_policy": {
+      "ramp_flow_rng_independence_policy": "independent_generator_per_strategy_same_seed",
+      "replication_policy": {
+        "mode": "single_paired_seed",
+        "replication_count": 1
+      },
+      "sumo_seed_reset_each_hour": true
+    },
+    "sessions": [
+      {
+        "checkpoint_path": "dqn_vsl_adaptive_congestion_model_seed42.pth",
+        "checkpoint_seed": 42,
+        "checkpoint_sha256": "dd8df2b97721a3724788a5b6766a29781cfbe7a08153abeafaff96908645283e",
+        "cleanup_attempt_ended_at_utc": null,
+        "cleanup_closed": false,
+        "command_argv": null,
+        "controller_id": "adaptive_congestion",
+        "controller_type": "dqn",
+        "effective_random_seeds": {
+          "ramp_flow_solver_seed": 42,
+          "sumo_seed": null
+        },
+        "evaluation_session_id": "adaptive_congestion_run:hour_00",
+        "framework_version": null,
+        "hour_index": 0,
+        "process_exit_code": null,
+        "process_launched_at_utc": null,
+        "python_version": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+        "quit_on_end": true,
+        "seed_policy": {
+          "ramp_flow_rng_independence_policy": "independent_generator_per_strategy_same_seed",
+          "replication_policy": {
+            "mode": "single_paired_seed",
+            "replication_count": 1
+          },
+          "sumo_seed_reset_each_hour": true
+        },
+        "session_ended_at_utc": null,
+        "session_start_attempted_at_utc": null,
+        "session_started_at_utc": null,
+        "simulation_end_time_seconds": null,
+        "simulation_start_time_seconds": null,
+        "source_revision": null,
+        "start_simulation": true,
+        "suite_id": "suite_35125207f489",
+        "sumo_seed_context_mismatch": false,
+        "sumo_version": null,
+        "traci_version": null
+      },
+      {
+        "checkpoint_path": "dqn_vsl_adaptive_congestion_model_seed42.pth",
+        "checkpoint_seed": 42,
+        "checkpoint_sha256": "dd8df2b97721a3724788a5b6766a29781cfbe7a08153abeafaff96908645283e",
+        "cleanup_attempt_ended_at_utc": null,
+        "cleanup_closed": false,
+        "command_argv": null,
+        "controller_id": "adaptive_congestion",
+        "controller_type": "dqn",
+        "effective_random_seeds": {
+          "ramp_flow_solver_seed": 42,
+          "sumo_seed": null
+        },
+        "evaluation_session_id": "adaptive_congestion_run:hour_01",
+        "framework_version": null,
+        "hour_index": 1,
+        "process_exit_code": null,
+        "process_launched_at_utc": null,
+        "python_version": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+        "quit_on_end": true,
+        "seed_policy": {
+          "ramp_flow_rng_independence_policy": "independent_generator_per_strategy_same_seed",
+          "replication_policy": {
+            "mode": "single_paired_seed",
+            "replication_count": 1
+          },
+          "sumo_seed_reset_each_hour": true
+        },
+        "session_ended_at_utc": null,
+        "session_start_attempted_at_utc": null,
+        "session_started_at_utc": null,
+        "simulation_end_time_seconds": null,
+        "simulation_start_time_seconds": null,
+        "source_revision": null,
+        "start_simulation": true,
+        "suite_id": "suite_35125207f489",
+        "sumo_seed_context_mismatch": false,
+        "sumo_version": null,
+        "traci_version": null
+      },
+      {
+        "checkpoint_path": "dqn_vsl_adaptive_congestion_model_seed42.pth",
+        "checkpoint_seed": 42,
+        "checkpoint_sha256": "dd8df2b97721a3724788a5b6766a29781cfbe7a08153abeafaff96908645283e",
+        "cleanup_attempt_ended_at_utc": null,
+        "cleanup_closed": false,
+        "command_argv": null,
+        "controller_id": "adaptive_congestion",
+        "controller_type": "dqn",
+        "effective_random_seeds": {
+          "ramp_flow_solver_seed": 42,
+          "sumo_seed": null
+        },
+        "evaluation_session_id": "adaptive_congestion_run:hour_02",
+        "framework_version": null,
+        "hour_index": 2,
+        "process_exit_code": null,
+        "process_launched_at_utc": null,
+        "python_version": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+        "quit_on_end": true,
+        "seed_policy": {
+          "ramp_flow_rng_independence_policy": "independent_generator_per_strategy_same_seed",
+          "replication_policy": {
+            "mode": "single_paired_seed",
+            "replication_count": 1
+          },
+          "sumo_seed_reset_each_hour": true
+        },
+        "session_ended_at_utc": null,
+        "session_start_attempted_at_utc": null,
+        "session_started_at_utc": null,
+        "simulation_end_time_seconds": null,
+        "simulation_start_time_seconds": null,
+        "source_revision": null,
+        "start_simulation": true,
+        "suite_id": "suite_35125207f489",
+        "sumo_seed_context_mismatch": false,
+        "sumo_version": null,
+        "traci_version": null
+      },
+      {
+        "checkpoint_path": "dqn_vsl_adaptive_congestion_model_seed42.pth",
+        "checkpoint_seed": 42,
+        "checkpoint_sha256": "dd8df2b97721a3724788a5b6766a29781cfbe7a08153abeafaff96908645283e",
+        "cleanup_attempt_ended_at_utc": null,
+        "cleanup_closed": false,
+        "command_argv": null,
+        "controller_id": "adaptive_congestion",
+        "controller_type": "dqn",
+        "effective_random_seeds": {
+          "ramp_flow_solver_seed": 42,
+          "sumo_seed": null
+        },
+        "evaluation_session_id": "adaptive_congestion_run:hour_03",
+        "framework_version": null,
+        "hour_index": 3,
+        "process_exit_code": null,
+        "process_launched_at_utc": null,
+        "python_version": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+        "quit_on_end": true,
+        "seed_policy": {
+          "ramp_flow_rng_independence_policy": "independent_generator_per_strategy_same_seed",
+          "replication_policy": {
+            "mode": "single_paired_seed",
+            "replication_count": 1
+          },
+          "sumo_seed_reset_each_hour": true
+        },
+        "session_ended_at_utc": null,
+        "session_start_attempted_at_utc": null,
+        "session_started_at_utc": null,
+        "simulation_end_time_seconds": null,
+        "simulation_start_time_seconds": null,
+        "source_revision": null,
+        "start_simulation": true,
+        "suite_id": "suite_35125207f489",
+        "sumo_seed_context_mismatch": false,
+        "sumo_version": null,
+        "traci_version": null
+      },
+      {
+        "checkpoint_path": "dqn_vsl_adaptive_congestion_model_seed42.pth",
+        "checkpoint_seed": 42,
+        "checkpoint_sha256": "dd8df2b97721a3724788a5b6766a29781cfbe7a08153abeafaff96908645283e",
+        "cleanup_attempt_ended_at_utc": null,
+        "cleanup_closed": false,
+        "command_argv": null,
+        "controller_id": "adaptive_congestion",
+        "controller_type": "dqn",
+        "effective_random_seeds": {
+          "ramp_flow_solver_seed": 42,
+          "sumo_seed": null
+        },
+        "evaluation_session_id": "adaptive_congestion_run:hour_04",
+        "framework_version": null,
+        "hour_index": 4,
+        "process_exit_code": null,
+        "process_launched_at_utc": null,
+        "python_version": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+        "quit_on_end": true,
+        "seed_policy": {
+          "ramp_flow_rng_independence_policy": "independent_generator_per_strategy_same_seed",
+          "replication_policy": {
+            "mode": "single_paired_seed",
+            "replication_count": 1
+          },
+          "sumo_seed_reset_each_hour": true
+        },
+        "session_ended_at_utc": null,
+        "session_start_attempted_at_utc": null,
+        "session_started_at_utc": null,
+        "simulation_end_time_seconds": null,
+        "simulation_start_time_seconds": null,
+        "source_revision": null,
+        "start_simulation": true,
+        "suite_id": "suite_35125207f489",
+        "sumo_seed_context_mismatch": false,
+        "sumo_version": null,
+        "traci_version": null
+      },
+      {
+        "checkpoint_path": "dqn_vsl_adaptive_congestion_model_seed42.pth",
+        "checkpoint_seed": 42,
+        "checkpoint_sha256": "dd8df2b97721a3724788a5b6766a29781cfbe7a08153abeafaff96908645283e",
+        "cleanup_attempt_ended_at_utc": null,
+        "cleanup_closed": false,
+        "command_argv": null,
+        "controller_id": "adaptive_congestion",
+        "controller_type": "dqn",
+        "effective_random_seeds": {
+          "ramp_flow_solver_seed": 42,
+          "sumo_seed": null
+        },
+        "evaluation_session_id": "adaptive_congestion_run:hour_05",
+        "framework_version": null,
+        "hour_index": 5,
+        "process_exit_code": null,
+        "process_launched_at_utc": null,
+        "python_version": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+        "quit_on_end": true,
+        "seed_policy": {
+          "ramp_flow_rng_independence_policy": "independent_generator_per_strategy_same_seed",
+          "replication_policy": {
+            "mode": "single_paired_seed",
+            "replication_count": 1
+          },
+          "sumo_seed_reset_each_hour": true
+        },
+        "session_ended_at_utc": null,
+        "session_start_attempted_at_utc": null,
+        "session_started_at_utc": null,
+        "simulation_end_time_seconds": null,
+        "simulation_start_time_seconds": null,
+        "source_revision": null,
+        "start_simulation": true,
+        "suite_id": "suite_35125207f489",
+        "sumo_seed_context_mismatch": false,
+        "sumo_version": null,
+        "traci_version": null
+      },
+      {
+        "checkpoint_path": "dqn_vsl_adaptive_congestion_model_seed42.pth",
+        "checkpoint_seed": 42,
+        "checkpoint_sha256": "dd8df2b97721a3724788a5b6766a29781cfbe7a08153abeafaff96908645283e",
+        "cleanup_attempt_ended_at_utc": null,
+        "cleanup_closed": false,
+        "command_argv": null,
+        "controller_id": "adaptive_congestion",
+        "controller_type": "dqn",
+        "effective_random_seeds": {
+          "ramp_flow_solver_seed": 42,
+          "sumo_seed": null
+        },
+        "evaluation_session_id": "adaptive_congestion_run:hour_06",
+        "framework_version": null,
+        "hour_index": 6,
+        "process_exit_code": null,
+        "process_launched_at_utc": null,
+        "python_version": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+        "quit_on_end": true,
+        "seed_policy": {
+          "ramp_flow_rng_independence_policy": "independent_generator_per_strategy_same_seed",
+          "replication_policy": {
+            "mode": "single_paired_seed",
+            "replication_count": 1
+          },
+          "sumo_seed_reset_each_hour": true
+        },
+        "session_ended_at_utc": null,
+        "session_start_attempted_at_utc": null,
+        "session_started_at_utc": null,
+        "simulation_end_time_seconds": null,
+        "simulation_start_time_seconds": null,
+        "source_revision": null,
+        "start_simulation": true,
+        "suite_id": "suite_35125207f489",
+        "sumo_seed_context_mismatch": false,
+        "sumo_version": null,
+        "traci_version": null
+      },
+      {
+        "checkpoint_path": "dqn_vsl_adaptive_congestion_model_seed42.pth",
+        "checkpoint_seed": 42,
+        "checkpoint_sha256": "dd8df2b97721a3724788a5b6766a29781cfbe7a08153abeafaff96908645283e",
+        "cleanup_attempt_ended_at_utc": null,
+        "cleanup_closed": false,
+        "command_argv": null,
+        "controller_id": "adaptive_congestion",
+        "controller_type": "dqn",
+        "effective_random_seeds": {
+          "ramp_flow_solver_seed": 42,
+          "sumo_seed": null
+        },
+        "evaluation_session_id": "adaptive_congestion_run:hour_07",
+        "framework_version": null,
+        "hour_index": 7,
+        "process_exit_code": null,
+        "process_launched_at_utc": null,
+        "python_version": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+        "quit_on_end": true,
+        "seed_policy": {
+          "ramp_flow_rng_independence_policy": "independent_generator_per_strategy_same_seed",
+          "replication_policy": {
+            "mode": "single_paired_seed",
+            "replication_count": 1
+          },
+          "sumo_seed_reset_each_hour": true
+        },
+        "session_ended_at_utc": null,
+        "session_start_attempted_at_utc": null,
+        "session_started_at_utc": null,
+        "simulation_end_time_seconds": null,
+        "simulation_start_time_seconds": null,
+        "source_revision": null,
+        "start_simulation": true,
+        "suite_id": "suite_35125207f489",
+        "sumo_seed_context_mismatch": false,
+        "sumo_version": null,
+        "traci_version": null
+      },
+      {
+        "checkpoint_path": "dqn_vsl_adaptive_congestion_model_seed42.pth",
+        "checkpoint_seed": 42,
+        "checkpoint_sha256": "dd8df2b97721a3724788a5b6766a29781cfbe7a08153abeafaff96908645283e",
+        "cleanup_attempt_ended_at_utc": null,
+        "cleanup_closed": false,
+        "command_argv": null,
+        "controller_id": "adaptive_congestion",
+        "controller_type": "dqn",
+        "effective_random_seeds": {
+          "ramp_flow_solver_seed": 42,
+          "sumo_seed": null
+        },
+        "evaluation_session_id": "adaptive_congestion_run:hour_08",
+        "framework_version": null,
+        "hour_index": 8,
+        "process_exit_code": null,
+        "process_launched_at_utc": null,
+        "python_version": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+        "quit_on_end": true,
+        "seed_policy": {
+          "ramp_flow_rng_independence_policy": "independent_generator_per_strategy_same_seed",
+          "replication_policy": {
+            "mode": "single_paired_seed",
+            "replication_count": 1
+          },
+          "sumo_seed_reset_each_hour": true
+        },
+        "session_ended_at_utc": null,
+        "session_start_attempted_at_utc": null,
+        "session_started_at_utc": null,
+        "simulation_end_time_seconds": null,
+        "simulation_start_time_seconds": null,
+        "source_revision": null,
+        "start_simulation": true,
+        "suite_id": "suite_35125207f489",
+        "sumo_seed_context_mismatch": false,
+        "sumo_version": null,
+        "traci_version": null
+      },
+      {
+        "checkpoint_path": "dqn_vsl_adaptive_congestion_model_seed42.pth",
+        "checkpoint_seed": 42,
+        "checkpoint_sha256": "dd8df2b97721a3724788a5b6766a29781cfbe7a08153abeafaff96908645283e",
+        "cleanup_attempt_ended_at_utc": null,
+        "cleanup_closed": false,
+        "command_argv": null,
+        "controller_id": "adaptive_congestion",
+        "controller_type": "dqn",
+        "effective_random_seeds": {
+          "ramp_flow_solver_seed": 42,
+          "sumo_seed": null
+        },
+        "evaluation_session_id": "adaptive_congestion_run:hour_09",
+        "framework_version": null,
+        "hour_index": 9,
+        "process_exit_code": null,
+        "process_launched_at_utc": null,
+        "python_version": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+        "quit_on_end": true,
+        "seed_policy": {
+          "ramp_flow_rng_independence_policy": "independent_generator_per_strategy_same_seed",
+          "replication_policy": {
+            "mode": "single_paired_seed",
+            "replication_count": 1
+          },
+          "sumo_seed_reset_each_hour": true
+        },
+        "session_ended_at_utc": null,
+        "session_start_attempted_at_utc": null,
+        "session_started_at_utc": null,
+        "simulation_end_time_seconds": null,
+        "simulation_start_time_seconds": null,
+        "source_revision": null,
+        "start_simulation": true,
+        "suite_id": "suite_35125207f489",
+        "sumo_seed_context_mismatch": false,
+        "sumo_version": null,
+        "traci_version": null
+      },
+      {
+        "checkpoint_path": "dqn_vsl_adaptive_congestion_model_seed42.pth",
+        "checkpoint_seed": 42,
+        "checkpoint_sha256": "dd8df2b97721a3724788a5b6766a29781cfbe7a08153abeafaff96908645283e",
+        "cleanup_attempt_ended_at_utc": null,
+        "cleanup_closed": false,
+        "command_argv": null,
+        "controller_id": "adaptive_congestion",
+        "controller_type": "dqn",
+        "effective_random_seeds": {
+          "ramp_flow_solver_seed": 42,
+          "sumo_seed": null
+        },
+        "evaluation_session_id": "adaptive_congestion_run:hour_10",
+        "framework_version": null,
+        "hour_index": 10,
+        "process_exit_code": null,
+        "process_launched_at_utc": null,
+        "python_version": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+        "quit_on_end": true,
+        "seed_policy": {
+          "ramp_flow_rng_independence_policy": "independent_generator_per_strategy_same_seed",
+          "replication_policy": {
+            "mode": "single_paired_seed",
+            "replication_count": 1
+          },
+          "sumo_seed_reset_each_hour": true
+        },
+        "session_ended_at_utc": null,
+        "session_start_attempted_at_utc": null,
+        "session_started_at_utc": null,
+        "simulation_end_time_seconds": null,
+        "simulation_start_time_seconds": null,
+        "source_revision": null,
+        "start_simulation": true,
+        "suite_id": "suite_35125207f489",
+        "sumo_seed_context_mismatch": false,
+        "sumo_version": null,
+        "traci_version": null
+      },
+      {
+        "checkpoint_path": "dqn_vsl_adaptive_congestion_model_seed42.pth",
+        "checkpoint_seed": 42,
+        "checkpoint_sha256": "dd8df2b97721a3724788a5b6766a29781cfbe7a08153abeafaff96908645283e",
+        "cleanup_attempt_ended_at_utc": null,
+        "cleanup_closed": false,
+        "command_argv": null,
+        "controller_id": "adaptive_congestion",
+        "controller_type": "dqn",
+        "effective_random_seeds": {
+          "ramp_flow_solver_seed": 42,
+          "sumo_seed": null
+        },
+        "evaluation_session_id": "adaptive_congestion_run:hour_11",
+        "framework_version": null,
+        "hour_index": 11,
+        "process_exit_code": null,
+        "process_launched_at_utc": null,
+        "python_version": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+        "quit_on_end": true,
+        "seed_policy": {
+          "ramp_flow_rng_independence_policy": "independent_generator_per_strategy_same_seed",
+          "replication_policy": {
+            "mode": "single_paired_seed",
+            "replication_count": 1
+          },
+          "sumo_seed_reset_each_hour": true
+        },
+        "session_ended_at_utc": null,
+        "session_start_attempted_at_utc": null,
+        "session_started_at_utc": null,
+        "simulation_end_time_seconds": null,
+        "simulation_start_time_seconds": null,
+        "source_revision": null,
+        "start_simulation": true,
+        "suite_id": "suite_35125207f489",
+        "sumo_seed_context_mismatch": false,
+        "sumo_version": null,
+        "traci_version": null
+      },
+      {
+        "checkpoint_path": "dqn_vsl_adaptive_congestion_model_seed42.pth",
+        "checkpoint_seed": 42,
+        "checkpoint_sha256": "dd8df2b97721a3724788a5b6766a29781cfbe7a08153abeafaff96908645283e",
+        "cleanup_attempt_ended_at_utc": null,
+        "cleanup_closed": false,
+        "command_argv": null,
+        "controller_id": "adaptive_congestion",
+        "controller_type": "dqn",
+        "effective_random_seeds": {
+          "ramp_flow_solver_seed": 42,
+          "sumo_seed": null
+        },
+        "evaluation_session_id": "adaptive_congestion_run:hour_12",
+        "framework_version": null,
+        "hour_index": 12,
+        "process_exit_code": null,
+        "process_launched_at_utc": null,
+        "python_version": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+        "quit_on_end": true,
+        "seed_policy": {
+          "ramp_flow_rng_independence_policy": "independent_generator_per_strategy_same_seed",
+          "replication_policy": {
+            "mode": "single_paired_seed",
+            "replication_count": 1
+          },
+          "sumo_seed_reset_each_hour": true
+        },
+        "session_ended_at_utc": null,
+        "session_start_attempted_at_utc": null,
+        "session_started_at_utc": null,
+        "simulation_end_time_seconds": null,
+        "simulation_start_time_seconds": null,
+        "source_revision": null,
+        "start_simulation": true,
+        "suite_id": "suite_35125207f489",
+        "sumo_seed_context_mismatch": false,
+        "sumo_version": null,
+        "traci_version": null
+      },
+      {
+        "checkpoint_path": "dqn_vsl_adaptive_congestion_model_seed42.pth",
+        "checkpoint_seed": 42,
+        "checkpoint_sha256": "dd8df2b97721a3724788a5b6766a29781cfbe7a08153abeafaff96908645283e",
+        "cleanup_attempt_ended_at_utc": null,
+        "cleanup_closed": false,
+        "command_argv": null,
+        "controller_id": "adaptive_congestion",
+        "controller_type": "dqn",
+        "effective_random_seeds": {
+          "ramp_flow_solver_seed": 42,
+          "sumo_seed": null
+        },
+        "evaluation_session_id": "adaptive_congestion_run:hour_13",
+        "framework_version": null,
+        "hour_index": 13,
+        "process_exit_code": null,
+        "process_launched_at_utc": null,
+        "python_version": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+        "quit_on_end": true,
+        "seed_policy": {
+          "ramp_flow_rng_independence_policy": "independent_generator_per_strategy_same_seed",
+          "replication_policy": {
+            "mode": "single_paired_seed",
+            "replication_count": 1
+          },
+          "sumo_seed_reset_each_hour": true
+        },
+        "session_ended_at_utc": null,
+        "session_start_attempted_at_utc": null,
+        "session_started_at_utc": null,
+        "simulation_end_time_seconds": null,
+        "simulation_start_time_seconds": null,
+        "source_revision": null,
+        "start_simulation": true,
+        "suite_id": "suite_35125207f489",
+        "sumo_seed_context_mismatch": false,
+        "sumo_version": null,
+        "traci_version": null
+      },
+      {
+        "checkpoint_path": "dqn_vsl_adaptive_congestion_model_seed42.pth",
+        "checkpoint_seed": 42,
+        "checkpoint_sha256": "dd8df2b97721a3724788a5b6766a29781cfbe7a08153abeafaff96908645283e",
+        "cleanup_attempt_ended_at_utc": null,
+        "cleanup_closed": false,
+        "command_argv": null,
+        "controller_id": "adaptive_congestion",
+        "controller_type": "dqn",
+        "effective_random_seeds": {
+          "ramp_flow_solver_seed": 42,
+          "sumo_seed": null
+        },
+        "evaluation_session_id": "adaptive_congestion_run:hour_14",
+        "framework_version": null,
+        "hour_index": 14,
+        "process_exit_code": null,
+        "process_launched_at_utc": null,
+        "python_version": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+        "quit_on_end": true,
+        "seed_policy": {
+          "ramp_flow_rng_independence_policy": "independent_generator_per_strategy_same_seed",
+          "replication_policy": {
+            "mode": "single_paired_seed",
+            "replication_count": 1
+          },
+          "sumo_seed_reset_each_hour": true
+        },
+        "session_ended_at_utc": null,
+        "session_start_attempted_at_utc": null,
+        "session_started_at_utc": null,
+        "simulation_end_time_seconds": null,
+        "simulation_start_time_seconds": null,
+        "source_revision": null,
+        "start_simulation": true,
+        "suite_id": "suite_35125207f489",
+        "sumo_seed_context_mismatch": false,
+        "sumo_version": null,
+        "traci_version": null
+      },
+      {
+        "checkpoint_path": "dqn_vsl_adaptive_congestion_model_seed42.pth",
+        "checkpoint_seed": 42,
+        "checkpoint_sha256": "dd8df2b97721a3724788a5b6766a29781cfbe7a08153abeafaff96908645283e",
+        "cleanup_attempt_ended_at_utc": null,
+        "cleanup_closed": false,
+        "command_argv": null,
+        "controller_id": "adaptive_congestion",
+        "controller_type": "dqn",
+        "effective_random_seeds": {
+          "ramp_flow_solver_seed": 42,
+          "sumo_seed": null
+        },
+        "evaluation_session_id": "adaptive_congestion_run:hour_15",
+        "framework_version": null,
+        "hour_index": 15,
+        "process_exit_code": null,
+        "process_launched_at_utc": null,
+        "python_version": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+        "quit_on_end": true,
+        "seed_policy": {
+          "ramp_flow_rng_independence_policy": "independent_generator_per_strategy_same_seed",
+          "replication_policy": {
+            "mode": "single_paired_seed",
+            "replication_count": 1
+          },
+          "sumo_seed_reset_each_hour": true
+        },
+        "session_ended_at_utc": null,
+        "session_start_attempted_at_utc": null,
+        "session_started_at_utc": null,
+        "simulation_end_time_seconds": null,
+        "simulation_start_time_seconds": null,
+        "source_revision": null,
+        "start_simulation": true,
+        "suite_id": "suite_35125207f489",
+        "sumo_seed_context_mismatch": false,
+        "sumo_version": null,
+        "traci_version": null
+      },
+      {
+        "checkpoint_path": "dqn_vsl_adaptive_congestion_model_seed42.pth",
+        "checkpoint_seed": 42,
+        "checkpoint_sha256": "dd8df2b97721a3724788a5b6766a29781cfbe7a08153abeafaff96908645283e",
+        "cleanup_attempt_ended_at_utc": null,
+        "cleanup_closed": false,
+        "command_argv": null,
+        "controller_id": "adaptive_congestion",
+        "controller_type": "dqn",
+        "effective_random_seeds": {
+          "ramp_flow_solver_seed": 42,
+          "sumo_seed": null
+        },
+        "evaluation_session_id": "adaptive_congestion_run:hour_16",
+        "framework_version": null,
+        "hour_index": 16,
+        "process_exit_code": null,
+        "process_launched_at_utc": null,
+        "python_version": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+        "quit_on_end": true,
+        "seed_policy": {
+          "ramp_flow_rng_independence_policy": "independent_generator_per_strategy_same_seed",
+          "replication_policy": {
+            "mode": "single_paired_seed",
+            "replication_count": 1
+          },
+          "sumo_seed_reset_each_hour": true
+        },
+        "session_ended_at_utc": null,
+        "session_start_attempted_at_utc": null,
+        "session_started_at_utc": null,
+        "simulation_end_time_seconds": null,
+        "simulation_start_time_seconds": null,
+        "source_revision": null,
+        "start_simulation": true,
+        "suite_id": "suite_35125207f489",
+        "sumo_seed_context_mismatch": false,
+        "sumo_version": null,
+        "traci_version": null
+      },
+      {
+        "checkpoint_path": "dqn_vsl_adaptive_congestion_model_seed42.pth",
+        "checkpoint_seed": 42,
+        "checkpoint_sha256": "dd8df2b97721a3724788a5b6766a29781cfbe7a08153abeafaff96908645283e",
+        "cleanup_attempt_ended_at_utc": null,
+        "cleanup_closed": false,
+        "command_argv": null,
+        "controller_id": "adaptive_congestion",
+        "controller_type": "dqn",
+        "effective_random_seeds": {
+          "ramp_flow_solver_seed": 42,
+          "sumo_seed": null
+        },
+        "evaluation_session_id": "adaptive_congestion_run:hour_17",
+        "framework_version": null,
+        "hour_index": 17,
+        "process_exit_code": null,
+        "process_launched_at_utc": null,
+        "python_version": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+        "quit_on_end": true,
+        "seed_policy": {
+          "ramp_flow_rng_independence_policy": "independent_generator_per_strategy_same_seed",
+          "replication_policy": {
+            "mode": "single_paired_seed",
+            "replication_count": 1
+          },
+          "sumo_seed_reset_each_hour": true
+        },
+        "session_ended_at_utc": null,
+        "session_start_attempted_at_utc": null,
+        "session_started_at_utc": null,
+        "simulation_end_time_seconds": null,
+        "simulation_start_time_seconds": null,
+        "source_revision": null,
+        "start_simulation": true,
+        "suite_id": "suite_35125207f489",
+        "sumo_seed_context_mismatch": false,
+        "sumo_version": null,
+        "traci_version": null
+      },
+      {
+        "checkpoint_path": "dqn_vsl_adaptive_congestion_model_seed42.pth",
+        "checkpoint_seed": 42,
+        "checkpoint_sha256": "dd8df2b97721a3724788a5b6766a29781cfbe7a08153abeafaff96908645283e",
+        "cleanup_attempt_ended_at_utc": null,
+        "cleanup_closed": false,
+        "command_argv": null,
+        "controller_id": "adaptive_congestion",
+        "controller_type": "dqn",
+        "effective_random_seeds": {
+          "ramp_flow_solver_seed": 42,
+          "sumo_seed": null
+        },
+        "evaluation_session_id": "adaptive_congestion_run:hour_18",
+        "framework_version": null,
+        "hour_index": 18,
+        "process_exit_code": null,
+        "process_launched_at_utc": null,
+        "python_version": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+        "quit_on_end": true,
+        "seed_policy": {
+          "ramp_flow_rng_independence_policy": "independent_generator_per_strategy_same_seed",
+          "replication_policy": {
+            "mode": "single_paired_seed",
+            "replication_count": 1
+          },
+          "sumo_seed_reset_each_hour": true
+        },
+        "session_ended_at_utc": null,
+        "session_start_attempted_at_utc": null,
+        "session_started_at_utc": null,
+        "simulation_end_time_seconds": null,
+        "simulation_start_time_seconds": null,
+        "source_revision": null,
+        "start_simulation": true,
+        "suite_id": "suite_35125207f489",
+        "sumo_seed_context_mismatch": false,
+        "sumo_version": null,
+        "traci_version": null
+      },
+      {
+        "checkpoint_path": "dqn_vsl_adaptive_congestion_model_seed42.pth",
+        "checkpoint_seed": 42,
+        "checkpoint_sha256": "dd8df2b97721a3724788a5b6766a29781cfbe7a08153abeafaff96908645283e",
+        "cleanup_attempt_ended_at_utc": null,
+        "cleanup_closed": false,
+        "command_argv": null,
+        "controller_id": "adaptive_congestion",
+        "controller_type": "dqn",
+        "effective_random_seeds": {
+          "ramp_flow_solver_seed": 42,
+          "sumo_seed": null
+        },
+        "evaluation_session_id": "adaptive_congestion_run:hour_19",
+        "framework_version": null,
+        "hour_index": 19,
+        "process_exit_code": null,
+        "process_launched_at_utc": null,
+        "python_version": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+        "quit_on_end": true,
+        "seed_policy": {
+          "ramp_flow_rng_independence_policy": "independent_generator_per_strategy_same_seed",
+          "replication_policy": {
+            "mode": "single_paired_seed",
+            "replication_count": 1
+          },
+          "sumo_seed_reset_each_hour": true
+        },
+        "session_ended_at_utc": null,
+        "session_start_attempted_at_utc": null,
+        "session_started_at_utc": null,
+        "simulation_end_time_seconds": null,
+        "simulation_start_time_seconds": null,
+        "source_revision": null,
+        "start_simulation": true,
+        "suite_id": "suite_35125207f489",
+        "sumo_seed_context_mismatch": false,
+        "sumo_version": null,
+        "traci_version": null
+      },
+      {
+        "checkpoint_path": "dqn_vsl_adaptive_congestion_model_seed42.pth",
+        "checkpoint_seed": 42,
+        "checkpoint_sha256": "dd8df2b97721a3724788a5b6766a29781cfbe7a08153abeafaff96908645283e",
+        "cleanup_attempt_ended_at_utc": null,
+        "cleanup_closed": false,
+        "command_argv": null,
+        "controller_id": "adaptive_congestion",
+        "controller_type": "dqn",
+        "effective_random_seeds": {
+          "ramp_flow_solver_seed": 42,
+          "sumo_seed": null
+        },
+        "evaluation_session_id": "adaptive_congestion_run:hour_20",
+        "framework_version": null,
+        "hour_index": 20,
+        "process_exit_code": null,
+        "process_launched_at_utc": null,
+        "python_version": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+        "quit_on_end": true,
+        "seed_policy": {
+          "ramp_flow_rng_independence_policy": "independent_generator_per_strategy_same_seed",
+          "replication_policy": {
+            "mode": "single_paired_seed",
+            "replication_count": 1
+          },
+          "sumo_seed_reset_each_hour": true
+        },
+        "session_ended_at_utc": null,
+        "session_start_attempted_at_utc": null,
+        "session_started_at_utc": null,
+        "simulation_end_time_seconds": null,
+        "simulation_start_time_seconds": null,
+        "source_revision": null,
+        "start_simulation": true,
+        "suite_id": "suite_35125207f489",
+        "sumo_seed_context_mismatch": false,
+        "sumo_version": null,
+        "traci_version": null
+      },
+      {
+        "checkpoint_path": "dqn_vsl_adaptive_congestion_model_seed42.pth",
+        "checkpoint_seed": 42,
+        "checkpoint_sha256": "dd8df2b97721a3724788a5b6766a29781cfbe7a08153abeafaff96908645283e",
+        "cleanup_attempt_ended_at_utc": null,
+        "cleanup_closed": false,
+        "command_argv": null,
+        "controller_id": "adaptive_congestion",
+        "controller_type": "dqn",
+        "effective_random_seeds": {
+          "ramp_flow_solver_seed": 42,
+          "sumo_seed": null
+        },
+        "evaluation_session_id": "adaptive_congestion_run:hour_21",
+        "framework_version": null,
+        "hour_index": 21,
+        "process_exit_code": null,
+        "process_launched_at_utc": null,
+        "python_version": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+        "quit_on_end": true,
+        "seed_policy": {
+          "ramp_flow_rng_independence_policy": "independent_generator_per_strategy_same_seed",
+          "replication_policy": {
+            "mode": "single_paired_seed",
+            "replication_count": 1
+          },
+          "sumo_seed_reset_each_hour": true
+        },
+        "session_ended_at_utc": null,
+        "session_start_attempted_at_utc": null,
+        "session_started_at_utc": null,
+        "simulation_end_time_seconds": null,
+        "simulation_start_time_seconds": null,
+        "source_revision": null,
+        "start_simulation": true,
+        "suite_id": "suite_35125207f489",
+        "sumo_seed_context_mismatch": false,
+        "sumo_version": null,
+        "traci_version": null
+      },
+      {
+        "checkpoint_path": "dqn_vsl_adaptive_congestion_model_seed42.pth",
+        "checkpoint_seed": 42,
+        "checkpoint_sha256": "dd8df2b97721a3724788a5b6766a29781cfbe7a08153abeafaff96908645283e",
+        "cleanup_attempt_ended_at_utc": null,
+        "cleanup_closed": false,
+        "command_argv": null,
+        "controller_id": "adaptive_congestion",
+        "controller_type": "dqn",
+        "effective_random_seeds": {
+          "ramp_flow_solver_seed": 42,
+          "sumo_seed": null
+        },
+        "evaluation_session_id": "adaptive_congestion_run:hour_22",
+        "framework_version": null,
+        "hour_index": 22,
+        "process_exit_code": null,
+        "process_launched_at_utc": null,
+        "python_version": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+        "quit_on_end": true,
+        "seed_policy": {
+          "ramp_flow_rng_independence_policy": "independent_generator_per_strategy_same_seed",
+          "replication_policy": {
+            "mode": "single_paired_seed",
+            "replication_count": 1
+          },
+          "sumo_seed_reset_each_hour": true
+        },
+        "session_ended_at_utc": null,
+        "session_start_attempted_at_utc": null,
+        "session_started_at_utc": null,
+        "simulation_end_time_seconds": null,
+        "simulation_start_time_seconds": null,
+        "source_revision": null,
+        "start_simulation": true,
+        "suite_id": "suite_35125207f489",
+        "sumo_seed_context_mismatch": false,
+        "sumo_version": null,
+        "traci_version": null
+      },
+      {
+        "checkpoint_path": "dqn_vsl_adaptive_congestion_model_seed42.pth",
+        "checkpoint_seed": 42,
+        "checkpoint_sha256": "dd8df2b97721a3724788a5b6766a29781cfbe7a08153abeafaff96908645283e",
+        "cleanup_attempt_ended_at_utc": null,
+        "cleanup_closed": false,
+        "command_argv": null,
+        "controller_id": "adaptive_congestion",
+        "controller_type": "dqn",
+        "effective_random_seeds": {
+          "ramp_flow_solver_seed": 42,
+          "sumo_seed": null
+        },
+        "evaluation_session_id": "adaptive_congestion_run:hour_23",
+        "framework_version": null,
+        "hour_index": 23,
+        "process_exit_code": null,
+        "process_launched_at_utc": null,
+        "python_version": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+        "quit_on_end": true,
+        "seed_policy": {
+          "ramp_flow_rng_independence_policy": "independent_generator_per_strategy_same_seed",
+          "replication_policy": {
+            "mode": "single_paired_seed",
+            "replication_count": 1
+          },
+          "sumo_seed_reset_each_hour": true
+        },
+        "session_ended_at_utc": null,
+        "session_start_attempted_at_utc": null,
+        "session_started_at_utc": null,
+        "simulation_end_time_seconds": null,
+        "simulation_start_time_seconds": null,
+        "source_revision": null,
+        "start_simulation": true,
+        "suite_id": "suite_35125207f489",
+        "sumo_seed_context_mismatch": false,
+        "sumo_version": null,
+        "traci_version": null
+      },
+      {
+        "checkpoint_path": "dqn_vsl_adaptive_congestion_model_seed42.pth",
+        "checkpoint_seed": 42,
+        "checkpoint_sha256": "dd8df2b97721a3724788a5b6766a29781cfbe7a08153abeafaff96908645283e",
+        "cleanup_attempt_ended_at_utc": "2026-12-10T09:22:22.523980+00:00",
+        "cleanup_closed": true,
+        "command_argv": [
+          "C:\\Program Files (x86)\\Eclipse\\Sumo\\bin\\sumo.exe",
+          "-c",
+          "C:\\Users\\bhara\\AppData\\Local\\Temp\\dtgm_suite_35125207f489_1796887144\\sessions\\adaptive_congestion_13bb7e836d\\adaptive_congestion_run\\hour_00\\evaluation.sumocfg",
+          "--seed",
+          "28815",
+          "--start",
+          "--quit-on-end",
+          "--remote-port",
+          "9382"
+        ],
+        "controller_id": "adaptive_congestion",
+        "controller_type": "dqn",
+        "effective_random_seeds": {
+          "ramp_flow_solver_seed": 42,
+          "sumo_seed": 28815
+        },
+        "evaluation_session_id": "adaptive_congestion_run:hour_00",
+        "framework_version": null,
+        "hour_index": 0,
+        "process_exit_code": 1,
+        "process_launched_at_utc": "2026-12-10T09:21:10.465354+00:00",
+        "python_version": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+        "quit_on_end": true,
+        "seed_policy": {
+          "ramp_flow_rng_independence_policy": "independent_generator_per_strategy_same_seed",
+          "replication_policy": {
+            "mode": "single_paired_seed",
+            "replication_count": 1
+          },
+          "sumo_seed_reset_each_hour": true
+        },
+        "session_ended_at_utc": "2026-12-10T09:22:22.523980+00:00",
+        "session_start_attempted_at_utc": "2026-12-10T09:21:10.300882+00:00",
+        "session_started_at_utc": "2026-12-10T09:21:12.025139+00:00",
+        "simulation_end_time_seconds": 3600.0,
+        "simulation_start_time_seconds": 0.0,
+        "source_revision": null,
+        "start_simulation": true,
+        "suite_id": "suite_35125207f489",
+        "sumo_seed_context_mismatch": false,
+        "sumo_version": "SUMO 1.27.1",
+        "traci_version": "0.0.0"
+      },
+      {
+        "checkpoint_path": "dqn_vsl_adaptive_congestion_model_seed42.pth",
+        "checkpoint_seed": 42,
+        "checkpoint_sha256": "dd8df2b97721a3724788a5b6766a29781cfbe7a08153abeafaff96908645283e",
+        "cleanup_attempt_ended_at_utc": "2026-12-10T09:23:33.409851+00:00",
+        "cleanup_closed": true,
+        "command_argv": [
+          "C:\\Program Files (x86)\\Eclipse\\Sumo\\bin\\sumo.exe",
+          "-c",
+          "C:\\Users\\bhara\\AppData\\Local\\Temp\\dtgm_suite_35125207f489_1796887144\\sessions\\adaptive_congestion_13bb7e836d\\adaptive_congestion_run\\hour_01\\evaluation.sumocfg",
+          "--seed",
+          "28815",
+          "--start",
+          "--quit-on-end",
+          "--remote-port",
+          "9905"
+        ],
+        "controller_id": "adaptive_congestion",
+        "controller_type": "dqn",
+        "effective_random_seeds": {
+          "ramp_flow_solver_seed": 42,
+          "sumo_seed": 28815
+        },
+        "evaluation_session_id": "adaptive_congestion_run:hour_01",
+        "framework_version": null,
+        "hour_index": 1,
+        "process_exit_code": 1,
+        "process_launched_at_utc": "2026-12-10T09:22:22.652116+00:00",
+        "python_version": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+        "quit_on_end": true,
+        "seed_policy": {
+          "ramp_flow_rng_independence_policy": "independent_generator_per_strategy_same_seed",
+          "replication_policy": {
+            "mode": "single_paired_seed",
+            "replication_count": 1
+          },
+          "sumo_seed_reset_each_hour": true
+        },
+        "session_ended_at_utc": "2026-12-10T09:23:33.409851+00:00",
+        "session_start_attempted_at_utc": "2026-12-10T09:22:22.581093+00:00",
+        "session_started_at_utc": "2026-12-10T09:22:24.215552+00:00",
+        "simulation_end_time_seconds": 3600.0,
+        "simulation_start_time_seconds": 0.0,
+        "source_revision": null,
+        "start_simulation": true,
+        "suite_id": "suite_35125207f489",
+        "sumo_seed_context_mismatch": false,
+        "sumo_version": "SUMO 1.27.1",
+        "traci_version": "0.0.0"
+      },
+      {
+        "checkpoint_path": "dqn_vsl_adaptive_congestion_model_seed42.pth",
+        "checkpoint_seed": 42,
+        "checkpoint_sha256": "dd8df2b97721a3724788a5b6766a29781cfbe7a08153abeafaff96908645283e",
+        "cleanup_attempt_ended_at_utc": "2026-12-10T09:24:43.064069+00:00",
+        "cleanup_closed": true,
+        "command_argv": [
+          "C:\\Program Files (x86)\\Eclipse\\Sumo\\bin\\sumo.exe",
+          "-c",
+          "C:\\Users\\bhara\\AppData\\Local\\Temp\\dtgm_suite_35125207f489_1796887144\\sessions\\adaptive_congestion_13bb7e836d\\adaptive_congestion_run\\hour_02\\evaluation.sumocfg",
+          "--seed",
+          "28815",
+          "--start",
+          "--quit-on-end",
+          "--remote-port",
+          "13439"
+        ],
+        "controller_id": "adaptive_congestion",
+        "controller_type": "dqn",
+        "effective_random_seeds": {
+          "ramp_flow_solver_seed": 42,
+          "sumo_seed": 28815
+        },
+        "evaluation_session_id": "adaptive_congestion_run:hour_02",
+        "framework_version": null,
+        "hour_index": 2,
+        "process_exit_code": 1,
+        "process_launched_at_utc": "2026-12-10T09:23:33.527088+00:00",
+        "python_version": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+        "quit_on_end": true,
+        "seed_policy": {
+          "ramp_flow_rng_independence_policy": "independent_generator_per_strategy_same_seed",
+          "replication_policy": {
+            "mode": "single_paired_seed",
+            "replication_count": 1
+          },
+          "sumo_seed_reset_each_hour": true
+        },
+        "session_ended_at_utc": "2026-12-10T09:24:43.064069+00:00",
+        "session_start_attempted_at_utc": "2026-12-10T09:23:33.463304+00:00",
+        "session_started_at_utc": "2026-12-10T09:23:35.099259+00:00",
+        "simulation_end_time_seconds": 3600.0,
+        "simulation_start_time_seconds": 0.0,
+        "source_revision": null,
+        "start_simulation": true,
+        "suite_id": "suite_35125207f489",
+        "sumo_seed_context_mismatch": false,
+        "sumo_version": "SUMO 1.27.1",
+        "traci_version": "0.0.0"
+      },
+      {
+        "checkpoint_path": "dqn_vsl_adaptive_congestion_model_seed42.pth",
+        "checkpoint_seed": 42,
+        "checkpoint_sha256": "dd8df2b97721a3724788a5b6766a29781cfbe7a08153abeafaff96908645283e",
+        "cleanup_attempt_ended_at_utc": "2026-12-10T09:25:47.754489+00:00",
+        "cleanup_closed": true,
+        "command_argv": [
+          "C:\\Program Files (x86)\\Eclipse\\Sumo\\bin\\sumo.exe",
+          "-c",
+          "C:\\Users\\bhara\\AppData\\Local\\Temp\\dtgm_suite_35125207f489_1796887144\\sessions\\adaptive_congestion_13bb7e836d\\adaptive_congestion_run\\hour_03\\evaluation.sumocfg",
+          "--seed",
+          "28815",
+          "--start",
+          "--quit-on-end",
+          "--remote-port",
+          "4243"
+        ],
+        "controller_id": "adaptive_congestion",
+        "controller_type": "dqn",
+        "effective_random_seeds": {
+          "ramp_flow_solver_seed": 42,
+          "sumo_seed": 28815
+        },
+        "evaluation_session_id": "adaptive_congestion_run:hour_03",
+        "framework_version": null,
+        "hour_index": 3,
+        "process_exit_code": 1,
+        "process_launched_at_utc": "2026-12-10T09:24:43.271777+00:00",
+        "python_version": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+        "quit_on_end": true,
+        "seed_policy": {
+          "ramp_flow_rng_independence_policy": "independent_generator_per_strategy_same_seed",
+          "replication_policy": {
+            "mode": "single_paired_seed",
+            "replication_count": 1
+          },
+          "sumo_seed_reset_each_hour": true
+        },
+        "session_ended_at_utc": "2026-12-10T09:25:47.754489+00:00",
+        "session_start_attempted_at_utc": "2026-12-10T09:24:43.122621+00:00",
+        "session_started_at_utc": "2026-12-10T09:24:44.812162+00:00",
+        "simulation_end_time_seconds": 3600.0,
+        "simulation_start_time_seconds": 0.0,
+        "source_revision": null,
+        "start_simulation": true,
+        "suite_id": "suite_35125207f489",
+        "sumo_seed_context_mismatch": false,
+        "sumo_version": "SUMO 1.27.1",
+        "traci_version": "0.0.0"
+      },
+      {
+        "checkpoint_path": "dqn_vsl_adaptive_congestion_model_seed42.pth",
+        "checkpoint_seed": 42,
+        "checkpoint_sha256": "dd8df2b97721a3724788a5b6766a29781cfbe7a08153abeafaff96908645283e",
+        "cleanup_attempt_ended_at_utc": "2026-12-10T09:26:50.578037+00:00",
+        "cleanup_closed": true,
+        "command_argv": [
+          "C:\\Program Files (x86)\\Eclipse\\Sumo\\bin\\sumo.exe",
+          "-c",
+          "C:\\Users\\bhara\\AppData\\Local\\Temp\\dtgm_suite_35125207f489_1796887144\\sessions\\adaptive_congestion_13bb7e836d\\adaptive_congestion_run\\hour_04\\evaluation.sumocfg",
+          "--seed",
+          "28815",
+          "--start",
+          "--quit-on-end",
+          "--remote-port",
+          "11981"
+        ],
+        "controller_id": "adaptive_congestion",
+        "controller_type": "dqn",
+        "effective_random_seeds": {
+          "ramp_flow_solver_seed": 42,
+          "sumo_seed": 28815
+        },
+        "evaluation_session_id": "adaptive_congestion_run:hour_04",
+        "framework_version": null,
+        "hour_index": 4,
+        "process_exit_code": 1,
+        "process_launched_at_utc": "2026-12-10T09:25:47.878806+00:00",
+        "python_version": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+        "quit_on_end": true,
+        "seed_policy": {
+          "ramp_flow_rng_independence_policy": "independent_generator_per_strategy_same_seed",
+          "replication_policy": {
+            "mode": "single_paired_seed",
+            "replication_count": 1
+          },
+          "sumo_seed_reset_each_hour": true
+        },
+        "session_ended_at_utc": "2026-12-10T09:26:50.578037+00:00",
+        "session_start_attempted_at_utc": "2026-12-10T09:25:47.812016+00:00",
+        "session_started_at_utc": "2026-12-10T09:25:49.410898+00:00",
+        "simulation_end_time_seconds": 3600.0,
+        "simulation_start_time_seconds": 0.0,
+        "source_revision": null,
+        "start_simulation": true,
+        "suite_id": "suite_35125207f489",
+        "sumo_seed_context_mismatch": false,
+        "sumo_version": "SUMO 1.27.1",
+        "traci_version": "0.0.0"
+      },
+      {
+        "checkpoint_path": "dqn_vsl_adaptive_congestion_model_seed42.pth",
+        "checkpoint_seed": 42,
+        "checkpoint_sha256": "dd8df2b97721a3724788a5b6766a29781cfbe7a08153abeafaff96908645283e",
+        "cleanup_attempt_ended_at_utc": "2026-12-10T09:27:52.568962+00:00",
+        "cleanup_closed": true,
+        "command_argv": [
+          "C:\\Program Files (x86)\\Eclipse\\Sumo\\bin\\sumo.exe",
+          "-c",
+          "C:\\Users\\bhara\\AppData\\Local\\Temp\\dtgm_suite_35125207f489_1796887144\\sessions\\adaptive_congestion_13bb7e836d\\adaptive_congestion_run\\hour_05\\evaluation.sumocfg",
+          "--seed",
+          "28815",
+          "--start",
+          "--quit-on-end",
+          "--remote-port",
+          "7108"
+        ],
+        "controller_id": "adaptive_congestion",
+        "controller_type": "dqn",
+        "effective_random_seeds": {
+          "ramp_flow_solver_seed": 42,
+          "sumo_seed": 28815
+        },
+        "evaluation_session_id": "adaptive_congestion_run:hour_05",
+        "framework_version": null,
+        "hour_index": 5,
+        "process_exit_code": 1,
+        "process_launched_at_utc": "2026-12-10T09:26:50.702740+00:00",
+        "python_version": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+        "quit_on_end": true,
+        "seed_policy": {
+          "ramp_flow_rng_independence_policy": "independent_generator_per_strategy_same_seed",
+          "replication_policy": {
+            "mode": "single_paired_seed",
+            "replication_count": 1
+          },
+          "sumo_seed_reset_each_hour": true
+        },
+        "session_ended_at_utc": "2026-12-10T09:27:52.568962+00:00",
+        "session_start_attempted_at_utc": "2026-12-10T09:26:50.631524+00:00",
+        "session_started_at_utc": "2026-12-10T09:26:52.257501+00:00",
+        "simulation_end_time_seconds": 3600.0,
+        "simulation_start_time_seconds": 0.0,
+        "source_revision": null,
+        "start_simulation": true,
+        "suite_id": "suite_35125207f489",
+        "sumo_seed_context_mismatch": false,
+        "sumo_version": "SUMO 1.27.1",
+        "traci_version": "0.0.0"
+      },
+      {
+        "checkpoint_path": "dqn_vsl_adaptive_congestion_model_seed42.pth",
+        "checkpoint_seed": 42,
+        "checkpoint_sha256": "dd8df2b97721a3724788a5b6766a29781cfbe7a08153abeafaff96908645283e",
+        "cleanup_attempt_ended_at_utc": "2026-12-10T09:28:53.777296+00:00",
+        "cleanup_closed": true,
+        "command_argv": [
+          "C:\\Program Files (x86)\\Eclipse\\Sumo\\bin\\sumo.exe",
+          "-c",
+          "C:\\Users\\bhara\\AppData\\Local\\Temp\\dtgm_suite_35125207f489_1796887144\\sessions\\adaptive_congestion_13bb7e836d\\adaptive_congestion_run\\hour_06\\evaluation.sumocfg",
+          "--seed",
+          "28815",
+          "--start",
+          "--quit-on-end",
+          "--remote-port",
+          "4107"
+        ],
+        "controller_id": "adaptive_congestion",
+        "controller_type": "dqn",
+        "effective_random_seeds": {
+          "ramp_flow_solver_seed": 42,
+          "sumo_seed": 28815
+        },
+        "evaluation_session_id": "adaptive_congestion_run:hour_06",
+        "framework_version": null,
+        "hour_index": 6,
+        "process_exit_code": 1,
+        "process_launched_at_utc": "2026-12-10T09:27:52.702261+00:00",
+        "python_version": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+        "quit_on_end": true,
+        "seed_policy": {
+          "ramp_flow_rng_independence_policy": "independent_generator_per_strategy_same_seed",
+          "replication_policy": {
+            "mode": "single_paired_seed",
+            "replication_count": 1
+          },
+          "sumo_seed_reset_each_hour": true
+        },
+        "session_ended_at_utc": "2026-12-10T09:28:53.777296+00:00",
+        "session_start_attempted_at_utc": "2026-12-10T09:27:52.625992+00:00",
+        "session_started_at_utc": "2026-12-10T09:27:54.252076+00:00",
+        "simulation_end_time_seconds": 3600.0,
+        "simulation_start_time_seconds": 0.0,
+        "source_revision": null,
+        "start_simulation": true,
+        "suite_id": "suite_35125207f489",
+        "sumo_seed_context_mismatch": false,
+        "sumo_version": "SUMO 1.27.1",
+        "traci_version": "0.0.0"
+      },
+      {
+        "checkpoint_path": "dqn_vsl_adaptive_congestion_model_seed42.pth",
+        "checkpoint_seed": 42,
+        "checkpoint_sha256": "dd8df2b97721a3724788a5b6766a29781cfbe7a08153abeafaff96908645283e",
+        "cleanup_attempt_ended_at_utc": "2026-12-10T09:29:53.526667+00:00",
+        "cleanup_closed": true,
+        "command_argv": [
+          "C:\\Program Files (x86)\\Eclipse\\Sumo\\bin\\sumo.exe",
+          "-c",
+          "C:\\Users\\bhara\\AppData\\Local\\Temp\\dtgm_suite_35125207f489_1796887144\\sessions\\adaptive_congestion_13bb7e836d\\adaptive_congestion_run\\hour_07\\evaluation.sumocfg",
+          "--seed",
+          "28815",
+          "--start",
+          "--quit-on-end",
+          "--remote-port",
+          "2598"
+        ],
+        "controller_id": "adaptive_congestion",
+        "controller_type": "dqn",
+        "effective_random_seeds": {
+          "ramp_flow_solver_seed": 42,
+          "sumo_seed": 28815
+        },
+        "evaluation_session_id": "adaptive_congestion_run:hour_07",
+        "framework_version": null,
+        "hour_index": 7,
+        "process_exit_code": 1,
+        "process_launched_at_utc": "2026-12-10T09:28:53.915440+00:00",
+        "python_version": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+        "quit_on_end": true,
+        "seed_policy": {
+          "ramp_flow_rng_independence_policy": "independent_generator_per_strategy_same_seed",
+          "replication_policy": {
+            "mode": "single_paired_seed",
+            "replication_count": 1
+          },
+          "sumo_seed_reset_each_hour": true
+        },
+        "session_ended_at_utc": "2026-12-10T09:29:53.526667+00:00",
+        "session_start_attempted_at_utc": "2026-12-10T09:28:53.844329+00:00",
+        "session_started_at_utc": "2026-12-10T09:28:55.492024+00:00",
+        "simulation_end_time_seconds": 3600.0,
+        "simulation_start_time_seconds": 0.0,
+        "source_revision": null,
+        "start_simulation": true,
+        "suite_id": "suite_35125207f489",
+        "sumo_seed_context_mismatch": false,
+        "sumo_version": "SUMO 1.27.1",
+        "traci_version": "0.0.0"
+      },
+      {
+        "checkpoint_path": "dqn_vsl_adaptive_congestion_model_seed42.pth",
+        "checkpoint_seed": 42,
+        "checkpoint_sha256": "dd8df2b97721a3724788a5b6766a29781cfbe7a08153abeafaff96908645283e",
+        "cleanup_attempt_ended_at_utc": "2026-12-10T09:31:24.398043+00:00",
+        "cleanup_closed": true,
+        "command_argv": [
+          "C:\\Program Files (x86)\\Eclipse\\Sumo\\bin\\sumo.exe",
+          "-c",
+          "C:\\Users\\bhara\\AppData\\Local\\Temp\\dtgm_suite_35125207f489_1796887144\\sessions\\adaptive_congestion_13bb7e836d\\adaptive_congestion_run\\hour_08\\evaluation.sumocfg",
+          "--seed",
+          "28815",
+          "--start",
+          "--quit-on-end",
+          "--remote-port",
+          "14197"
+        ],
+        "controller_id": "adaptive_congestion",
+        "controller_type": "dqn",
+        "effective_random_seeds": {
+          "ramp_flow_solver_seed": 42,
+          "sumo_seed": 28815
+        },
+        "evaluation_session_id": "adaptive_congestion_run:hour_08",
+        "framework_version": null,
+        "hour_index": 8,
+        "process_exit_code": 1,
+        "process_launched_at_utc": "2026-12-10T09:29:53.766745+00:00",
+        "python_version": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+        "quit_on_end": true,
+        "seed_policy": {
+          "ramp_flow_rng_independence_policy": "independent_generator_per_strategy_same_seed",
+          "replication_policy": {
+            "mode": "single_paired_seed",
+            "replication_count": 1
+          },
+          "sumo_seed_reset_each_hour": true
+        },
+        "session_ended_at_utc": "2026-12-10T09:31:24.398043+00:00",
+        "session_start_attempted_at_utc": "2026-12-10T09:29:53.603314+00:00",
+        "session_started_at_utc": "2026-12-10T09:29:55.318030+00:00",
+        "simulation_end_time_seconds": 3600.0,
+        "simulation_start_time_seconds": 0.0,
+        "source_revision": null,
+        "start_simulation": true,
+        "suite_id": "suite_35125207f489",
+        "sumo_seed_context_mismatch": false,
+        "sumo_version": "SUMO 1.27.1",
+        "traci_version": "0.0.0"
+      },
+      {
+        "checkpoint_path": "dqn_vsl_adaptive_congestion_model_seed42.pth",
+        "checkpoint_seed": 42,
+        "checkpoint_sha256": "dd8df2b97721a3724788a5b6766a29781cfbe7a08153abeafaff96908645283e",
+        "cleanup_attempt_ended_at_utc": "2026-12-10T09:33:31.223364+00:00",
+        "cleanup_closed": true,
+        "command_argv": [
+          "C:\\Program Files (x86)\\Eclipse\\Sumo\\bin\\sumo.exe",
+          "-c",
+          "C:\\Users\\bhara\\AppData\\Local\\Temp\\dtgm_suite_35125207f489_1796887144\\sessions\\adaptive_congestion_13bb7e836d\\adaptive_congestion_run\\hour_09\\evaluation.sumocfg",
+          "--seed",
+          "28815",
+          "--start",
+          "--quit-on-end",
+          "--remote-port",
+          "12888"
+        ],
+        "controller_id": "adaptive_congestion",
+        "controller_type": "dqn",
+        "effective_random_seeds": {
+          "ramp_flow_solver_seed": 42,
+          "sumo_seed": 28815
+        },
+        "evaluation_session_id": "adaptive_congestion_run:hour_09",
+        "framework_version": null,
+        "hour_index": 9,
+        "process_exit_code": 1,
+        "process_launched_at_utc": "2026-12-10T09:31:24.604454+00:00",
+        "python_version": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+        "quit_on_end": true,
+        "seed_policy": {
+          "ramp_flow_rng_independence_policy": "independent_generator_per_strategy_same_seed",
+          "replication_policy": {
+            "mode": "single_paired_seed",
+            "replication_count": 1
+          },
+          "sumo_seed_reset_each_hour": true
+        },
+        "session_ended_at_utc": "2026-12-10T09:33:31.223364+00:00",
+        "session_start_attempted_at_utc": "2026-12-10T09:31:24.485851+00:00",
+        "session_started_at_utc": "2026-12-10T09:31:27.039162+00:00",
+        "simulation_end_time_seconds": 3600.0,
+        "simulation_start_time_seconds": 0.0,
+        "source_revision": null,
+        "start_simulation": true,
+        "suite_id": "suite_35125207f489",
+        "sumo_seed_context_mismatch": false,
+        "sumo_version": "SUMO 1.27.1",
+        "traci_version": "0.0.0"
+      },
+      {
+        "checkpoint_path": "dqn_vsl_adaptive_congestion_model_seed42.pth",
+        "checkpoint_seed": 42,
+        "checkpoint_sha256": "dd8df2b97721a3724788a5b6766a29781cfbe7a08153abeafaff96908645283e",
+        "cleanup_attempt_ended_at_utc": "2026-12-10T09:36:20.062011+00:00",
+        "cleanup_closed": true,
+        "command_argv": [
+          "C:\\Program Files (x86)\\Eclipse\\Sumo\\bin\\sumo.exe",
+          "-c",
+          "C:\\Users\\bhara\\AppData\\Local\\Temp\\dtgm_suite_35125207f489_1796887144\\sessions\\adaptive_congestion_13bb7e836d\\adaptive_congestion_run\\hour_10\\evaluation.sumocfg",
+          "--seed",
+          "28815",
+          "--start",
+          "--quit-on-end",
+          "--remote-port",
+          "7079"
+        ],
+        "controller_id": "adaptive_congestion",
+        "controller_type": "dqn",
+        "effective_random_seeds": {
+          "ramp_flow_solver_seed": 42,
+          "sumo_seed": 28815
+        },
+        "evaluation_session_id": "adaptive_congestion_run:hour_10",
+        "framework_version": null,
+        "hour_index": 10,
+        "process_exit_code": 1,
+        "process_launched_at_utc": "2026-12-10T09:33:31.385718+00:00",
+        "python_version": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+        "quit_on_end": true,
+        "seed_policy": {
+          "ramp_flow_rng_independence_policy": "independent_generator_per_strategy_same_seed",
+          "replication_policy": {
+            "mode": "single_paired_seed",
+            "replication_count": 1
+          },
+          "sumo_seed_reset_each_hour": true
+        },
+        "session_ended_at_utc": "2026-12-10T09:36:20.062011+00:00",
+        "session_start_attempted_at_utc": "2026-12-10T09:33:31.289374+00:00",
+        "session_started_at_utc": "2026-12-10T09:33:33.901398+00:00",
+        "simulation_end_time_seconds": 3600.0,
+        "simulation_start_time_seconds": 0.0,
+        "source_revision": null,
+        "start_simulation": true,
+        "suite_id": "suite_35125207f489",
+        "sumo_seed_context_mismatch": false,
+        "sumo_version": "SUMO 1.27.1",
+        "traci_version": "0.0.0"
+      },
+      {
+        "checkpoint_path": "dqn_vsl_adaptive_congestion_model_seed42.pth",
+        "checkpoint_seed": 42,
+        "checkpoint_sha256": "dd8df2b97721a3724788a5b6766a29781cfbe7a08153abeafaff96908645283e",
+        "cleanup_attempt_ended_at_utc": "2026-12-10T09:39:01.837511+00:00",
+        "cleanup_closed": true,
+        "command_argv": [
+          "C:\\Program Files (x86)\\Eclipse\\Sumo\\bin\\sumo.exe",
+          "-c",
+          "C:\\Users\\bhara\\AppData\\Local\\Temp\\dtgm_suite_35125207f489_1796887144\\sessions\\adaptive_congestion_13bb7e836d\\adaptive_congestion_run\\hour_11\\evaluation.sumocfg",
+          "--seed",
+          "28815",
+          "--start",
+          "--quit-on-end",
+          "--remote-port",
+          "1368"
+        ],
+        "controller_id": "adaptive_congestion",
+        "controller_type": "dqn",
+        "effective_random_seeds": {
+          "ramp_flow_solver_seed": 42,
+          "sumo_seed": 28815
+        },
+        "evaluation_session_id": "adaptive_congestion_run:hour_11",
+        "framework_version": null,
+        "hour_index": 11,
+        "process_exit_code": 1,
+        "process_launched_at_utc": "2026-12-10T09:36:22.086805+00:00",
+        "python_version": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+        "quit_on_end": true,
+        "seed_policy": {
+          "ramp_flow_rng_independence_policy": "independent_generator_per_strategy_same_seed",
+          "replication_policy": {
+            "mode": "single_paired_seed",
+            "replication_count": 1
+          },
+          "sumo_seed_reset_each_hour": true
+        },
+        "session_ended_at_utc": "2026-12-10T09:39:01.837511+00:00",
+        "session_start_attempted_at_utc": "2026-12-10T09:36:20.386842+00:00",
+        "session_started_at_utc": "2026-12-10T09:36:25.527817+00:00",
+        "simulation_end_time_seconds": 3600.0,
+        "simulation_start_time_seconds": 0.0,
+        "source_revision": null,
+        "start_simulation": true,
+        "suite_id": "suite_35125207f489",
+        "sumo_seed_context_mismatch": false,
+        "sumo_version": "SUMO 1.27.1",
+        "traci_version": "0.0.0"
+      },
+      {
+        "checkpoint_path": "dqn_vsl_adaptive_congestion_model_seed42.pth",
+        "checkpoint_seed": 42,
+        "checkpoint_sha256": "dd8df2b97721a3724788a5b6766a29781cfbe7a08153abeafaff96908645283e",
+        "cleanup_attempt_ended_at_utc": "2026-12-10T09:41:19.959390+00:00",
+        "cleanup_closed": true,
+        "command_argv": [
+          "C:\\Program Files (x86)\\Eclipse\\Sumo\\bin\\sumo.exe",
+          "-c",
+          "C:\\Users\\bhara\\AppData\\Local\\Temp\\dtgm_suite_35125207f489_1796887144\\sessions\\adaptive_congestion_13bb7e836d\\adaptive_congestion_run\\hour_12\\evaluation.sumocfg",
+          "--seed",
+          "28815",
+          "--start",
+          "--quit-on-end",
+          "--remote-port",
+          "8225"
+        ],
+        "controller_id": "adaptive_congestion",
+        "controller_type": "dqn",
+        "effective_random_seeds": {
+          "ramp_flow_solver_seed": 42,
+          "sumo_seed": 28815
+        },
+        "evaluation_session_id": "adaptive_congestion_run:hour_12",
+        "framework_version": null,
+        "hour_index": 12,
+        "process_exit_code": 1,
+        "process_launched_at_utc": "2026-12-10T09:39:02.194484+00:00",
+        "python_version": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+        "quit_on_end": true,
+        "seed_policy": {
+          "ramp_flow_rng_independence_policy": "independent_generator_per_strategy_same_seed",
+          "replication_policy": {
+            "mode": "single_paired_seed",
+            "replication_count": 1
+          },
+          "sumo_seed_reset_each_hour": true
+        },
+        "session_ended_at_utc": "2026-12-10T09:41:19.959390+00:00",
+        "session_start_attempted_at_utc": "2026-12-10T09:39:01.984815+00:00",
+        "session_started_at_utc": "2026-12-10T09:39:05.527826+00:00",
+        "simulation_end_time_seconds": 3600.0,
+        "simulation_start_time_seconds": 0.0,
+        "source_revision": null,
+        "start_simulation": true,
+        "suite_id": "suite_35125207f489",
+        "sumo_seed_context_mismatch": false,
+        "sumo_version": "SUMO 1.27.1",
+        "traci_version": "0.0.0"
+      },
+      {
+        "checkpoint_path": "dqn_vsl_adaptive_congestion_model_seed42.pth",
+        "checkpoint_seed": 42,
+        "checkpoint_sha256": "dd8df2b97721a3724788a5b6766a29781cfbe7a08153abeafaff96908645283e",
+        "cleanup_attempt_ended_at_utc": "2026-12-10T09:42:28.715640+00:00",
+        "cleanup_closed": true,
+        "command_argv": [
+          "C:\\Program Files (x86)\\Eclipse\\Sumo\\bin\\sumo.exe",
+          "-c",
+          "C:\\Users\\bhara\\AppData\\Local\\Temp\\dtgm_suite_35125207f489_1796887144\\sessions\\adaptive_congestion_13bb7e836d\\adaptive_congestion_run\\hour_13\\evaluation.sumocfg",
+          "--seed",
+          "28815",
+          "--start",
+          "--quit-on-end",
+          "--remote-port",
+          "2335"
+        ],
+        "controller_id": "adaptive_congestion",
+        "controller_type": "dqn",
+        "effective_random_seeds": {
+          "ramp_flow_solver_seed": 42,
+          "sumo_seed": 28815
+        },
+        "evaluation_session_id": "adaptive_congestion_run:hour_13",
+        "framework_version": null,
+        "hour_index": 13,
+        "process_exit_code": 1,
+        "process_launched_at_utc": "2026-12-10T09:41:20.103672+00:00",
+        "python_version": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+        "quit_on_end": true,
+        "seed_policy": {
+          "ramp_flow_rng_independence_policy": "independent_generator_per_strategy_same_seed",
+          "replication_policy": {
+            "mode": "single_paired_seed",
+            "replication_count": 1
+          },
+          "sumo_seed_reset_each_hour": true
+        },
+        "session_ended_at_utc": "2026-12-10T09:42:28.715640+00:00",
+        "session_start_attempted_at_utc": "2026-12-10T09:41:20.030716+00:00",
+        "session_started_at_utc": "2026-12-10T09:41:21.692707+00:00",
+        "simulation_end_time_seconds": 3600.0,
+        "simulation_start_time_seconds": 0.0,
+        "source_revision": null,
+        "start_simulation": true,
+        "suite_id": "suite_35125207f489",
+        "sumo_seed_context_mismatch": false,
+        "sumo_version": "SUMO 1.27.1",
+        "traci_version": "0.0.0"
+      },
+      {
+        "checkpoint_path": "dqn_vsl_adaptive_congestion_model_seed42.pth",
+        "checkpoint_seed": 42,
+        "checkpoint_sha256": "dd8df2b97721a3724788a5b6766a29781cfbe7a08153abeafaff96908645283e",
+        "cleanup_attempt_ended_at_utc": "2026-12-10T09:43:42.481384+00:00",
+        "cleanup_closed": true,
+        "command_argv": [
+          "C:\\Program Files (x86)\\Eclipse\\Sumo\\bin\\sumo.exe",
+          "-c",
+          "C:\\Users\\bhara\\AppData\\Local\\Temp\\dtgm_suite_35125207f489_1796887144\\sessions\\adaptive_congestion_13bb7e836d\\adaptive_congestion_run\\hour_14\\evaluation.sumocfg",
+          "--seed",
+          "28815",
+          "--start",
+          "--quit-on-end",
+          "--remote-port",
+          "9406"
+        ],
+        "controller_id": "adaptive_congestion",
+        "controller_type": "dqn",
+        "effective_random_seeds": {
+          "ramp_flow_solver_seed": 42,
+          "sumo_seed": 28815
+        },
+        "evaluation_session_id": "adaptive_congestion_run:hour_14",
+        "framework_version": null,
+        "hour_index": 14,
+        "process_exit_code": 1,
+        "process_launched_at_utc": "2026-12-10T09:42:29.089948+00:00",
+        "python_version": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+        "quit_on_end": true,
+        "seed_policy": {
+          "ramp_flow_rng_independence_policy": "independent_generator_per_strategy_same_seed",
+          "replication_policy": {
+            "mode": "single_paired_seed",
+            "replication_count": 1
+          },
+          "sumo_seed_reset_each_hour": true
+        },
+        "session_ended_at_utc": "2026-12-10T09:43:42.481384+00:00",
+        "session_start_attempted_at_utc": "2026-12-10T09:42:28.763035+00:00",
+        "session_started_at_utc": "2026-12-10T09:42:30.618560+00:00",
+        "simulation_end_time_seconds": 3600.0,
+        "simulation_start_time_seconds": 0.0,
+        "source_revision": null,
+        "start_simulation": true,
+        "suite_id": "suite_35125207f489",
+        "sumo_seed_context_mismatch": false,
+        "sumo_version": "SUMO 1.27.1",
+        "traci_version": "0.0.0"
+      },
+      {
+        "checkpoint_path": "dqn_vsl_adaptive_congestion_model_seed42.pth",
+        "checkpoint_seed": 42,
+        "checkpoint_sha256": "dd8df2b97721a3724788a5b6766a29781cfbe7a08153abeafaff96908645283e",
+        "cleanup_attempt_ended_at_utc": "2026-12-10T09:44:58.349140+00:00",
+        "cleanup_closed": true,
+        "command_argv": [
+          "C:\\Program Files (x86)\\Eclipse\\Sumo\\bin\\sumo.exe",
+          "-c",
+          "C:\\Users\\bhara\\AppData\\Local\\Temp\\dtgm_suite_35125207f489_1796887144\\sessions\\adaptive_congestion_13bb7e836d\\adaptive_congestion_run\\hour_15\\evaluation.sumocfg",
+          "--seed",
+          "28815",
+          "--start",
+          "--quit-on-end",
+          "--remote-port",
+          "4802"
+        ],
+        "controller_id": "adaptive_congestion",
+        "controller_type": "dqn",
+        "effective_random_seeds": {
+          "ramp_flow_solver_seed": 42,
+          "sumo_seed": 28815
+        },
+        "evaluation_session_id": "adaptive_congestion_run:hour_15",
+        "framework_version": null,
+        "hour_index": 15,
+        "process_exit_code": 1,
+        "process_launched_at_utc": "2026-12-10T09:43:42.633841+00:00",
+        "python_version": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+        "quit_on_end": true,
+        "seed_policy": {
+          "ramp_flow_rng_independence_policy": "independent_generator_per_strategy_same_seed",
+          "replication_policy": {
+            "mode": "single_paired_seed",
+            "replication_count": 1
+          },
+          "sumo_seed_reset_each_hour": true
+        },
+        "session_ended_at_utc": "2026-12-10T09:44:58.349140+00:00",
+        "session_start_attempted_at_utc": "2026-12-10T09:43:42.550399+00:00",
+        "session_started_at_utc": "2026-12-10T09:43:44.178039+00:00",
+        "simulation_end_time_seconds": 3600.0,
+        "simulation_start_time_seconds": 0.0,
+        "source_revision": null,
+        "start_simulation": true,
+        "suite_id": "suite_35125207f489",
+        "sumo_seed_context_mismatch": false,
+        "sumo_version": "SUMO 1.27.1",
+        "traci_version": "0.0.0"
+      },
+      {
+        "checkpoint_path": "dqn_vsl_adaptive_congestion_model_seed42.pth",
+        "checkpoint_seed": 42,
+        "checkpoint_sha256": "dd8df2b97721a3724788a5b6766a29781cfbe7a08153abeafaff96908645283e",
+        "cleanup_attempt_ended_at_utc": "2026-12-10T09:46:11.122524+00:00",
+        "cleanup_closed": true,
+        "command_argv": [
+          "C:\\Program Files (x86)\\Eclipse\\Sumo\\bin\\sumo.exe",
+          "-c",
+          "C:\\Users\\bhara\\AppData\\Local\\Temp\\dtgm_suite_35125207f489_1796887144\\sessions\\adaptive_congestion_13bb7e836d\\adaptive_congestion_run\\hour_16\\evaluation.sumocfg",
+          "--seed",
+          "28815",
+          "--start",
+          "--quit-on-end",
+          "--remote-port",
+          "2032"
+        ],
+        "controller_id": "adaptive_congestion",
+        "controller_type": "dqn",
+        "effective_random_seeds": {
+          "ramp_flow_solver_seed": 42,
+          "sumo_seed": 28815
+        },
+        "evaluation_session_id": "adaptive_congestion_run:hour_16",
+        "framework_version": null,
+        "hour_index": 16,
+        "process_exit_code": 1,
+        "process_launched_at_utc": "2026-12-10T09:44:58.485825+00:00",
+        "python_version": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+        "quit_on_end": true,
+        "seed_policy": {
+          "ramp_flow_rng_independence_policy": "independent_generator_per_strategy_same_seed",
+          "replication_policy": {
+            "mode": "single_paired_seed",
+            "replication_count": 1
+          },
+          "sumo_seed_reset_each_hour": true
+        },
+        "session_ended_at_utc": "2026-12-10T09:46:11.122524+00:00",
+        "session_start_attempted_at_utc": "2026-12-10T09:44:58.411170+00:00",
+        "session_started_at_utc": "2026-12-10T09:45:00.056550+00:00",
+        "simulation_end_time_seconds": 3600.0,
+        "simulation_start_time_seconds": 0.0,
+        "source_revision": null,
+        "start_simulation": true,
+        "suite_id": "suite_35125207f489",
+        "sumo_seed_context_mismatch": false,
+        "sumo_version": "SUMO 1.27.1",
+        "traci_version": "0.0.0"
+      },
+      {
+        "checkpoint_path": "dqn_vsl_adaptive_congestion_model_seed42.pth",
+        "checkpoint_seed": 42,
+        "checkpoint_sha256": "dd8df2b97721a3724788a5b6766a29781cfbe7a08153abeafaff96908645283e",
+        "cleanup_attempt_ended_at_utc": "2026-12-10T09:47:22.901665+00:00",
+        "cleanup_closed": true,
+        "command_argv": [
+          "C:\\Program Files (x86)\\Eclipse\\Sumo\\bin\\sumo.exe",
+          "-c",
+          "C:\\Users\\bhara\\AppData\\Local\\Temp\\dtgm_suite_35125207f489_1796887144\\sessions\\adaptive_congestion_13bb7e836d\\adaptive_congestion_run\\hour_17\\evaluation.sumocfg",
+          "--seed",
+          "28815",
+          "--start",
+          "--quit-on-end",
+          "--remote-port",
+          "5560"
+        ],
+        "controller_id": "adaptive_congestion",
+        "controller_type": "dqn",
+        "effective_random_seeds": {
+          "ramp_flow_solver_seed": 42,
+          "sumo_seed": 28815
+        },
+        "evaluation_session_id": "adaptive_congestion_run:hour_17",
+        "framework_version": null,
+        "hour_index": 17,
+        "process_exit_code": 1,
+        "process_launched_at_utc": "2026-12-10T09:46:11.363957+00:00",
+        "python_version": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+        "quit_on_end": true,
+        "seed_policy": {
+          "ramp_flow_rng_independence_policy": "independent_generator_per_strategy_same_seed",
+          "replication_policy": {
+            "mode": "single_paired_seed",
+            "replication_count": 1
+          },
+          "sumo_seed_reset_each_hour": true
+        },
+        "session_ended_at_utc": "2026-12-10T09:47:22.901665+00:00",
+        "session_start_attempted_at_utc": "2026-12-10T09:46:11.182852+00:00",
+        "session_started_at_utc": "2026-12-10T09:46:12.921381+00:00",
+        "simulation_end_time_seconds": 3600.0,
+        "simulation_start_time_seconds": 0.0,
+        "source_revision": null,
+        "start_simulation": true,
+        "suite_id": "suite_35125207f489",
+        "sumo_seed_context_mismatch": false,
+        "sumo_version": "SUMO 1.27.1",
+        "traci_version": "0.0.0"
+      },
+      {
+        "checkpoint_path": "dqn_vsl_adaptive_congestion_model_seed42.pth",
+        "checkpoint_seed": 42,
+        "checkpoint_sha256": "dd8df2b97721a3724788a5b6766a29781cfbe7a08153abeafaff96908645283e",
+        "cleanup_attempt_ended_at_utc": "2026-12-10T09:48:34.722372+00:00",
+        "cleanup_closed": true,
+        "command_argv": [
+          "C:\\Program Files (x86)\\Eclipse\\Sumo\\bin\\sumo.exe",
+          "-c",
+          "C:\\Users\\bhara\\AppData\\Local\\Temp\\dtgm_suite_35125207f489_1796887144\\sessions\\adaptive_congestion_13bb7e836d\\adaptive_congestion_run\\hour_18\\evaluation.sumocfg",
+          "--seed",
+          "28815",
+          "--start",
+          "--quit-on-end",
+          "--remote-port",
+          "10478"
+        ],
+        "controller_id": "adaptive_congestion",
+        "controller_type": "dqn",
+        "effective_random_seeds": {
+          "ramp_flow_solver_seed": 42,
+          "sumo_seed": 28815
+        },
+        "evaluation_session_id": "adaptive_congestion_run:hour_18",
+        "framework_version": null,
+        "hour_index": 18,
+        "process_exit_code": 1,
+        "process_launched_at_utc": "2026-12-10T09:47:23.023478+00:00",
+        "python_version": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+        "quit_on_end": true,
+        "seed_policy": {
+          "ramp_flow_rng_independence_policy": "independent_generator_per_strategy_same_seed",
+          "replication_policy": {
+            "mode": "single_paired_seed",
+            "replication_count": 1
+          },
+          "sumo_seed_reset_each_hour": true
+        },
+        "session_ended_at_utc": "2026-12-10T09:48:34.722372+00:00",
+        "session_start_attempted_at_utc": "2026-12-10T09:47:22.953674+00:00",
+        "session_started_at_utc": "2026-12-10T09:47:24.573579+00:00",
+        "simulation_end_time_seconds": 3600.0,
+        "simulation_start_time_seconds": 0.0,
+        "source_revision": null,
+        "start_simulation": true,
+        "suite_id": "suite_35125207f489",
+        "sumo_seed_context_mismatch": false,
+        "sumo_version": "SUMO 1.27.1",
+        "traci_version": "0.0.0"
+      },
+      {
+        "checkpoint_path": "dqn_vsl_adaptive_congestion_model_seed42.pth",
+        "checkpoint_seed": 42,
+        "checkpoint_sha256": "dd8df2b97721a3724788a5b6766a29781cfbe7a08153abeafaff96908645283e",
+        "cleanup_attempt_ended_at_utc": "2026-12-10T09:49:45.476111+00:00",
+        "cleanup_closed": true,
+        "command_argv": [
+          "C:\\Program Files (x86)\\Eclipse\\Sumo\\bin\\sumo.exe",
+          "-c",
+          "C:\\Users\\bhara\\AppData\\Local\\Temp\\dtgm_suite_35125207f489_1796887144\\sessions\\adaptive_congestion_13bb7e836d\\adaptive_congestion_run\\hour_19\\evaluation.sumocfg",
+          "--seed",
+          "28815",
+          "--start",
+          "--quit-on-end",
+          "--remote-port",
+          "8320"
+        ],
+        "controller_id": "adaptive_congestion",
+        "controller_type": "dqn",
+        "effective_random_seeds": {
+          "ramp_flow_solver_seed": 42,
+          "sumo_seed": 28815
+        },
+        "evaluation_session_id": "adaptive_congestion_run:hour_19",
+        "framework_version": null,
+        "hour_index": 19,
+        "process_exit_code": 1,
+        "process_launched_at_utc": "2026-12-10T09:48:34.841449+00:00",
+        "python_version": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+        "quit_on_end": true,
+        "seed_policy": {
+          "ramp_flow_rng_independence_policy": "independent_generator_per_strategy_same_seed",
+          "replication_policy": {
+            "mode": "single_paired_seed",
+            "replication_count": 1
+          },
+          "sumo_seed_reset_each_hour": true
+        },
+        "session_ended_at_utc": "2026-12-10T09:49:45.476111+00:00",
+        "session_start_attempted_at_utc": "2026-12-10T09:48:34.776746+00:00",
+        "session_started_at_utc": "2026-12-10T09:48:36.392396+00:00",
+        "simulation_end_time_seconds": 3600.0,
+        "simulation_start_time_seconds": 0.0,
+        "source_revision": null,
+        "start_simulation": true,
+        "suite_id": "suite_35125207f489",
+        "sumo_seed_context_mismatch": false,
+        "sumo_version": "SUMO 1.27.1",
+        "traci_version": "0.0.0"
+      },
+      {
+        "checkpoint_path": "dqn_vsl_adaptive_congestion_model_seed42.pth",
+        "checkpoint_seed": 42,
+        "checkpoint_sha256": "dd8df2b97721a3724788a5b6766a29781cfbe7a08153abeafaff96908645283e",
+        "cleanup_attempt_ended_at_utc": "2026-12-10T09:50:57.189086+00:00",
+        "cleanup_closed": true,
+        "command_argv": [
+          "C:\\Program Files (x86)\\Eclipse\\Sumo\\bin\\sumo.exe",
+          "-c",
+          "C:\\Users\\bhara\\AppData\\Local\\Temp\\dtgm_suite_35125207f489_1796887144\\sessions\\adaptive_congestion_13bb7e836d\\adaptive_congestion_run\\hour_20\\evaluation.sumocfg",
+          "--seed",
+          "28815",
+          "--start",
+          "--quit-on-end",
+          "--remote-port",
+          "10463"
+        ],
+        "controller_id": "adaptive_congestion",
+        "controller_type": "dqn",
+        "effective_random_seeds": {
+          "ramp_flow_solver_seed": 42,
+          "sumo_seed": 28815
+        },
+        "evaluation_session_id": "adaptive_congestion_run:hour_20",
+        "framework_version": null,
+        "hour_index": 20,
+        "process_exit_code": 1,
+        "process_launched_at_utc": "2026-12-10T09:49:45.588249+00:00",
+        "python_version": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+        "quit_on_end": true,
+        "seed_policy": {
+          "ramp_flow_rng_independence_policy": "independent_generator_per_strategy_same_seed",
+          "replication_policy": {
+            "mode": "single_paired_seed",
+            "replication_count": 1
+          },
+          "sumo_seed_reset_each_hour": true
+        },
+        "session_ended_at_utc": "2026-12-10T09:50:57.189086+00:00",
+        "session_start_attempted_at_utc": "2026-12-10T09:49:45.519258+00:00",
+        "session_started_at_utc": "2026-12-10T09:49:47.154586+00:00",
+        "simulation_end_time_seconds": 3600.0,
+        "simulation_start_time_seconds": 0.0,
+        "source_revision": null,
+        "start_simulation": true,
+        "suite_id": "suite_35125207f489",
+        "sumo_seed_context_mismatch": false,
+        "sumo_version": "SUMO 1.27.1",
+        "traci_version": "0.0.0"
+      },
+      {
+        "checkpoint_path": "dqn_vsl_adaptive_congestion_model_seed42.pth",
+        "checkpoint_seed": 42,
+        "checkpoint_sha256": "dd8df2b97721a3724788a5b6766a29781cfbe7a08153abeafaff96908645283e",
+        "cleanup_attempt_ended_at_utc": "2026-12-10T09:52:10.231692+00:00",
+        "cleanup_closed": true,
+        "command_argv": [
+          "C:\\Program Files (x86)\\Eclipse\\Sumo\\bin\\sumo.exe",
+          "-c",
+          "C:\\Users\\bhara\\AppData\\Local\\Temp\\dtgm_suite_35125207f489_1796887144\\sessions\\adaptive_congestion_13bb7e836d\\adaptive_congestion_run\\hour_21\\evaluation.sumocfg",
+          "--seed",
+          "28815",
+          "--start",
+          "--quit-on-end",
+          "--remote-port",
+          "4948"
+        ],
+        "controller_id": "adaptive_congestion",
+        "controller_type": "dqn",
+        "effective_random_seeds": {
+          "ramp_flow_solver_seed": 42,
+          "sumo_seed": 28815
+        },
+        "evaluation_session_id": "adaptive_congestion_run:hour_21",
+        "framework_version": null,
+        "hour_index": 21,
+        "process_exit_code": 1,
+        "process_launched_at_utc": "2026-12-10T09:50:57.434581+00:00",
+        "python_version": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+        "quit_on_end": true,
+        "seed_policy": {
+          "ramp_flow_rng_independence_policy": "independent_generator_per_strategy_same_seed",
+          "replication_policy": {
+            "mode": "single_paired_seed",
+            "replication_count": 1
+          },
+          "sumo_seed_reset_each_hour": true
+        },
+        "session_ended_at_utc": "2026-12-10T09:52:10.231692+00:00",
+        "session_start_attempted_at_utc": "2026-12-10T09:50:57.239757+00:00",
+        "session_started_at_utc": "2026-12-10T09:50:59.051787+00:00",
+        "simulation_end_time_seconds": 3600.0,
+        "simulation_start_time_seconds": 0.0,
+        "source_revision": null,
+        "start_simulation": true,
+        "suite_id": "suite_35125207f489",
+        "sumo_seed_context_mismatch": false,
+        "sumo_version": "SUMO 1.27.1",
+        "traci_version": "0.0.0"
+      },
+      {
+        "checkpoint_path": "dqn_vsl_adaptive_congestion_model_seed42.pth",
+        "checkpoint_seed": 42,
+        "checkpoint_sha256": "dd8df2b97721a3724788a5b6766a29781cfbe7a08153abeafaff96908645283e",
+        "cleanup_attempt_ended_at_utc": "2026-12-10T09:53:22.784358+00:00",
+        "cleanup_closed": true,
+        "command_argv": [
+          "C:\\Program Files (x86)\\Eclipse\\Sumo\\bin\\sumo.exe",
+          "-c",
+          "C:\\Users\\bhara\\AppData\\Local\\Temp\\dtgm_suite_35125207f489_1796887144\\sessions\\adaptive_congestion_13bb7e836d\\adaptive_congestion_run\\hour_22\\evaluation.sumocfg",
+          "--seed",
+          "28815",
+          "--start",
+          "--quit-on-end",
+          "--remote-port",
+          "13612"
+        ],
+        "controller_id": "adaptive_congestion",
+        "controller_type": "dqn",
+        "effective_random_seeds": {
+          "ramp_flow_solver_seed": 42,
+          "sumo_seed": 28815
+        },
+        "evaluation_session_id": "adaptive_congestion_run:hour_22",
+        "framework_version": null,
+        "hour_index": 22,
+        "process_exit_code": 1,
+        "process_launched_at_utc": "2026-12-10T09:52:10.351401+00:00",
+        "python_version": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+        "quit_on_end": true,
+        "seed_policy": {
+          "ramp_flow_rng_independence_policy": "independent_generator_per_strategy_same_seed",
+          "replication_policy": {
+            "mode": "single_paired_seed",
+            "replication_count": 1
+          },
+          "sumo_seed_reset_each_hour": true
+        },
+        "session_ended_at_utc": "2026-12-10T09:53:22.784358+00:00",
+        "session_start_attempted_at_utc": "2026-12-10T09:52:10.283521+00:00",
+        "session_started_at_utc": "2026-12-10T09:52:11.918775+00:00",
+        "simulation_end_time_seconds": 3600.0,
+        "simulation_start_time_seconds": 0.0,
+        "source_revision": null,
+        "start_simulation": true,
+        "suite_id": "suite_35125207f489",
+        "sumo_seed_context_mismatch": false,
+        "sumo_version": "SUMO 1.27.1",
+        "traci_version": "0.0.0"
+      },
+      {
+        "checkpoint_path": "dqn_vsl_adaptive_congestion_model_seed42.pth",
+        "checkpoint_seed": 42,
+        "checkpoint_sha256": "dd8df2b97721a3724788a5b6766a29781cfbe7a08153abeafaff96908645283e",
+        "cleanup_attempt_ended_at_utc": "2026-12-10T09:54:35.813554+00:00",
+        "cleanup_closed": true,
+        "command_argv": [
+          "C:\\Program Files (x86)\\Eclipse\\Sumo\\bin\\sumo.exe",
+          "-c",
+          "C:\\Users\\bhara\\AppData\\Local\\Temp\\dtgm_suite_35125207f489_1796887144\\sessions\\adaptive_congestion_13bb7e836d\\adaptive_congestion_run\\hour_23\\evaluation.sumocfg",
+          "--seed",
+          "28815",
+          "--start",
+          "--quit-on-end",
+          "--remote-port",
+          "14026"
+        ],
+        "controller_id": "adaptive_congestion",
+        "controller_type": "dqn",
+        "effective_random_seeds": {
+          "ramp_flow_solver_seed": 42,
+          "sumo_seed": 28815
+        },
+        "evaluation_session_id": "adaptive_congestion_run:hour_23",
+        "framework_version": null,
+        "hour_index": 23,
+        "process_exit_code": 1,
+        "process_launched_at_utc": "2026-12-10T09:53:22.902680+00:00",
+        "python_version": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+        "quit_on_end": true,
+        "seed_policy": {
+          "ramp_flow_rng_independence_policy": "independent_generator_per_strategy_same_seed",
+          "replication_policy": {
+            "mode": "single_paired_seed",
+            "replication_count": 1
+          },
+          "sumo_seed_reset_each_hour": true
+        },
+        "session_ended_at_utc": "2026-12-10T09:54:35.813554+00:00",
+        "session_start_attempted_at_utc": "2026-12-10T09:53:22.834614+00:00",
+        "session_started_at_utc": "2026-12-10T09:53:24.467629+00:00",
+        "simulation_end_time_seconds": 3600.0,
+        "simulation_start_time_seconds": 0.0,
+        "source_revision": null,
+        "start_simulation": true,
+        "suite_id": "suite_35125207f489",
+        "sumo_seed_context_mismatch": false,
+        "sumo_version": "SUMO 1.27.1",
+        "traci_version": "0.0.0"
+      }
+    ],
+    "suite_id": "suite_35125207f489"
+  },
+  "schema_semantics": {
+    "decision_events.csv": "One row per pre-step decision boundary. Simulation and decision time are equal and identify the start of the row's half-open demand interval. decision_index equals the global dataset row index. The observation is instantaneous for the initial DQN action and otherwise the engine's completed-interval decision observation. transition_reward belongs to the preceding transition identified by rewarded_dataset_row_index and rewarded_action_index; blank values mean unavailable/not applicable.",
+    "hourly_summary.csv": "One row per completed reporting hour. Metrics are arithmetic means of the hour's completed 60-second interval observations, except maximum_halting, which is the maximum of interval maxima.",
+    "interval_observations.csv": "One row per completed half-open 60-second demand interval. Traffic observation fields are engine-produced interval aggregates over its per-step observations; mean speed is averaged over samples with vehicles, or zero when there are none. occupancy_raw is not converted; interval_average_halting and interval_maximum_halting are separate measures."
+  },
+  "schema_version": 1,
+  "status": "completed",
+  "strategy_family": "adaptive_congestion",
+  "strategy_id": "adaptive_congestion",
+  "vsl_distribution": {
+    "100": 1440,
+    "120": 0,
+    "60": 0,
+    "80": 0
+  }
+}

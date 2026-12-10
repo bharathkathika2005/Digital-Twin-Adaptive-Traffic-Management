@@ -1,0 +1,58 @@
+======================================================================
+FRESH FILE INVENTORY & VERIFICATION SUMMARY
+Generated: 2026-12-10T20:06:34
+Source Root: C:\Users\bhara\DTGM_Project\DTGM_Agent\SCENARIO-II (excluding PROJECT_RESULTS_ARCHIVE)
+======================================================================
+
+1. CURRENT SOURCE INVENTORY
+   - Total files discovered : 4,855
+   - Accessible files       : 4,855
+   - Inaccessible files     : 0
+   - Total size             : 227.40 MB (238,448,500 bytes)
+   - Duplicate SHA-256 grps : 2,025
+
+2. COMPARISON AGAINST BASELINE
+   - User-stated original baseline : 2,491 files, 109.17 MB, 0 inaccessible, 42 duplicate groups
+   - Manifest (_TEMP_INVENTORY_REPORTS/current_complete_inventory.csv, non-archive): 4,831 files, 207.27 MB
+   - File count difference (vs 2,491)  : +2,364
+   - Size difference (vs 109.17 MB)    : +118.23 MB
+   - File count diff (vs manifest)     : +24
+   - Unchanged files (vs manifest)     : 4,831
+   - Newly discovered files (vs manif.): 24
+   - Modified files (vs manifest)      : 0
+   - Missing files (vs manifest)       : 0
+
+3. TOP FILE EXTENSIONS
+   - .xml       : 1,984 files (23.17 MB)
+   - .py        :   502 files (14.88 MB)
+   - .xlsx      :   484 files (6.49 MB)
+   - .log       :   394 files (0.05 MB)
+   - .sumocfg   :   386 files (0.76 MB)
+   - .csv       :   374 files (86.02 MB)
+   - .pyc       :   152 files (2.44 MB)
+   - .png       :   150 files (35.00 MB)
+   - .md        :   134 files (1.22 MB)
+   - .json      :   110 files (25.22 MB)
+   - .pth       :    84 files (4.61 MB)
+   - .txt       :    38 files (1.04 MB)
+   - .bak       :    16 files (0.81 MB)
+   - .pdf       :    13 files (12.13 MB)
+   - (no_ext)   :    12 files (0.08 MB)
+
+4. PROJECT COMPONENTS IDENTIFIED
+   - Dataset-2                    : 1,694 files (54.35 MB)
+   - Evaluation Results & Logs    : 1,233 files (28.69 MB)
+   - Python Source Code           :   462 files (12.70 MB)
+   - DQN Models & Checkpoints     :   452 files (25.61 MB)
+   - SUMO Network & Config        :   414 files (7.49 MB)
+   - Other                        :   198 files (12.00 MB)
+   - Dataset-1                    :   179 files (17.66 MB)
+   - Comparative CSVs & Rankings  :   136 files (37.09 MB)
+   - Reports, PPTs, IEEE & Viva   :    55 files (21.59 MB)
+   - Graphs & Visualizations      :    32 files (10.21 MB)
+
+5. PROJECT_RESULTS_ARCHIVE INTEGRITY
+   - Archive subfolders : Audit_and_Verification, Common_Project_Files, Dataset-1, Dataset-2, Fresh_Inventory_Verification
+   - Archive file count : 0 (excluding Fresh_Inventory_Verification)
+   - Archive total size : 0.00 MB (0 bytes)
+   - Status             : Intact (read-only verification; no files modified or deleted)

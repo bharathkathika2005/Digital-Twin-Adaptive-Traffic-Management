@@ -1,0 +1,8 @@
+Total folders: 1376
+Total files: 7219
+Original SCENARIO-II files: 4640
+PROJECT_RESULTS_ARCHIVE files: 2579
+Total storage size: 330.69 MB
+Duplicate hash groups: 2060
+Inaccessible files: 0
+Unclassified files: 63

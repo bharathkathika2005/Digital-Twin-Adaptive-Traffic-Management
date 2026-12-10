@@ -1,0 +1,36 @@
+***Starting server on port 13781 ***
+Loading net-file from 'C:\Users\bhara\DTGM_Project\DTGM_Agent\SCENARIO-II\in/motorway_GE_edges_300m_x16.net.xml' ... done (14ms).
+Loading additional-files from 'C:\Users\bhara\DTGM_Project\DTGM_Agent\SCENARIO-II\in\add\vtype\vtype_distribution.add.xml' ... done (41ms).
+Loading additional-files from 'C:\Users\bhara\DTGM_Project\DTGM_Agent\SCENARIO-II\in\route\routesDistributions.rou.xml' ... done (9ms).
+Loading additional-files from 'C:\Users\bhara\DTGM_Project\DTGM_Agent\SCENARIO-II\in\flow\flows.flows.xml' ... done (7ms).
+Loading additional-files from 'C:\Users\bhara\DTGM_Project\DTGM_Agent\SCENARIO-II\prepared_dataset_runs\600499955f7e6f892f3d47d8665c783ff14a79bab3af274645ff3e9a61536b93_3b82da48241c43dd8aee6a4e4284a6d5\simulation_outputs\sumo_detectors_1.add.xml' ... done (2ms).
+Loading additional-files from 'C:\Users\bhara\DTGM_Project\DTGM_Agent\SCENARIO-II\in\add\cali\cali_E_NS_edge.add.xml' ... done (71ms).
+Loading additional-files from 'C:\Users\bhara\DTGM_Project\DTGM_Agent\SCENARIO-II\in\add\cali\cali_S_NE_edge.add.xml' ... done (67ms).
+Loading additional-files from 'C:\Users\bhara\DTGM_Project\DTGM_Agent\SCENARIO-II\in\add\cali\cali_N_ES_edge.add.xml' ... done (68ms).
+Loading additional-files from 'C:\Users\bhara\DTGM_Project\DTGM_Agent\SCENARIO-II\in\add\cali\cali_N_ES_onRamp1.add.xml' ... done (100ms).
+Loading additional-files from 'C:\Users\bhara\DTGM_Project\DTGM_Agent\SCENARIO-II\in\add\cali\cali_ES_N_onRamp1.add.xml' ... done (74ms).
+Loading additional-files from 'C:\Users\bhara\DTGM_Project\DTGM_Agent\SCENARIO-II\in\add\cali\cali_x15_E_onRamp.add.xml' ... done (77ms).
+Loading additional-files from 'C:\Users\bhara\DTGM_Project\DTGM_Agent\SCENARIO-II\in\add\cali\cali_x16_N_onRamp.add.xml' ... done (97ms).
+Loading additional-files from 'C:\Users\bhara\DTGM_Project\DTGM_Agent\SCENARIO-II\in\add\motorway_restrictions.add.xml' ... done (3ms).
+Loading done.
+Simulation version 1.27.1 started with time: 0.00.
+Simulation ended at time: 3600.25.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 2116.30s
+ TraCI-Duration: 2099.58s
+ Real time factor: 1.7012
+ UPS: 1052.434860
+Vehicles:
+ Inserted: 7117
+ Running: 122
+ Waiting: 0
+Statistics (avg of 6995):
+ RouteLength: 1962.73
+ Speed: 22.82
+ Duration: 78.01
+ WaitingTime: 0.00
+ TimeLoss: 4.50
+ DepartDelay: 0.01
+DijkstraRouter answered 9164 queries and explored 7.23 edges on average.
+DijkstraRouter spent 0.03s answering queries (0.00ms on average).

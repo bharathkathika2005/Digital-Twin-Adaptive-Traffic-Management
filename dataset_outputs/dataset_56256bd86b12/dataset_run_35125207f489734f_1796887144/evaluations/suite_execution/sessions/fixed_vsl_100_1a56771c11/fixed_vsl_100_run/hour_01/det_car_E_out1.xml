@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-12-10T16:21:14.791088+05:30 by Eclipse SUMO sumo 1.27.1
+<sumoConfiguration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/sumoConfiguration.xsd">
+
+    <input>
+        <net-file value="C:\Users\bhara\DTGM_Project\DTGM_Agent\SCENARIO-II\in\motorway_GE_edges_300m_x16.net.xml"/>
+        <additional-files value="C:\Users\bhara\DTGM_Project\DTGM_Agent\SCENARIO-II\in\add\vtype\vtype_distribution.add.xml,C:\Users\bhara\DTGM_Project\DTGM_Agent\SCENARIO-II\in\route\routesDistributions.rou.xml,C:\Users\bhara\DTGM_Project\DTGM_Agent\SCENARIO-II\in\flow\flows.flows.xml,C:\Users\bhara\AppData\Local\Temp\dtgm_suite_35125207f489_1796887144\sessions\fixed_vsl_100_1a56771c11\fixed_vsl_100_run\hour_01\sumo_detectors_1.add.xml,C:\Users\bhara\DTGM_Project\DTGM_Agent\SCENARIO-II\in\add\cali\cali_E_NS_edge.add.xml,C:\Users\bhara\DTGM_Project\DTGM_Agent\SCENARIO-II\in\add\cali\cali_S_NE_edge.add.xml,C:\Users\bhara\DTGM_Project\DTGM_Agent\SCENARIO-II\in\add\cali\cali_N_ES_edge.add.xml,C:\Users\bhara\DTGM_Project\DTGM_Agent\SCENARIO-II\in\add\cali\cali_N_ES_onRamp1.add.xml,C:\Users\bhara\DTGM_Project\DTGM_Agent\SCENARIO-II\in\add\cali\cali_ES_N_onRamp1.add.xml,C:\Users\bhara\DTGM_Project\DTGM_Agent\SCENARIO-II\in\add\cali\cali_x15_E_onRamp.add.xml,C:\Users\bhara\DTGM_Project\DTGM_Agent\SCENARIO-II\in\add\cali\cali_x16_N_onRamp.add.xml"/>
+    </input>
+
+    <time>
+        <step-length value="0.25"/>
+    </time>
+
+    <processing>
+        <step-method.ballistic value="true"/>
+        <collision.mingap-factor value="0"/>
+    </processing>
+
+    <report>
+        <verbose value="true"/>
+        <log value="C:\Users\bhara\AppData\Local\Temp\dtgm_suite_35125207f489_1796887144\sessions\fixed_vsl_100_1a56771c11\fixed_vsl_100_run\hour_01\sumo.log"/>
+        <duration-log.statistics value="true"/>
+    </report>
+
+    <traci_server>
+        <remote-port value="13014"/>
+    </traci_server>
+
+    <random_number>
+        <seed value="28815"/>
+    </random_number>
+
+    <gui_only>
+        <gui-settings-file value="C:\Users\bhara\DTGM_Project\DTGM_Agent\SCENARIO-II\in\gui\view_relative_speed.view.xml"/>
+        <quit-on-end value="true"/>
+        <start value="true"/>
+        <delay value="200"/>
+    </gui_only>
+
+</sumoConfiguration>
+-->
+
+<detector xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/det_e1_file.xsd">
+    <interval begin="0.00" end="60.00" id="detCar_E_out1" nVehContrib="0" flow="0.00" occupancy="0.00" speed="-1.00" harmonicMeanSpeed="-1.00" length="-1.00" nVehEntered="0"/>
+    <interval begin="60.00" end="120.00" id="detCar_E_out1" nVehContrib="2" flow="120.00" occupancy="0.48" speed="34.76" harmonicMeanSpeed="34.75" length="5.00" nVehEntered="2"/>
+    <interval begin="120.00" end="180.00" id="detCar_E_out1" nVehContrib="6" flow="360.00" occupancy="1.42" speed="35.18" harmonicMeanSpeed="35.14" length="5.00" nVehEntered="6"/>
+    <interval begin="180.00" end="240.00" id="detCar_E_out1" nVehContrib="0" flow="0.00" occupancy="0.00" speed="-1.00" harmonicMeanSpeed="-1.00" length="-1.00" nVehEntered="0"/>
+    <interval begin="240.00" end="300.00" id="detCar_E_out1" nVehContrib="0" flow="0.00" occupancy="0.00" speed="-1.00" harmonicMeanSpeed="-1.00" length="-1.00" nVehEntered="0"/>
+    <interval begin="300.00" end="360.00" id="detCar_E_out1" nVehContrib="2" flow="120.00" occupancy="0.50" speed="33.49" harmonicMeanSpeed="33.49" length="5.00" nVehEntered="2"/>
+    <interval begin="360.00" end="420.00" id="detCar_E_out1" nVehContrib="1" flow="60.00" occupancy="0.23" speed="36.23" harmonicMeanSpeed="36.23" length="5.00" nVehEntered="1"/>
+    <interval begin="420.00" end="480.00" id="detCar_E_out1" nVehContrib="1" flow="60.00" occupancy="0.21" speed="39.11" harmonicMeanSpeed="39.11" length="5.00" nVehEntered="1"/>
+    <interval begin="480.00" end="540.00" id="detCar_E_out1" nVehContrib="3" flow="180.00" occupancy="0.72" speed="34.78" harmonicMeanSpeed="34.78" length="5.00" nVehEntered="3"/>
+    <interval begin="540.00" end="600.00" id="detCar_E_out1" nVehContrib="1" flow="60.00" occupancy="0.24" speed="34.42" harmonicMeanSpeed="34.42" length="5.00" nVehEntered="1"/>
+    <interval begin="600.00" end="660.00" id="detCar_E_out1" nVehContrib="3" flow="180.00" occupancy="0.71" speed="35.34" harmonicMeanSpeed="35.33" length="5.00" nVehEntered="3"/>
+    <interval begin="660.00" end="720.00" id="detCar_E_out1" nVehContrib="3" flow="180.00" occupancy="0.71" speed="35.38" harmonicMeanSpeed="35.38" length="5.00" nVehEntered="3"/>
+    <interval begin="720.00" end="780.00" id="detCar_E_out1" nVehContrib="0" flow="0.00" occupancy="0.00" speed="-1.00" harmonicMeanSpeed="-1.00" length="-1.00" nVehEntered="0"/>
+    <interval begin="780.00" end="840.00" id="detCar_E_out1" nVehContrib="7" flow="420.00" occupancy="1.75" speed="33.60" harmonicMeanSpeed="33.32" length="5.00" nVehEntered="7"/>
+    <interval begin="840.00" end="900.00" id="detCar_E_out1" nVehContrib="1" flow="60.00" occupancy="0.25" speed="32.96" harmonicMeanSpeed="32.96" length="5.00" nVehEntered="1"/>
+    <interval begin="900.00" end="960.00" id="detCar_E_out1" nVehContrib="1" flow="60.00" occupancy="0.22" speed="37.75" harmonicMeanSpeed="37.75" length="5.00" nVehEntered="1"/>
+    <interval begin="960.00" end="1020.00" id="detCar_E_out1" nVehContrib="3" flow="180.00" occupancy="0.80" speed="31.07" harmonicMeanSpeed="31.07" length="5.00" nVehEntered="3"/>
+    <interval begin="1020.00" end="1080.00" id="detCar_E_out1" nVehContrib="0" flow="0.00" occupancy="0.00" speed="-1.00" harmonicMeanSpeed="-1.00" length="-1.00" nVehEntered="0"/>
+    <interval begin="1080.00" end="1140.00" id="detCar_E_out1" nVehContrib="6" flow="360.00" occupancy="1.45" speed="34.48" harmonicMeanSpeed="34.39" length="5.00" nVehEntered="6"/>
+    <interval begin="1140.00" end="1200.00" id="detCar_E_out1" nVehContrib="7" flow="420.00" occupancy="1.62" speed="36.16" harmonicMeanSpeed="36.02" length="5.00" nVehEntered="7"/>
+    <interval begin="1200.00" end="1260.00" id="detCar_E_out1" nVehContrib="2" flow="120.00" occupancy="0.50" speed="33.19" harmonicMeanSpeed="33.07" length="5.00" nVehEntered="2"/>
+    <interval begin="1260.00" end="1320.00" id="detCar_E_out1" nVehContrib="0" flow="0.00" occupancy="0.00" speed="-1.00" harmonicMeanSpeed="-1.00" length="-1.00" nVehEntered="0"/>
+    <interval begin="1320.00" end="1380.00" id="detCar_E_out1" nVehContrib="1" flow="60.00" occupancy="0.24" speed="35.45" harmonicMeanSpeed="35.45" length="5.00" nVehEntered="1"/>
+    <interval begin="1380.00" end="1440.00" id="detCar_E_out1" nVehContrib="0" flow="0.00" occupancy="0.00" speed="-1.00" harmonicMeanSpeed="-1.00" length="-1.00" nVehEntered="0"/>
+    <interval begin="1440.00" end="1500.00" id="detCar_E_out1" nVehContrib="3" flow="180.00" occupancy="0.75" speed="33.38" harmonicMeanSpeed="33.21" length="5.00" nVehEntered="3"/>
+    <interval begin="1500.00" end="1560.00" id="detCar_E_out1" nVehContrib="3" flow="180.00" occupancy="0.69" speed="36.66" harmonicMeanSpeed="36.45" length="5.00" nVehEntered="3"/>
+    <interval begin="1560.00" end="1620.00" id="detCar_E_out1" nVehContrib="7" flow="420.00" occupancy="1.62" speed="36.31" harmonicMeanSpeed="36.11" length="5.00" nVehEntered="7"/>
+    <interval begin="1620.00" end="1680.00" id="detCar_E_out1" nVehContrib="4" flow="240.00" occupancy="0.96" speed="34.72" harmonicMeanSpeed="34.68" length="5.00" nVehEntered="4"/>
+    <interval begin="1680.00" end="1740.00" id="detCar_E_out1" nVehContrib="3" flow="180.00" occupancy="0.63" speed="39.74" harmonicMeanSpeed="39.62" length="5.00" nVehEntered="3"/>
+    <interval begin="1740.00" end="1800.00" id="detCar_E_out1" nVehContrib="4" flow="240.00" occupancy="0.98" speed="34.14" harmonicMeanSpeed="33.97" length="5.00" nVehEntered="4"/>
+    <interval begin="1800.00" end="1860.00" id="detCar_E_out1" nVehContrib="1" flow="60.00" occupancy="0.25" speed="33.67" harmonicMeanSpeed="33.67" length="5.00" nVehEntered="1"/>
+    <interval begin="1860.00" end="1920.00" id="detCar_E_out1" nVehContrib="1" flow="60.00" occupancy="0.24" speed="35.32" harmonicMeanSpeed="35.32" length="5.00" nVehEntered="1"/>
+    <interval begin="1920.00" end="1980.00" id="detCar_E_out1" nVehContrib="4" flow="240.00" occupancy="0.97" speed="34.25" harmonicMeanSpeed="34.22" length="5.00" nVehEntered="4"/>
+    <interval begin="1980.00" end="2040.00" id="detCar_E_out1" nVehContrib="3" flow="180.00" occupancy="0.78" speed="32.64" harmonicMeanSpeed="32.01" length="5.00" nVehEntered="3"/>
+    <interval begin="2040.00" end="2100.00" id="detCar_E_out1" nVehContrib="2" flow="120.00" occupancy="0.45" speed="36.91" harmonicMeanSpeed="36.90" length="5.00" nVehEntered="2"/>
+    <interval begin="2100.00" end="2160.00" id="detCar_E_out1" nVehContrib="2" flow="120.00" occupancy="0.55" speed="30.29" harmonicMeanSpeed="30.28" length="5.00" nVehEntered="2"/>
+    <interval begin="2160.00" end="2220.00" id="detCar_E_out1" nVehContrib="1" flow="60.00" occupancy="0.25" speed="33.75" harmonicMeanSpeed="33.75" length="5.00" nVehEntered="1"/>
+    <interval begin="2220.00" end="2280.00" id="detCar_E_out1" nVehContrib="1" flow="60.00" occupancy="0.22" speed="37.24" harmonicMeanSpeed="37.24" length="5.00" nVehEntered="1"/>
+    <interval begin="2280.00" end="2340.00" id="detCar_E_out1" nVehContrib="1" flow="60.00" occupancy="0.23" speed="36.02" harmonicMeanSpeed="36.02" length="5.00" nVehEntered="1"/>
+    <interval begin="2340.00" end="2400.00" id="detCar_E_out1" nVehContrib="0" flow="0.00" occupancy="0.00" speed="-1.00" harmonicMeanSpeed="-1.00" length="-1.00" nVehEntered="0"/>
+    <interval begin="2400.00" end="2460.00" id="detCar_E_out1" nVehContrib="7" flow="420.00" occupancy="1.62" speed="36.28" harmonicMeanSpeed="36.11" length="5.00" nVehEntered="7"/>
+    <interval begin="2460.00" end="2520.00" id="detCar_E_out1" nVehContrib="5" flow="300.00" occupancy="1.21" speed="34.57" harmonicMeanSpeed="34.48" length="5.00" nVehEntered="5"/>
+    <interval begin="2520.00" end="2580.00" id="detCar_E_out1" nVehContrib="4" flow="240.00" occupancy="0.92" speed="36.45" harmonicMeanSpeed="36.23" length="5.00" nVehEntered="4"/>
+    <interval begin="2580.00" end="2640.00" id="detCar_E_out1" nVehContrib="8" flow="480.00" occupancy="1.94" speed="34.39" harmonicMeanSpeed="34.28" length="5.00" nVehEntered="8"/>
+    <interval begin="2640.00" end="2700.00" id="detCar_E_out1" nVehContrib="3" flow="180.00" occupa

@@ -1,0 +1,29 @@
+================================================================================
+FINAL PROJECT REPORT INVENTORY
+================================================================================
+Total report/documentation files found: 319
+
+BY EXTENSION:
+  .csv     : 220
+  .md      : 58
+  .txt     : 39
+  .pdf     : 2
+
+BY CATEGORY:
+  CSV_Report_or_Summary          : 168
+  Markdown_Doc                   : 42
+  Duplicate_Audit_Report         : 26
+  Integrity_Verification_Report  : 24
+  Dataset_2_Report               : 23
+  TXT_Report                     : 19
+  Simulation_Demo_Guide          : 7
+  Dataset_1_Report               : 6
+  PDF_Report                     : 2
+  IEEE_Paper_or_Reference        : 2
+
+FOLDER CHECK:
+  PROJECT_RESULTS_ARCHIVE                                 | EXISTS=True | FILES=28
+  PROJECT_RESULTS_ARCHIVE\Duplicate_Audit_Reports         | EXISTS=True | FILES=20
+  PROJECT_RESULTS_ARCHIVE\Audit_and_Verification          | EXISTS=True | FILES=0
+  PROJECT_RESULTS_ARCHIVE\Final_Academic_Deliverables     | EXISTS=False | FILES=0
+  DTGM_ORGANIZED_ARCHIVE                                  | EXISTS=True | FILES=22

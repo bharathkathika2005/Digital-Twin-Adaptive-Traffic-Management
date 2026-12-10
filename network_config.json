@@ -1,0 +1,177 @@
+
+{
+  "network_name": "Geneva Motorway Scenario-II",
+  "sumocfg": "DT_GM_workday_dynamic_flow.sumocfg",
+  "network_file": "in/motorway_GE_edges_300m_x16.net.xml",
+  "step_length": 0.25,
+  "vehicle_types": [
+    "vtype_car1",
+    "vtype_truck1"
+  ],
+  "routing_start_ids": {
+    "eastbound": "E_NS",
+    "southbound": "ES_N_Router",
+    "northbound": "N_S_Router",
+    "northbound_south_east": "N_SE",
+    "border": "EN_S",
+    "southbound_route": "S_NE"
+  },
+  "routing_edges": {
+    "eastbound": ["E_NS5", "E_NS6"],
+    "southbound": ["ES_N6", "ES_N7"],
+    "northbound_ramp1": ["N_ES148", "N_ES149"],
+    "northbound_south_east": ["N_ES158", "N_ES159"],
+    "border": ["EN_S1", "EN_S1.136"],
+    "southbound_route": ["S_NE12", "S_NE13"]
+  },
+  "traffic_measurement_edges": {
+    "northbound": ["N_ES148", "N_ES149"],
+    "eastbound": ["E_NS5", "E_NS6"],
+    "southbound": ["S_NE12", "S_NE13"],
+    "on_ramp_x12_N": ["ES_N56_onramp1.90", "ES_N57_onramp1"],
+    "on_ramp_x11_S": ["N_ES152_onramp1.89", "N_ES152_onramp1.762"],
+    "on_ramp_x15_E": ["E11.196", "E7"],
+    "on_ramp_x16_N": ["E10.25", "E10.138"],
+    "outgoing_east": ["SN_E5", "SN_E6"],
+    "outgoing_north": ["ES_N17", "ES_N18"],
+    "outgoing_south": ["EN_S2", "EN_S3"],
+    "off_ramp_x13_S": ["N_ES151_offramp1", "N_ES151_offramp1.431"],
+    "off_ramp_x9_N": ["ES_N11_offramp1", "ES_N11_offramp1.206"]
+  },
+  "additional_files": [
+    "in/add/vtype/vtype_distribution.add.xml",
+    "in/route/routesDistributions.rou.xml",
+    "in/flow/flows.flows.xml",
+    "in/add/detector/detectors.add.xml",
+    "in/add/cali/cali_E_NS_edge.add.xml",
+    "in/add/cali/cali_S_NE_edge.add.xml",
+    "in/add/cali/cali_N_ES_edge.add.xml",
+    "in/add/cali/cali_N_ES_onRamp1.add.xml",
+    "in/add/cali/cali_ES_N_onRamp1.add.xml",
+    "in/add/cali/cali_x15_E_onRamp.add.xml",
+    "in/add/cali/cali_x16_N_onRamp.add.xml",
+    "in/add/motorway_restrictions.add.xml"
+  ],
+  "calibrator_groups": [
+    {
+      "file": "in/add/cali/cali_E_NS_edge.add.xml",
+      "edge": "E_NS4",
+      "car_calibrator": "caliCar1_E_NS5_0",
+      "truck_calibrator": "caliTruck1_E_NS5_0",
+      "route_id": "route_cali_E_NS5",
+      "route_edges": ["E_NS4", "E_NS5", "E_NS6", "E_NS7"]
+    },
+    {
+      "file": "in/add/cali/cali_S_NE_edge.add.xml",
+      "edge": "S_NE11",
+      "car_calibrator": "caliCar1_S_NE11_0",
+      "truck_calibrator": "caliTruck1_S_NE11_0",
+      "route_id": "route_cali_S_NE11",
+      "route_edges": ["S_NE11", "S_NE12", "S_NE13"]
+    },
+    {
+      "file": "in/add/cali/cali_N_ES_edge.add.xml",
+      "edge": "N_ES147",
+      "car_calibrator": "caliCar1_N_ES147_0",
+      "truck_calibrator": "caliTruck1_N_ES147_0",
+      "route_id": "route_cali_N_ES147",
+      "route_edges": ["N_ES147", "N_ES148", "N_ES149"]
+    },
+    {
+      "file": "in/add/cali/cali_N_ES_onRamp1.add.xml",
+      "edge": "N_ES152_onramp1",
+      "car_calibrator": "caliCar1_N_ES_onRamp1",
+      "truck_calibrator": "caliTruck1_N_ES_onRamp1",
+      "route_id": "route_cali_N_ES152_onRamp1",
+      "route_edges": [
+        "N_ES152_onramp1",
+        "N_ES152_onramp1.89",
+        "N_ES152_onramp1.762",
+        "N_ES152_onramp1.318",
+        "N_ES153",
+        "N_ES154",
+        "N_ES155",
+        "N_ES156",
+        "N_ES157",
+        "N_ES158",
+        "N_ES159"
+      ]
+    },
+    {
+      "file": "in/add/cali/cali_ES_N_onRamp1.add.xml",
+      "edge": "ES_N56_onramp1",
+      "car_calibrator": "caliCar1_ES_N_onRamp1",
+      "truck_calibrator": "caliTruck1_ES_N_onRamp1",
+      "route_id": "route_cali_ES_N56_onRamp1",
+      "route_edges": [
+        "ES_N56_onramp1",
+        "ES_N56_onramp1.90",
+        "ES_N57_onramp1",
+        "ES_N57_onramp1.140",
+        "ES_N12",
+        "ES_N13",
+        "ES_N14",
+        "ES_N15",
+        "ES_N16",
+        "ES_N17",
+        "ES_N18"
+      ]
+    },
+    {
+      "file": "in/add/cali/cali_x15_E_onRamp.add.xml",
+      "edge": "E11",
+      "car_calibrator": "caliCar1_x15_E_onRamp",
+      "truck_calibrator": "caliTruck1_x15_E_onRamp",
+      "route_id": "route_cali_x15_E_onRamp",
+      "route_edges": [
+        "E11",
+        "E11.196",
+        "E7",
+        "SE5",
+        "SN_E1",
+        "SN_E2",
+        "SN_E3",
+        "SN_E4",
+        "SN_E5",
+        "SN_E6",
+        "SN_E7",
+        "SN_E8",
+        "SN_E9"
+      ]
+    },
+    {
+      "file": "in/add/cali/cali_x16_N_onRamp.add.xml",
+      "edge": "E10",
+      "car_calibrator": "caliCar1_x16_N_onRamp",
+      "truck_calibrator": "caliTruck1_x16_N_onRamp",
+      "route_id": "route_cali_x16_N_onRamp",
+      "route_edges": [
+        "E10",
+        "E10.25",
+        "E10.138",
+        "EN2",
+        "ES_N1",
+        "ES_N2",
+        "ES_N3",
+        "ES_N4",
+        "ES_N5",
+        "ES_N6"
+      ]
+    }
+  ],
+  "calibrator_input_mapping": {
+    "E_NS": [
+      "X_0224_01",
+      "X_0224_02"
+    ],
+    "S_NE": [
+      "X_0200_01",
+      "X_0200_02",
+      "X_0200_03"
+    ],
+    "N_ES": [
+      "X_0272_03",
+      "X_0272_04"
+    ]
+  }
+}
